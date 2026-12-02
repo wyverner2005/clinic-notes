@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>護心也護腎！2026 最新心腎保健指南（民眾簡單版）</title>
+<style>
+  :root {
+    --bg-page: #FDF9E7;
+    --bg-panel: #FFFDF5;
+    --bg-card: #FAF3DC;
+    --bg-soft: #F3E9C9;
+    --border: #D6C79C;
+    --title: #1B4965;
+    --text: #1F2428;
+    --muted: #575349;
+    --green-bg: #E7F7EE;
+    --green-bd: #15803D;
+    --green-fg: #14532D;
+    --amber-bg: #FEF6E0;
+    --amber-bd: #B45309;
+    --amber-fg: #78350F;
+    --red-bg: #FEECEB;
+    --red-bd: #B91C1C;
+    --red-fg: #7F1D1D;
+    --link: #0369A1;
+    --base-size: 17px;
+  }
+  html[data-theme="dark"] {
+    --bg-page: #1A2026;
+    --bg-panel: #11151A;
+    --bg-card: #1C222A;
+    --bg-soft: #262E38;
+    --border: #47505C;
+    --title: #BDD7EE;
+    --text: #F3ECE3;
+    --muted: #C2BCB2;
+    --green-bg: #122B22;
+    --green-bd: #34D399;
+    --green-fg: #A7F3D0;
+    --amber-bg: #2E2412;
+    --amber-bd: #FBBF24;
+    --amber-fg: #FDE68A;
+    --red-bg: #331619;
+    --red-bd: #F87171;
+    --red-fg: #FECACA;
+    --link: #7DD3FC;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: var(--base-size); }
+  body {
+    margin: 0;
+    background: var(--bg-page);
+    color: var(--text);
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.8;
+    overflow-x: hidden;
+  }
+  a { color: var(--link); }
+
+  /* Top Toolbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg-panel);
+    border-bottom: 2px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 0.95rem;
+    color: var(--title);
+    background: var(--bg-soft);
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+  }
+  .tool-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .tool-btn {
+    background: var(--bg-card);
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 7px 12px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .tool-btn:hover { opacity: 0.88; }
+  .btn-print {
+    background: #1B4965;
+    color: #FFFFFF;
+    border-color: #1B4965;
+  }
+
+  /* Main Container */
+  .container {
+    max-width: 980px;
+    margin: 20px auto 56px;
+    padding: 0 16px;
+  }
+  .panel {
+    background: var(--bg-panel);
+    border: 1.5px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+
+  /* Hero */
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(1.5rem, 3.2vw, 2.05rem);
+    color: var(--title);
+    line-height: 1.35;
+  }
+  .hero-lead {
+    margin: 0 0 18px;
+    font-size: 1.05rem;
+    color: var(--muted);
+  }
+  .hero-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .hero-card {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+  }
+  .hero-card-big {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: var(--title);
+    margin-bottom: 4px;
+  }
+  .hero-card-txt {
+    font-size: 0.9rem;
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  /* Quick TOC */
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .toc-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+  .toc-link:hover { border-color: var(--title); }
+  .toc-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: var(--bg-soft);
+    color: var(--title);
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    font-size: 0.85rem;
+  }
+
+  /* Section Header */
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--border);
+  }
+  .sec-num {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--bg-soft);
+    border: 1.5px solid var(--border);
+    color: var(--title);
+    font-weight: 900;
+    font-size: 1.1rem;
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    color: var(--title);
+  }
+
+  /* Cards & Grids */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+    color: var(--title);
+  }
+  .card p, .card ul {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+  .card ul { padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+
+  /* Highlight Boxes */
+  .tip-box {
+    background: var(--green-bg);
+    border: 1.5px solid var(--green-bd);
+    border-left: 5px solid var(--green-bd);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 14px;
+    color: var(--text);
+  }
+  .warn-box {
+    background: var(--amber-bg);
+    border: 1.5px solid var(--amber-bd);
+    border-left: 5px solid var(--amber-bd);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 14px;
+  }
+  .red-card {
+    background: var(--red-bg);
+    border: 2px solid var(--red-bd);
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .red-card h3 {
+    margin: 0 0 6px;
+    color: var(--red-fg);
+    font-size: 1.08rem;
+  }
+
+  /* SVG Box */
+  .fig-box {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    margin: 16px 0;
+  }
+  .fig-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .fig-cap {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  /* Interactive Checklist */
+  .check-list {
+    display: grid;
+    gap: 10px;
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+  }
+  .check-item input {
+    width: 22px;
+    height: 22px;
+    margin-top: 3px;
+    flex: 0 0 auto;
+    accent-color: #15803D;
+  }
+  .progress-wrap {
+    margin-top: 14px;
+    background: var(--bg-soft);
+    border-radius: 999px;
+    height: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #15803D;
+    transition: width 0.25s ease;
+  }
+  .progress-msg {
+    margin-top: 8px;
+    font-weight: 700;
+    color: var(--title);
+    font-size: 0.95rem;
+  }
+
+  /* Filterable Traffic-Light Table */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .filter-btn {
+    background: var(--bg-card);
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .filter-btn.active {
+    background: #1B4965;
+    color: #FFFFFF;
+    border-color: #1B4965;
+  }
+  .edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .edu-table th {
+    background: var(--bg-soft);
+    color: var(--title);
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 2px solid var(--border);
+  }
+  .edu-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .lamp {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+  .lamp-g { background: var(--green-bg); color: var(--green-fg); border: 1px solid var(--green-bd); }
+  .lamp-y { background: var(--amber-bg); color: var(--amber-fg); border: 1px solid var(--amber-bd); }
+  .lamp-r { background: var(--red-bg); color: var(--red-fg); border: 1px solid var(--red-bd); }
+
+  /* Accordion FAQ */
+  details.faq-item {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+  }
+  details.faq-item summary {
+    font-weight: 800;
+    font-size: 1.02rem;
+    color: var(--title);
+    cursor: pointer;
+    list-style: none;
+  }
+  details.faq-item summary::before {
+    content: "▸ ";
+    font-weight: 900;
+  }
+  details.faq-item[open] summary::before {
+    content: "▾ ";
+  }
+  details.faq-item p {
+    margin: 10px 0 2px;
+    font-size: 0.96rem;
+  }
+
+  .disclaimer {
+    background: var(--bg-soft);
+    border: 1.5px dashed var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-top: 16px;
+  }
+
+  /* Mobile RWD */
+  @media (max-width: 720px) {
+    .hero-cards, .toc-grid, .grid-2 { grid-template-columns: 1fr; }
+    .panel { padding: 18px 14px; }
+    .edu-table thead { display: none; }
+    .edu-table, .edu-table tbody, .edu-table tr, .edu-table td {
+      display: block;
+      width: 100%;
+    }
+    .edu-table tr {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+    .edu-table td {
+      border: none;
+      padding: 5px 0;
+    }
+    .edu-table td::before {
+      content: attr(data-label) "：";
+      font-weight: 800;
+      color: var(--title);
+      display: inline-block;
+      margin-right: 4px;
+    }
+  }
+
+  /* High-Contrast Ink-Saving B&W Print Style */
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @media print {
+    .no-print { display: none !important; }
+    * {
+      background: #FFFFFF !important;
+      color: #000000 !important;
+      box-shadow: none !important;
+      text-shadow: none !important;
+    }
+    html { font-size: 11pt !important; }
+    body { line-height: 1.55 !important; }
+    .container { max-width: 100%; margin: 0; padding: 0; }
+    .panel {
+      border: 1.5pt solid #000000 !important;
+      border-radius: 6pt;
+      padding: 10pt 12pt;
+      margin-bottom: 10pt;
+      break-inside: avoid;
+    }
+    .card, .hero-card, .red-card, .tip-box, .warn-box, .check-item, details.faq-item, .edu-table tr {
+      border: 1pt solid #000000 !important;
+      break-inside: avoid;
+    }
+    .red-card { border: 2pt solid #000000 !important; }
+    .sec-head { border-bottom: 1.5pt solid #000000 !important; }
+    .lamp { border: 1pt solid #000000 !important; }
+    .svg-bg, .svg-card { fill: #FFFFFF !important; stroke: #000000 !important; }
+    .svg-bar { fill: #FFFFFF !important; stroke: #000000 !important; stroke-width: 1.5 !important; }
+    .svg-title, .svg-sub, .svg-head, .svg-num, .svg-txt, .svg-bar-txt { fill: #000000 !important; }
+    details.faq-item { display: block; }
+    details.faq-item > *:not(summary) { display: block !important; }
+  }
+</style>
+
+<style>
+.clinic-article-nav{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.95rem;font-weight:650}
+.clinic-article-nav a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em}
+</style>
+</head>
+<body>
+
+<header class="topbar no-print">
+  <div class="topbar-inner">
+    <span class="brand-tag">❤️ 護心護腎｜民眾衛教簡單版</span>
+    <div class="tool-group">
+      <button id="fontMinus" class="tool-btn" type="button" aria-label="縮小字體">A-</button>
+      <button id="fontPlus" class="tool-btn" type="button" aria-label="放大字體">A+</button>
+      <button id="themeBtn" class="tool-btn" type="button">🌙 深色模式</button>
+      <button id="printBtn" class="tool-btn btn-print" type="button">🖨️ 黑白列印 / 存成 PDF</button>
+    </div>
+  </div>
+</header>
+<nav class="clinic-article-nav no-print" aria-label="診間小誌文章導覽">
+  <a href="./#topics">返回診間小誌 · 衛教文章</a>
+  <a href="shingles-vaccine.html">閱讀帶狀疱疹疫苗（Shingrix）</a>
+</nav>
+
+
+<main class="container">
+  <!-- Hero -->
+  <section class="panel hero">
+    <h1>護心也護腎！2026 最新心腎保健重點一次看懂</h1>
+    <p class="hero-lead">
+      心臟和腎臟就像住在一起的好鄰居：心臟負責把血打出去，腎臟負責把多餘水分和廢物濾掉。只要一邊太累，另一邊也會跟著受傷。這份指南把 2026 年歐洲心臟與腎臟醫學會（ESC/ERA）最新建議，整理成一般民眾與長輩每天都用得到的白話重點！
+    </p>
+    <div class="hero-cards">
+      <div class="hero-card">
+        <div class="hero-card-big">120–129</div>
+        <div class="hero-card-txt">腎功能 ≥30 分時，收縮壓理想目標（mmHg）</div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-big">兩大主力</div>
+        <div class="hero-card-txt">排糖護腎藥與腸泌素，控糖同時保護心臟腎臟</div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-big">別亂吃保養</div>
+        <div class="hero-card-txt">沒心臟病史的腎友，不要自己買阿斯匹靈吃</div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-big">抽血＋驗尿</div>
+        <div class="hero-card-txt">定期看腎功能（eGFR）與尿蛋白（uACR）最安心</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick TOC -->
+  <section class="panel no-print">
+    <nav class="toc-grid" aria-label="快速目錄">
+      <a class="toc-link" href="#s1"><span class="toc-num">01</span>認識心腎關係</a>
+      <a class="toc-link" href="#s2"><span class="toc-num">02</span>血壓與護腎藥</a>
+      <a class="toc-link" href="#s3"><span class="toc-num">03</span>控糖與護心新藥</a>
+      <a class="toc-link" href="#s4"><span class="toc-num">04</span>用藥紅綠燈速查</a>
+      <a class="toc-link" href="#s5"><span class="toc-num">05</span>每日 5 步檢查表</a>
+      <a class="toc-link" href="#s6"><span class="toc-num">06</span>何時要立刻就醫</a>
+      <a class="toc-link" href="#s7"><span class="toc-num">07</span>民眾常見問答</a>
+    </nav>
+  </section>
+
+  <!-- 01 -->
+  <section class="panel" id="s1">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <h2>為什麼「護心」和「護腎」要一起做？</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>心臟與腎臟是命運共同體</h3>
+        <p>慢性腎臟病（CKD）患者最大的健康威脅，其實常常不是洗腎，而是<strong>心血管疾病</strong>（如心肌梗塞、心衰竭、中風）。反過來說，血壓太高或心臟沒力，也會讓腎臟血流變差、加速退化。</p>
+      </div>
+      <div class="card">
+        <h3>定期看懂「抽血＋驗尿」兩項檢查</h3>
+        <ul>
+          <li><strong>抽血看腎功能（eGFR）</strong>：像替腎臟打分數，代表過濾廢物的能力。</li>
+          <li><strong>驗尿看蛋白尿（uACR）</strong>：檢查腎臟濾網有沒有破洞漏蛋白，愈早發現愈好保護。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fig-box">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-label="護心護腎四大關鍵數字一看就懂">
+  <rect width="760" height="430" rx="16" fill="#FFFDF5" stroke="#334155" stroke-width="2" class="svg-bg"/>
+  <text x="380" y="42" text-anchor="middle" font-size="22" font-weight="800" fill="#1B4965" font-family="Noto Sans TC, PingFang TC, sans-serif" class="svg-title">護心護腎 4 大關鍵數字，看懂回診報告！</text>
+  <text x="380" y="68" text-anchor="middle" font-size="14" fill="#475569" font-family="Noto Sans TC, sans-serif" class="svg-sub">依據 2026 歐洲心臟與腎臟醫學會（ESC/ERA）最新指引整理</text>
+
+  <!-- Card 1: BP -->
+  <rect x="26" y="92" width="342" height="148" rx="12" fill="#F0FDF4" stroke="#15803D" stroke-width="2" class="svg-card"/>
+  <text x="46" y="124" font-size="16" font-weight="800" fill="#166534" font-family="Noto Sans TC, sans-serif" class="svg-head">① 血壓目標（收縮壓）</text>
+  <text x="46" y="164" font-size="28" font-weight="900" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-num">120–129 mmHg</text>
+  <text x="46" y="192" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 腎功能 ≥30 分且身體耐受良好時適用</text>
+  <text x="46" y="216" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 偶爾低於 120 若沒頭暈，勿自行停藥</text>
+
+  <!-- Card 2: eGFR -->
+  <rect x="392" y="92" width="342" height="148" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2" class="svg-card"/>
+  <text x="412" y="124" font-size="16" font-weight="800" fill="#1E40AF" font-family="Noto Sans TC, sans-serif" class="svg-head">② 腎功能分數（eGFR）</text>
+  <text x="412" y="164" font-size="28" font-weight="900" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-num">關鍵分界：30 分</text>
+  <text x="412" y="192" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 抽血指標，像腎臟目前的「過濾能力」</text>
+  <text x="412" y="216" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 低於 30 分：血壓與用藥須跟醫師個別調整</text>
+
+  <!-- Card 3: uACR -->
+  <rect x="26" y="260" width="342" height="148" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="2" class="svg-card"/>
+  <text x="46" y="292" font-size="16" font-weight="800" fill="#92400E" font-family="Noto Sans TC, sans-serif" class="svg-head">③ 尿蛋白檢查（uACR）</text>
+  <text x="46" y="332" font-size="26" font-weight="900" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-num">愈低愈好（&lt;30 正常）</text>
+  <text x="46" y="360" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 驗尿就能知道腎臟濾網有沒有「漏蛋白」</text>
+  <text x="46" y="384" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 有泡泡尿或糖尿病者，建議定期驗尿追蹤</text>
+
+  <!-- Card 4: Potassium -->
+  <rect x="392" y="260" width="342" height="148" rx="12" fill="#FEF2F2" stroke="#B91C1C" stroke-width="2" class="svg-card"/>
+  <text x="412" y="292" font-size="16" font-weight="800" fill="#991B1B" font-family="Noto Sans TC, sans-serif" class="svg-head">④ 血鉀安全線（K⁺）</text>
+  <text x="412" y="332" font-size="28" font-weight="900" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-num">警戒線：5.5 mmol/L</text>
+  <text x="412" y="360" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 吃護腎降壓藥或利尿劑時，醫師會幫忙盯血鉀</text>
+  <text x="412" y="384" font-size="13.5" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">● 超過 5.5 須回診評估飲食與藥物，勿硬撐</text>
+</svg>
+      <div class="fig-cap">圖 1：回診時最值得一起關心的 4 個護心護腎數字。</div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="panel" id="s2">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <h2>最新血壓目標與護腎降壓藥</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>血壓要控制到多少？</h3>
+        <ul>
+          <li><strong>腎功能 ≥30 分</strong>：只要身體耐受良好，收縮壓目標為 <strong>120–129 mmHg</strong>。</li>
+          <li><strong>腎功能 &lt;30 分（晚期腎病）</strong>：不硬性套用單一數字，由醫師依年齡、頭暈狀況與身體耐受度<strong>個別訂定目標</strong>。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>護腎降壓藥（ACEI / ARB）為什麼重要？</h3>
+        <p>2026 最新指引擴大建議：<strong>大多數慢性腎臟病友</strong>（尤其是有高血壓、蛋白尿、心衰竭或曾經中風者），在醫師評估下使用到「身體最能耐受的劑量」，能同時幫血管減壓、保護腎臟濾網。</p>
+      </div>
+    </div>
+    <div class="warn-box">
+      <strong>提醒您：</strong>如果在家量血壓偶爾低於 120 mmHg，但人很舒服、沒有頭暈眼花，<strong>千萬不要自己停藥</strong>！請把血壓紀錄帶回診間和醫師討論。
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="panel" id="s3">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <h2>控糖與心衰竭的「護心護腎」新武器</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>糖尿病腎友：用藥不再只看血糖數字</h3>
+        <p>最新指引將<strong>排糖護腎藥（SGLT2 抑制劑）</strong>與<strong>腸泌素（GLP-1，如每週一次 Semaglutide）</strong>並列為一線保護選項。就算血糖已經不錯，只要符合腎功能與蛋白尿條件，醫師仍可能建議使用來降低洗腎與心血管風險。</p>
+      </div>
+      <div class="card">
+        <h3>抽血看到腎功能稍微下降，先別急著停藥！</h3>
+        <p>剛開始吃護腎藥或心衰竭藥物時，腎功能數字有時會小幅波動。只要整體降幅沒超過警戒範圍、且<strong>血鉀沒有超過 5.5 mmol/L</strong>，通常可以安心在醫師追蹤下繼續保護心腎，切勿因擔心而自行停藥。</p>
+      </div>
+    </div>
+    <div class="tip-box">
+      <strong>給洗腎與換腎朋友的新提醒：</strong>最新大型研究顯示，<strong>洗腎腎友不建議例行吃保鉀型利尿劑（MRA）</strong>（容易高血鉀且效益不足）；而<strong>曾接受腎臟移植且合併糖尿病者</strong>，現在可與醫師討論是否適合使用 SGLT2 抑制劑來護心。
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="panel" id="s4">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <h2>看診與用藥「紅・黃・綠燈」速查表</h2>
+    </div>
+    <div class="fig-box">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-label="腎友日常護心紅綠燈總覽">
+  <rect width="760" height="390" rx="16" fill="#FFFDF5" stroke="#334155" stroke-width="2" class="svg-bg"/>
+  <text x="380" y="40" text-anchor="middle" font-size="21" font-weight="800" fill="#1B4965" font-family="Noto Sans TC, PingFang TC, sans-serif" class="svg-title">腎友日常護心「紅・黃・綠」行動指南</text>
+
+  <!-- Green column -->
+  <rect x="24" y="64" width="228" height="302" rx="12" fill="#F0FDF4" stroke="#15803D" stroke-width="2" class="svg-card"/>
+  <rect x="24" y="64" width="228" height="40" rx="12" fill="#15803D" class="svg-bar"/>
+  <text x="138" y="90" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="Noto Sans TC, sans-serif" class="svg-bar-txt">✓ 綠燈：安心堅持做</text>
+  <text x="40" y="132" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">1. 居家量血壓並紀錄</text>
+  <text x="40" y="154" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   休息 5 分鐘後再量最準</text>
+  <text x="40" y="188" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">2. 飲食少鹽、少加工</text>
+  <text x="40" y="210" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   減輕心臟與腎臟排水負擔</text>
+  <text x="40" y="244" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">3. 戒菸 ＋ 規律散步</text>
+  <text x="40" y="266" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   讓血管保持彈性不硬化</text>
+  <text x="40" y="300" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">4. 按時抽血驗尿追蹤</text>
+  <text x="40" y="322" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   定期看 eGFR 與尿蛋白</text>
+
+  <!-- Yellow column -->
+  <rect x="266" y="64" width="228" height="302" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="2" class="svg-card"/>
+  <rect x="266" y="64" width="228" height="40" rx="12" fill="#B45309" class="svg-bar"/>
+  <text x="380" y="90" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="Noto Sans TC, sans-serif" class="svg-bar-txt">! 黃燈：先問醫師再決定</text>
+  <text x="282" y="132" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">1. 抽血腎功能微幅下降</text>
+  <text x="282" y="154" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   剛吃護腎藥常見，別急停藥</text>
+  <text x="282" y="188" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">2. 洗腎者吃降膽固醇藥</text>
+  <text x="282" y="210" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   有心臟病或準備換腎可討論</text>
+  <text x="282" y="244" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">3. 合併心房顫動抗凝血</text>
+  <text x="282" y="266" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   依腎功能挑選合適藥品劑量</text>
+  <text x="282" y="300" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">4. 做顯影劑檢查前</text>
+  <text x="282" y="322" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   主動告知腎臟病史以利保護</text>
+
+  <!-- Red column -->
+  <rect x="508" y="64" width="228" height="302" rx="12" fill="#FEF2F2" stroke="#B91C1C" stroke-width="2" class="svg-card"/>
+  <rect x="508" y="64" width="228" height="40" rx="12" fill="#B91C1C" class="svg-bar"/>
+  <text x="622" y="90" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="Noto Sans TC, sans-serif" class="svg-bar-txt">✕ 紅燈：切勿自行這樣做</text>
+  <text x="524" y="132" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">1. 自己買阿斯匹靈保養</text>
+  <text x="524" y="154" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   無心臟病史吃反而增出血</text>
+  <text x="524" y="188" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">2. 血壓正常就自己停藥</text>
+  <text x="524" y="210" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   血壓反彈最傷心臟與腎臟</text>
+  <text x="524" y="244" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">3. 亂吃止痛藥或偏方</text>
+  <text x="524" y="266" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   消炎止痛藥易讓腎功能急掉</text>
+  <text x="524" y="300" font-size="14" font-weight="700" fill="#0F172A" font-family="Noto Sans TC, sans-serif" class="svg-txt">4. 洗腎例行吃保鉀利尿劑</text>
+  <text x="524" y="322" font-size="13" fill="#334155" font-family="Noto Sans TC, sans-serif" class="svg-txt">   容易引發危險高血鉀</text>
+</svg>
+      <div class="fig-cap">圖 2：日常保健與用藥安全紅綠燈一目了然。</div>
+    </div>
+
+    <div class="filter-bar no-print" role="toolbar" aria-label="篩選紅綠燈">
+      <button class="filter-btn active" data-lamp="ALL" type="button">全部顯示</button>
+      <button class="filter-btn" data-lamp="G" type="button">✓ 綠燈（建議做）</button>
+      <button class="filter-btn" data-lamp="Y" type="button">! 黃燈（問醫師）</button>
+      <button class="filter-btn" data-lamp="R" type="button">✕ 紅燈（不要做）</button>
+    </div>
+
+    <table class="edu-table" id="lampTable">
+      <thead>
+        <tr>
+          <th style="width:125px;">燈號</th>
+          <th style="width:210px;">常見情境</th>
+          <th>給民眾的白話建議</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-lamp="G">
+          <td data-label="燈號"><span class="lamp lamp-g">✓ 綠燈</span></td>
+          <td data-label="常見情境"><strong>居家量血壓＋少鹽飲食</strong></td>
+          <td data-label="建議">固定早晚靜坐 5 分鐘量血壓；少喝濃湯與加工食品，最直接減輕心腎負擔。</td>
+        </tr>
+        <tr data-lamp="G">
+          <td data-label="燈號"><span class="lamp lamp-g">✓ 綠燈</span></td>
+          <td data-label="常見情境"><strong>主動瓣膜狹窄定期超音波</strong></td>
+          <td data-label="建議">若腎功能低於 45 分且有中重度主動脈瓣狹窄，建議每 6–9 個月定期回診做心臟超音波追蹤。</td>
+        </tr>
+        <tr data-lamp="Y">
+          <td data-label="燈號"><span class="lamp lamp-y">! 黃燈</span></td>
+          <td data-label="常見情境"><strong>洗腎者要不要吃降膽固醇藥？</strong></td>
+          <td data-label="建議">洗腎者一般不需新吃降膽固醇藥，但若<strong>已有冠心病史或正準備換腎</strong>，可與醫師討論啟用。</td>
+        </tr>
+        <tr data-lamp="Y">
+          <td data-label="燈號"><span class="lamp lamp-y">! 黃燈</span></td>
+          <td data-label="常見情境"><strong>合併心房顫動（心跳亂）</strong></td>
+          <td data-label="建議">腎功能低於 30 分時，傳統評分表較不準確，須由醫師個別評估抗凝血藥種類與劑量；若洗腎中因心房顫動血壓不穩，也可討論導管電燒。</td>
+        </tr>
+        <tr data-lamp="R">
+          <td data-label="燈號"><span class="lamp lamp-r">✕ 紅燈</span></td>
+          <td data-label="常見情境"><strong>沒心臟病卻吃阿斯匹靈保養</strong></td>
+          <td data-label="建議">腎功能低於 60 分且沒有心血管疾病史者，<strong>不建議例行吃阿斯匹靈</strong>，以免增加胃出血或腦出血風險。</td>
+        </tr>
+        <tr data-lamp="R">
+          <td data-label="燈號"><span class="lamp lamp-r">✕ 紅燈</span></td>
+          <td data-label="常見情境"><strong>自行停藥或買止痛藥吃</strong></td>
+          <td data-label="建議">非類固醇消炎止痛藥（NSAIDs）與來路不明草藥極傷腎；血壓或血糖藥也切勿自行增減。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 05 -->
+  <section class="panel" id="s5">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <h2>每天做得到的「護心護腎 5 步驟」自我檢查表</h2>
+    </div>
+    <div class="check-list" id="careChecklist">
+      <label class="check-item"><input type="checkbox"><span><strong>1. 每天量血壓並寫下來</strong>：回診時拿紀錄給醫師看，比現場量一次更準確。</span></label>
+      <label class="check-item"><input type="checkbox"><span><strong>2. 飲食清淡少鹽、少沾醬</strong>：減少醃漬品、泡麵、火鍋湯底，保護血管也減少水腫。</span></label>
+      <label class="check-item"><input type="checkbox"><span><strong>3. 戒菸並每週規律散步</strong>：戒菸是保護心腎最划算的投資，搭配溫和有氧活動更佳。</span></label>
+      <label class="check-item"><input type="checkbox"><span><strong>4. 吃藥不自行停藥、不亂買止痛藥</strong>：就醫領藥或做顯影劑檢查前，主動告訴醫護人員自己有腎臟病。</span></label>
+      <label class="check-item"><input type="checkbox"><span><strong>5. 按時回診抽血驗尿</strong>：定期確認腎功能（eGFR）、尿蛋白（uACR）與血鉀數值。</span></label>
+    </div>
+    <div class="progress-wrap no-print"><div class="progress-bar" id="progBar"></div></div>
+    <div class="progress-msg no-print" id="progMsg">已勾選 0 / 5 項 — 從今天開始，每勾一項都是在幫心臟和腎臟加分！</div>
+  </section>
+
+  <!-- 06 -->
+  <section class="panel" id="s6">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <h2>何時必須立刻就醫？（紅旗警訊）</h2>
+    </div>
+    <div class="grid-2">
+      <div class="red-card">
+        <h3>[!] 1. 胸悶胸痛、喘不過氣或雙腳突然水腫</h3>
+        <p>可能是心衰竭積水或心肌缺血警訊，尤其平躺會喘、半夜喘醒或體重幾天內急增 2 公斤以上，請盡速就醫。</p>
+      </div>
+      <div class="red-card">
+        <h3>[!] 2. 嚴重頭暈、眼前發黑或站不穩</h3>
+        <p>可能是血壓過低、脫水或心律不整造成，請先坐下或躺下防跌倒，並聯繫醫療團隊或就醫評估。</p>
+      </div>
+      <div class="red-card">
+        <h3>[!] 3. 解黑便、血尿、牙齦或皮下異常瘀青出血</h3>
+        <p>若正在服用抗血小板藥或抗凝血藥，出現任何異常出血現象務必盡快回診或至急診檢查。</p>
+      </div>
+      <div class="red-card">
+        <h3>[!] 4. 四肢無力麻木、心跳忽慢忽快</h3>
+        <p>腎友若出現突發肌肉無力或心悸，須警覺<strong>高血鉀</strong>風險，應立即就醫抽血與做心電圖。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="panel" id="s7">
+    <div class="sec-head">
+      <div class="sec-num">07</div>
+      <h2>民眾常見問答（FAQ）</h2>
+    </div>
+
+    <details class="faq-item" open>
+      <summary>Q1：我沒有糖尿病，醫師為什麼也開「排糖藥（SGLT2 抑制劑）」給我？</summary>
+      <p>這類藥物最初用來降血糖，但後來發現它能幫腎臟「減壓」、幫心臟減少積水負擔。現在不管是保護腎臟還是治療心衰竭，就算沒有糖尿病也常會使用，請放心按醫囑服用。</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Q2：聽說吃阿斯匹靈可以「通血路」，我有腎臟病需要買來吃嗎？</summary>
+      <p><strong>不要自己買來吃！</strong>如果沒有得過心肌梗塞、裝過心臟支架或中風，腎友例行吃阿斯匹靈反而容易造成出血且保護效果不足。是否需要吃抗血小板藥，一定要由醫師評估。</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Q3：血壓量起來 118/72 mmHg，比指引寫的 120 還低一點，要停藥嗎？</summary>
+      <p>不用馬上自行停藥。120–129 mmHg 是治療的參考目標範圍，只要您沒有頭暈、站起來眼前發黑或精神不濟，可以先記錄下來，下次門診再讓醫師決定是否微調劑量。</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Q4：做心導管或電腦斷層要打顯影劑，腎臟會壞掉嗎？</summary>
+      <p>只要事前告知醫師您的腎功能狀況，醫療團隊會評估風險、補充水分並控制顯影劑用量。若是急性心臟病發作，千萬不要因為怕傷腎而延誤救命的檢查與治療。</p>
+    </details>
+
+    <h3 style="color:var(--title); margin:18px 0 8px;">權威參考來源</h3>
+    <ul style="margin:0; padding-left:20px; font-size:0.92rem;">
+      <li><a href="https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag098/8766283" target="_blank" rel="noopener">2026 ESC/ERA 心血管疾病與慢性腎臟病臨床指引（European Heart Journal）</a></li>
+      <li><a href="https://kdigo.org/guidelines/ckd-evaluation-and-management/" target="_blank" rel="noopener">KDIGO 2024 慢性腎臟病評估與照護指引官方專頁</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/38785209/" target="_blank" rel="noopener">FLOW 臨床試驗：Semaglutide 保護糖尿病腎病變實證（NEJM）</a></li>
+    </ul>
+
+    <div class="disclaimer">
+      <strong>醫療免責聲明：</strong>本衛教單張係依據 2026 ESC/ERA 與國際醫學指引整理之一般健康教育資訊，僅供民眾與家屬參考，無法取代醫師的專業診斷與個別化處方。每個人的腎功能、血壓與共病狀況不同，任何用藥調整請務必與您的主治醫師討論；若出現紅旗警訊請立即就醫。
+    </div>
+  </section>
+</main>
+
+<script>
+  // Safe localStorage wrapper
+  function safeGet(k) { try { return localStorage.getItem(k); } catch(e) { return null; } }
+  function safeSet(k, v) { try { localStorage.setItem(k, v); } catch(e) {} }
+
+  // Theme toggle (default light #FDF9E7)
+  (function() {
+    const root = document.documentElement;
+    const btn = document.getElementById('themeBtn');
+    const saved = safeGet('edu_ckd_theme');
+    if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+    function syncBtn() {
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      btn.textContent = isDark ? '☀️ 護眼淺黃' : '🌙 深色模式';
+    }
+    syncBtn();
+    btn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      safeSet('edu_ckd_theme', next);
+      syncBtn();
+    });
+  })();
+
+  // Font size A- / A+
+  (function() {
+    let size = parseInt(safeGet('edu_ckd_font') || '17', 10);
+    if (isNaN(size) || size < 14 || size > 24) size = 17;
+    function applySize() {
+      document.documentElement.style.setProperty('--base-size', size + 'px');
+      safeSet('edu_ckd_font', String(size));
+    }
+    applySize();
+    document.getElementById('fontMinus').addEventListener('click', () => { size = Math.max(14, size - 1); applySize(); });
+    document.getElementById('fontPlus').addEventListener('click', () => { size = Math.min(24, size + 1); applySize(); });
+  })();
+
+  // Print button
+  document.getElementById('printBtn').addEventListener('click', () => {
+    document.querySelectorAll('details.faq-item').forEach(d => d.open = true);
+    window.print();
+  });
+
+  // Traffic light filter
+  (function() {
+    const btns = document.querySelectorAll('.filter-btn');
+    const rows = document.querySelectorAll('#lampTable tbody tr');
+    btns.forEach(b => {
+      b.addEventListener('click', () => {
+        btns.forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        const f = b.getAttribute('data-lamp');
+        rows.forEach(r => {
+          r.style.display = (f === 'ALL' || r.getAttribute('data-lamp') === f) ? '' : 'none';
+        });
+      });
+    });
+  })();
+
+  // Interactive daily checklist
+  (function() {
+    const boxes = document.querySelectorAll('#careChecklist input[type="checkbox"]');
+    const bar = document.getElementById('progBar');
+    const msg = document.getElementById('progMsg');
+    function update() {
+      const done = Array.from(boxes).filter(b => b.checked).length;
+      const pct = Math.round((done / boxes.length) * 100);
+      bar.style.width = pct + '%';
+      if (done === boxes.length) {
+        msg.textContent = '太棒了！5 / 5 項全部達成，繼續保持就是最好的護心護腎處方！';
+      } else {
+        msg.textContent = `已勾選 ${done} / ${boxes.length} 項 — 每做到一項，都在幫心臟和腎臟加分！`;
+      }
+    }
+    boxes.forEach(b => b.addEventListener('change', update));
+  })();
+</script>
+</body>
+</html>
