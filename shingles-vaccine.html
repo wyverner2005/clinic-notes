@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>遠離「皮蛇」劇痛！帶狀疱疹疫苗（Shingrix）民眾衛教單張</title>
+<style>
+  :root {
+    --bg: #FDF9E7;
+    --surface: #FFFDF5;
+    --card: #FFFFFF;
+    --border: #E5DCB8;
+    --border-strong: #C9B97D;
+    --text: #1F2933;
+    --muted: #52606D;
+    --primary: #0F5C5C;
+    --primary-soft: #E6F4F1;
+    --accent: #B45309;
+    --accent-soft: #FEF3C7;
+    --danger: #991B1B;
+    --danger-soft: #FEF2F2;
+    --ok: #166534;
+    --ok-soft: #ECFDF5;
+    --shadow: 0 4px 14px rgba(15, 92, 92, 0.08);
+    --base-font: 17.5px;
+  }
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0D1117;
+    --surface: #131820;
+    --card: #161C24;
+    --border: #2B3340;
+    --border-strong: #414D60;
+    --text: #F0F4F8;
+    --muted: #BCC6D4;
+    --primary: #B4CFE8;
+    --primary-soft: #1B2838;
+    --accent: #EAB860;
+    --accent-soft: #2B2417;
+    --danger: #F5A3A3;
+    --danger-soft: #2E1B1F;
+    --ok: #93C5FD;
+    --ok-soft: #182738;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  }
+  [data-theme="dark"] .kpi-val {
+    color: #FFFFFF;
+  }
+  [data-theme="dark"] .btn-print {
+    background: #B4CFE8;
+    color: #0D1117;
+    border-color: #B4CFE8;
+  }
+  [data-theme="dark"] .btn-print:hover {
+    background: #CFE2F4;
+    color: #0D1117;
+  }
+  [data-theme="dark"] .calc-box {
+    background: #141E2B;
+    border-color: #3E5A7A;
+  }
+  [data-theme="dark"] .calc-res {
+    background: #161C24;
+    color: #F0F4F8;
+  }
+  [data-theme="dark"] .checklist li {
+    background: #161C24;
+    border-color: #2E3746;
+  }
+  [data-theme="dark"] .redflag-card {
+    background: #27181C;
+    border-color: #A8555C;
+  }
+  [data-theme="dark"] .disclaimer {
+    background: #221E15;
+    border-left-color: #D9A74A;
+    color: #F0F4F8;
+  }
+  [data-theme="dark"] details.faq-item {
+    background: #131820;
+    border-color: #2B3340;
+  }
+  [data-theme="dark"] th {
+    background: #1B2838;
+    color: #C4DCF2;
+  }
+  [data-theme="dark"] a {
+    color: #9EC5EA;
+  }
+  /* 深色模式 SVG 圖表柔和冰藍高對比配色 */
+  [data-theme="dark"] svg rect.bar-mild { fill: #46617D; }
+  [data-theme="dark"] svg rect.bar-mid { fill: #5E83A8; }
+  [data-theme="dark"] svg rect.bar-strong { fill: #93BBE0; }
+  [data-theme="dark"] svg rect.bar-warn { fill: #E5B567; }
+  [data-theme="dark"] svg rect.bar-danger { fill: #E58B8B; }
+  [data-theme="dark"] svg rect.bar-1dose { fill: #566375; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: var(--base-font); }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, sans-serif;
+    line-height: 1.78;
+    transition: background .25s, color .25s;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 900;
+    background: var(--surface); border-bottom: 1px solid var(--border);
+    padding: 10px 16px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  }
+  .pill {
+    display: inline-block; padding: 4px 12px; border-radius: 999px;
+    background: var(--primary-soft); color: var(--primary); font-weight: 700; font-size: 0.85rem;
+  }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    border: 1.5px solid var(--border-strong); background: var(--card); color: var(--text);
+    padding: 6px 13px; border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 0.88rem;
+  }
+  .btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+  [data-theme="dark"] .btn:hover { color: #111; }
+  .btn-print {
+    background: var(--primary); color: #fff; border-color: var(--primary);
+  }
+  [data-theme="dark"] .btn-print { color: #111; }
+  .container { max-width: 960px; margin: 0 auto; padding: 22px 16px 60px; }
+  .hero {
+    background: var(--card); border: 2px solid var(--border-strong); border-radius: 18px;
+    padding: 26px 24px; box-shadow: var(--shadow); margin-bottom: 22px;
+  }
+  .hero h1 { margin: 0 0 10px; font-size: 1.75rem; line-height: 1.32; color: var(--primary); }
+  .hero p { margin: 0 0 18px; color: var(--muted); font-size: 1rem; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .kpi-card {
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 13px;
+  }
+  .kpi-val { font-size: 1.32rem; font-weight: 800; color: var(--primary); }
+  .kpi-label { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+  .toc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px; }
+  .toc-item {
+    display: flex; align-items: center; gap: 9px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 13px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 0.9rem;
+  }
+  .toc-item:hover { border-color: var(--primary); }
+  .toc-num {
+    background: var(--primary); color: #fff; font-weight: 800; font-size: 0.78rem;
+    padding: 2px 7px; border-radius: 6px;
+  }
+  [data-theme="dark"] .toc-num { color: #111; }
+  .sec-frame {
+    background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
+    padding: 22px; margin-bottom: 22px; box-shadow: var(--shadow);
+  }
+  .sec-head {
+    display: flex; align-items: center; gap: 12px;
+    padding-bottom: 10px; margin-bottom: 16px; border-bottom: 2px solid var(--border);
+  }
+  .sec-num {
+    background: var(--primary); color: #fff; font-weight: 800; width: 36px; height: 36px;
+    border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  [data-theme="dark"] .sec-num { color: #111; }
+  .sec-head h2 { margin: 0; font-size: 1.28rem; color: var(--primary); }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 14px; }
+  .sub-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px 17px;
+  }
+  .sub-card h3 { margin: 0 0 8px; font-size: 1.04rem; color: var(--primary); }
+  .sub-card ul { margin: 0; padding-left: 20px; }
+  .sub-card li { margin-bottom: 6px; }
+  .svg-box {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 15px; margin: 14px 0; overflow-x: auto;
+  }
+  .svg-box svg { width: 100%; height: auto; display: block; }
+  .checklist { list-style: none; padding: 0; margin: 10px 0 0; }
+  .checklist li {
+    display: flex; align-items: flex-start; gap: 10px; padding: 9px 12px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px;
+  }
+  .checklist input[type="checkbox"] { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--primary); flex-shrink: 0; }
+  .check-summary {
+    margin-top: 10px; padding: 11px 14px; border-radius: 10px;
+    background: var(--ok-soft); border-left: 4px solid var(--ok); font-weight: 700;
+  }
+  .calc-box {
+    background: var(--primary-soft); border: 1.5px solid var(--primary); border-radius: 12px;
+    padding: 16px; margin: 14px 0;
+  }
+  .calc-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 10px; }
+  .calc-row select, .calc-row input {
+    padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border-strong);
+    background: var(--card); color: var(--text); font-size: 0.95rem;
+  }
+  .calc-res {
+    margin-top: 12px; padding: 12px; background: var(--card); border-radius: 8px;
+    border-left: 4px solid var(--primary); font-weight: 700;
+  }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .filter-btn {
+    padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border-strong);
+    background: var(--surface); color: var(--text); cursor: pointer; font-weight: 700; font-size: 0.85rem;
+  }
+  .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  [data-theme="dark"] .filter-btn.active { color: #111; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+  .redflag-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .redflag-card {
+    background: var(--danger-soft); border: 1.5px solid var(--danger); border-radius: 12px; padding: 14px 16px;
+  }
+  .redflag-card h4 { margin: 0 0 6px; color: var(--danger); font-size: 1rem; }
+  details.faq-item {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 15px; margin-bottom: 10px;
+  }
+  details.faq-item summary {
+    cursor: pointer; font-weight: 700; color: var(--primary); list-style: none;
+  }
+  details.faq-item summary::before { content: "Q. "; font-weight: 800; }
+  details.faq-item p { margin: 8px 0 0; }
+  .disclaimer {
+    margin-top: 18px; padding: 14px 16px; border-radius: 10px;
+    background: var(--accent-soft); border-left: 4px solid var(--accent); font-size: 0.9rem;
+  }
+  a { color: var(--primary); }
+
+  @media (max-width: 720px) {
+    html { font-size: 16.5px; }
+    .kpi-grid, .toc-grid, .grid-2, .redflag-grid { grid-template-columns: 1fr; }
+    .hero, .sec-frame { padding: 16px 14px; }
+    table.resp thead { display: none; }
+    table.resp tr {
+      display: block; border: 1px solid var(--border); border-radius: 10px;
+      margin-bottom: 10px; padding: 10px; background: var(--surface);
+    }
+    table.resp td {
+      display: flex; justify-content: space-between; gap: 10px;
+      border-bottom: 1px dashed var(--border); padding: 6px 2px; text-align: right;
+    }
+    table.resp td:last-child { border-bottom: none; }
+    table.resp td::before {
+      content: attr(data-label); font-weight: 700; color: var(--primary); text-align: left; flex-shrink: 0;
+    }
+  }
+
+  /* 高對比省墨黑白列印專屬樣式 */
+  @page { size: A4 portrait; margin: 12mm; }
+  @media print {
+    * {
+      background: #FFFFFF !important;
+      color: #000000 !important;
+      box-shadow: none !important;
+      text-shadow: none !important;
+    }
+    html { font-size: 11pt !important; }
+    body { line-height: 1.5 !important; }
+    .no-print, .topbar, .toc-grid, .filter-bar, .calc-row { display: none !important; }
+    .container { max-width: 100% !important; padding: 0 !important; }
+    .hero, .sec-frame, .sub-card, .kpi-card, .svg-box, .calc-box, .disclaimer {
+      border: 1px solid #000000 !important;
+      border-radius: 4px !important;
+      padding: 10px 12px !important;
+      margin-bottom: 10px !important;
+    }
+    .sec-num {
+      border: 1.5px solid #000000 !important;
+      font-weight: 800 !important;
+    }
+    .redflag-card {
+      border: 2px dashed #000000 !important;
+      padding: 10px 12px !important;
+    }
+    .redflag-card h4::before { content: "[!] "; font-weight: 800; }
+    .kpi-grid { grid-template-columns: repeat(4, 1fr) !important; gap: 8px !important; }
+    .grid-2, .redflag-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
+    table, tr, .sub-card, .redflag-card, .svg-box, details.faq-item {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+    #sideEffectTable tr { display: table-row !important; }
+    th { border-bottom: 2px solid #000000 !important; font-weight: 800 !important; }
+    td { border-bottom: 1px solid #555555 !important; }
+    details.faq-item { border: 1px solid #000000 !important; padding: 8px 10px !important; }
+    svg rect[fill]:not([fill="none"]):not([fill="transparent"]) {
+      fill: #E5E5E5 !important; stroke: #000000 !important; stroke-width: 1.2 !important;
+    }
+    svg rect.bar-strong { fill: #222222 !important; }
+    svg text { fill: #000000 !important; }
+  }
+</style>
+
+<style>
+.clinic-article-nav{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.95rem;font-weight:650}
+.clinic-article-nav a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em}
+</style>
+</head>
+<body>
+<header class="topbar no-print">
+  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+    <span class="pill">民眾衛教單張</span>
+    <span style="font-size:0.86rem;color:var(--muted);">帶狀疱疹疫苗（Shingrix）</span>
+  </div>
+  <div class="controls">
+    <button class="btn" type="button" onclick="changeFont(-1.5)" aria-label="縮小字體">A-</button>
+    <button class="btn" type="button" onclick="changeFont(1.5)" aria-label="放大字體">A+</button>
+    <button class="btn" id="themeToggle" type="button">深色模式</button>
+    <button class="btn btn-print" type="button" onclick="preparePrint()">黑白列印 / 存成 PDF</button>
+  </div>
+</header>
+<nav class="clinic-article-nav no-print" aria-label="診間小誌文章導覽">
+  <a href="./#topics">返回診間小誌 · 衛教文章</a>
+  <a href="heart-kidney-health.html">閱讀護心護腎最新指南</a>
+</nav>
+
+
+<main class="container">
+  <section class="hero">
+    <h1>遠離「皮蛇」劇痛！帶狀疱疹疫苗（Shingrix）民眾衛教指南</h1>
+    <p>俗稱「皮蛇」的帶狀疱疹，不只會起水泡，更可能留下持續數月甚至數年的「神經抽痛」。新版非活性帶狀疱疹疫苗 Shingrix 保護力高達 7–9 成，是 50 歲以上長輩與免疫力較弱族群的重要保護傘。</p>
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val">50 歲以上</div>
+        <div class="kpi-label">一般成人常規建議接種（免疫較弱者 18–19 歲起即可）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">共打 2 劑</div>
+        <div class="kpi-label">手臂肌肉注射，一般間隔 2–6 個月</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">保護力逾 10 年</div>
+        <div class="kpi-label">大幅降低皮蛇與長期神經痛風險</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">非活性疫苗</div>
+        <div class="kpi-label">不含活病毒，不會因打針而得皮蛇</div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="toc-grid no-print" aria-label="快速目錄">
+    <a class="toc-item" href="#edu-01"><span class="toc-num">01</span>認識「皮蛇」與神經痛</a>
+    <a class="toc-item" href="#edu-02"><span class="toc-num">02</span>誰該打？2 劑怎麼算時間</a>
+    <a class="toc-item" href="#edu-03"><span class="toc-num">03</span>為什麼一定要打滿 2 劑</a>
+    <a class="toc-item" href="#edu-04"><span class="toc-num">04</span>打完常見反應與照護</a>
+    <a class="toc-item" href="#edu-05"><span class="toc-num">05</span>暫緩接種與就醫警訊</a>
+    <a class="toc-item" href="#edu-06"><span class="toc-num">06</span>民眾最常問的 6 個問題</a>
+  </nav>
+
+  <!-- 01 -->
+  <section class="sec-frame" id="edu-01">
+    <div class="sec-head"><div class="sec-num">01</div><h2>什麼是「皮蛇」？為什麼 50 歲後要特別小心？</h2></div>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h3>小時候的水痘病毒，一直躲在神經裡</h3>
+        <ul>
+          <li>只要小時候得過水痘，病毒並不會完全消失，而是「冬眠」在脊椎或臉部的神經節裡。</li>
+          <li><strong>50 歲以後</strong>，或是因為生病、吃類固醇、化療、長期疲勞導致免疫力下降，病毒就會醒過來，沿著神經長出一條會痛的水泡，也就是俗稱的「皮蛇」。</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h3>最怕的不是水泡，而是「疱疹後神經痛」</h3>
+        <ul>
+          <li>水泡通常幾週會結痂，但部分人會留下<strong>像電擊、火燒、針刺般的神經抽痛</strong>（醫學稱 PHN），穿衣服摩擦或吹到風都痛，嚴重影響睡眠與生活品質。</li>
+          <li>如果皮蛇長在<strong>眼睛周圍</strong>（眼部帶狀疱疹），更可能威脅視力。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 760 235" role="img" aria-label="年齡越大得皮蛇與神經痛風險越高圖解">
+        <text x="16" y="24" font-size="15.5" font-weight="800" fill="currentColor">年紀越大，得「皮蛇」與長期神經痛的機會明顯上升（每千人年發生率）</text>
+        <line x1="56" y1="192" x2="735" y2="192" stroke="currentColor" stroke-opacity="0.35"/>
+        <!-- 7 age groups: 20, 30, 40, 50, 60, 70, >=80 -->
+        <g transform="translate(80,0)">
+          <rect x="0" y="175" width="52" height="17" rx="4" fill="#A7D7C5" class="bar-mild"/>
+          <text x="26" y="169" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">1.3</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" fill="currentColor">20歲</text>
+        </g>
+        <g transform="translate(172,0)">
+          <rect x="0" y="170" width="52" height="22" rx="4" fill="#A7D7C5" class="bar-mild"/>
+          <text x="26" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">1.6</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" fill="currentColor">30歲</text>
+        </g>
+        <g transform="translate(264,0)">
+          <rect x="0" y="163" width="52" height="29" rx="4" fill="#74B49B" class="bar-mid"/>
+          <text x="26" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">2.1</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" fill="currentColor">40歲</text>
+        </g>
+        <g transform="translate(356,0)">
+          <rect x="0" y="135" width="52" height="57" rx="4" fill="#0F5C5C" class="bar-strong"/>
+          <text x="26" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">4.1</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">50歲起</text>
+        </g>
+        <g transform="translate(448,0)">
+          <rect x="0" y="111" width="52" height="81" rx="4" fill="#0F5C5C" class="bar-strong"/>
+          <text x="26" y="104" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">5.9</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">60歲</text>
+        </g>
+        <g transform="translate(540,0)">
+          <rect x="0" y="76" width="52" height="116" rx="4" fill="#B45309" class="bar-strong bar-warn"/>
+          <text x="26" y="69" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">8.5</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">70歲</text>
+        </g>
+        <g transform="translate(632,0)">
+          <rect x="0" y="48" width="52" height="144" rx="4" fill="#991B1B" class="bar-strong bar-danger"/>
+          <text x="26" y="41" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">10.5</text>
+          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">80歲以上</text>
+        </g>
+        <line x1="336" y1="45" x2="336" y2="195" stroke="currentColor" stroke-dasharray="5 4" stroke-width="1.5"/>
+        <text x="344" y="62" font-size="12.5" font-weight="800" fill="currentColor">→ 50 歲起風險大幅攀升，建議提早接種</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="sec-frame" id="edu-02">
+    <div class="sec-head"><div class="sec-num">02</div><h2>誰建議接種？共打幾劑、怎麼算時間？</h2></div>
+    <div class="sub-card" style="margin-bottom:14px;">
+      <h3>快速自我檢核：以下只要符合任一項，就建議與醫師討論接種</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>年滿 50 歲以上的成人</strong>（不論以前有沒有長過水痘或皮蛇）。</span></li>
+        <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>年滿 18–19 歲以上、免疫力較弱者</strong>（例如癌症治療、器官移植、自體免疫疾病、使用類固醇或免疫抑制藥物）。</span></li>
+        <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>曾經得過皮蛇</strong>（避免再次復發，建議等皮疹完全痊癒後，依醫師建議時間接種）。</span></li>
+        <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>以前打過舊款「活性」帶狀疱疹疫苗（Zostavax）</strong>，想獲得更持久保護力。</span></li>
+      </ul>
+      <div class="check-summary" id="chkSummary">勾選上方符合您的項目，查看個人化提醒。</div>
+    </div>
+
+    <div class="calc-box">
+      <strong>第 2 劑回診時間小工具（共打 2 劑，打在上臂肌肉）</strong>
+      <p style="margin:6px 0 0;font-size:0.93rem;">一般人第 1 劑與第 2 劑間隔 <strong>2 至 6 個月</strong>；免疫力較弱族群可縮短至 <strong>1 至 2 個月</strong>。<strong>如果不小心超過 6 個月才打第 2 劑，不用重新打第 1 劑</strong>，直接補打第 2 劑依然有效！</p>
+      <div class="calc-row">
+        <label>我的身分：
+          <select id="eduGroup" onchange="calcEduDate()">
+            <option value="std">一般 50 歲以上成人（隔 2–6 個月）</option>
+            <option value="ic">免疫力較弱族群（隔 1–2 個月）</option>
+          </select>
+        </label>
+        <label>第 1 劑日期：
+          <input type="date" id="eduDose1" onchange="calcEduDate()">
+        </label>
+      </div>
+      <div class="calc-res" id="eduCalcOut">輸入第 1 劑接種日期，自動算出第 2 劑建議回診區間。</div>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="sec-frame" id="edu-03">
+    <div class="sec-head"><div class="sec-num">03</div><h2>保護力有多好？為什麼一定要打滿 2 劑？</h2></div>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h3>打滿 2 劑：保護力高又持久</h3>
+        <ul>
+          <li>大型臨床試驗顯示，50 歲以上打滿 2 劑的保護力超過 <strong>9 成（97.2%）</strong>，70 歲以上預防長期神經痛也接近 <strong>9 成（89%）</strong>。</li>
+          <li>真實世界追蹤近 200 萬人證實，打滿 2 劑保護力穩定維持在 <strong>7 至 8 成以上</strong>，長期追蹤到 <strong>第 11 年仍保有約 8 成保護力</strong>。</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h3>只打 1 劑：第 2 年保護力明顯縮水</h3>
+        <ul>
+          <li>真實世界研究發現，如果只打 1 劑，第 1 年保護力約 70%，但到了第 2–4 年會<strong>大幅下降到 45–52%</strong>。</li>
+          <li><strong>結論</strong>：為了讓保護傘撐得久、有效防範惱人的神經痛，務必記得回診完成第 2 劑！</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 760 225" role="img" aria-label="只打1劑與打滿2劑保護力比較圖">
+        <text x="16" y="24" font-size="15.5" font-weight="800" fill="currentColor">真實世界 4 年追蹤：打滿 2 劑 vs. 只打 1 劑保護力比較（Zerbo 2024）</text>
+        <!-- Legend -->
+        <rect x="460" y="38" width="14" height="14" rx="2" fill="#CBD5E1" class="bar-1dose"/>
+        <text x="480" y="50" font-size="12" fill="currentColor">只打 1 劑</text>
+        <rect x="565" y="38" width="14" height="14" rx="2" fill="#0F5C5C" class="bar-strong"/>
+        <text x="585" y="50" font-size="12" font-weight="700" fill="currentColor">打滿 2 劑（穩定保護）</text>
+        <line x1="52" y1="185" x2="730" y2="185" stroke="currentColor" stroke-opacity="0.35"/>
+        <!-- Year 1: 70 vs 79 -->
+        <g transform="translate(95,0)">
+          <rect x="0" y="101" width="44" height="84" rx="4" fill="#CBD5E1" class="bar-1dose"/>
+          <text x="22" y="95" text-anchor="middle" font-size="12" fill="currentColor">70%</text>
+          <rect x="52" y="90" width="44" height="95" rx="4" fill="#0F5C5C" class="bar-strong"/>
+          <text x="74" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">79%</text>
+          <text x="48" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">第 1 年</text>
+        </g>
+        <!-- Year 2: 45 vs 75 -->
+        <g transform="translate(260,0)">
+          <rect x="0" y="131" width="44" height="54" rx="4" fill="#CBD5E1" class="bar-1dose"/>
+          <text x="22" y="125" text-anchor="middle" font-size="12" fill="currentColor">45%</text>
+          <rect x="52" y="95" width="44" height="90" rx="4" fill="#0F5C5C" class="bar-strong"/>
+          <text x="74" y="89" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">75%</text>
+          <text x="48" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">第 2 年</text>
+        </g>
+        <!-- Year 3: 48 vs 73 -->
+        <g transform="translate(425,0)">
+          <rect x="0" y="127" width="44" height="58" rx="4" fill="#CBD5E1" class="bar-1dose"/>
+          <text x="22" y="121" text-anchor="middle" font-size="12" fill="currentColor">48%</text>
+          <rect x="52" y="97" width="44" height="88" rx="4" fill="#0F5C5C" class="bar-strong"/>
+          <text x="74" y="91" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">73%</text>
+          <text x="48" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">第 3 年</text>
+        </g>
+        <!-- Year 4+: 52 vs 73 -->
+        <g transform="translate(590,0)">
+          <rect x="0" y="123" width="44" height="62" rx="4" fill="#CBD5E1" class="bar-1dose"/>
+          <text x="22" y="117" text-anchor="middle" font-size="12" fill="currentColor">52%</text>
+          <rect x="52" y="97" width="44" height="88" rx="4" fill="#0F5C5C" class="bar-strong"/>
+          <text x="74" y="91" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">73%</text>
+          <text x="48" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">第 4 年</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="sec-frame" id="edu-04">
+    <div class="sec-head"><div class="sec-num">04</div><h2>打完疫苗常見反應與居家照護</h2></div>
+    <p>因為疫苗含有加強保護力的佐劑，打完後身體啟動免疫系統時，可能會有 <strong>1 到 3 天的痠痛或疲倦感</strong>，這代表免疫系統正在工作，通常很快就會恢復。<strong>70 歲以上長輩的不適比例反而比 50–69 歲更低！</strong></p>
+
+    <div class="filter-bar no-print">
+      <button class="filter-btn active" onclick="filterEdu('all', this)">全部反應</button>
+      <button class="filter-btn" onclick="filterEdu('local', this)">打針部位</button>
+      <button class="filter-btn" onclick="filterEdu('body', this)">全身反應</button>
+    </div>
+
+    <table class="resp" id="sideEffectTable">
+      <thead>
+        <tr>
+          <th>常見反應類型</th>
+          <th>大概有多常見？</th>
+          <th>在家可以怎麼舒緩？</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-cat="local">
+          <td data-label="反應類型"><strong>打針處痠痛、微紅腫</strong></td>
+          <td data-label="常見程度">最常見（約 7–8 成）</td>
+          <td data-label="舒緩方式">可局部冷敷減緩腫痛，手臂自然活動即可，避免用力揉搓注射處。</td>
+        </tr>
+        <tr data-cat="body">
+          <td data-label="反應類型"><strong>肌肉痠痛、疲倦想睡</strong></td>
+          <td data-label="常見程度">常見（約 4–5 成）</td>
+          <td data-label="舒緩方式">打完疫苗後 1–2 天建議多休息、避免搬重物或劇烈運動。</td>
+        </tr>
+        <tr data-cat="body">
+          <td data-label="反應類型"><strong>頭痛、畏寒或輕微發燒</strong></td>
+          <td data-label="常見程度">約 2–4 成（第 2 劑較易出現）</td>
+          <td data-label="舒緩方式">多補充溫開水；若影響作息，可依醫師或藥師建議服用止痛退燒藥（如乙醯胺酚）。</td>
+        </tr>
+        <tr data-cat="body">
+          <td data-label="反應類型"><strong>腸胃微不適、食慾略減</strong></td>
+          <td data-label="常見程度">約 1–2 成</td>
+          <td data-label="舒緩方式">採清淡飲食、少量多餐，大多 1–3 天內自然消退。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 05 -->
+  <section class="sec-frame" id="edu-05">
+    <div class="sec-head"><div class="sec-num">05</div><h2>哪些情況先暫緩？何時需要立刻就醫？</h2></div>
+    <div class="redflag-grid">
+      <div class="redflag-card">
+        <h4>曾對疫苗成分嚴重過敏</h4>
+        <p style="margin:0;">若曾對本疫苗任何成分或第 1 劑發生嚴重過敏（如呼吸困難、臉部或喉嚨腫脹、全身蕁麻疹），不可再接種。</p>
+      </div>
+      <div class="redflag-card">
+        <h4>目前正在發作「皮蛇」</h4>
+        <p style="margin:0;">疫苗是用來「預防」而非「治療」。若身上正長帶狀疱疹水泡，請先配合醫師治療，等痊癒後再預約打針。</p>
+      </div>
+      <div class="redflag-card">
+        <h4>懷孕中建議產後再打</h4>
+        <p style="margin:0;">懷孕期間目前缺乏足夠研究資料，一般建議<strong>等生產完再接種</strong>；產後哺乳期間則可以安心施打。</p>
+      </div>
+      <div class="redflag-card">
+        <h4>接種後出現異常警訊請速就醫</h4>
+        <p style="margin:0;">若打完後出現呼吸急促、持續高燒不退，或罕見的<strong>雙腳／四肢無力、麻木感</strong>（極罕見之神經反應），請立即就醫評估。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section class="sec-frame" id="edu-06">
+    <div class="sec-head"><div class="sec-num">06</div><h2>民眾最常問的 6 個問題（點擊展開）</h2></div>
+    <details class="faq-item" open>
+      <summary>我以前已經得過「皮蛇」，還需要打疫苗嗎？</summary>
+      <p><strong>需要。</strong>皮蛇有可能復發，打疫苗可以大幅降低再次發作的機會。若剛發作過，須等水泡與症狀完全痊癒後再接種（若曾長在眼睛周圍，醫師通常會建議間隔約 1 年再打）。</p>
+    </details>
+    <details class="faq-item">
+      <summary>我以前打過舊款帶狀疱疹疫苗（Zostavax），還要打 Shingrix 嗎？</summary>
+      <p><strong>建議補打。</strong>舊款活性疫苗的保護力會隨時間下降，建議在打完舊疫苗至少 8 週後，完整接種 2 劑 Shingrix 以獲得更高、更持久的保護。</p>
+    </details>
+    <details class="faq-item">
+      <summary>忘記打第 2 劑、超過 6 個月了，要全部重打嗎？</summary>
+      <p><strong>不用重打！</strong>研究顯示即使超過 6 個月才補打第 2 劑，保護效果並不會變差，只要盡快安排補打第 2 劑即可。</p>
+    </details>
+    <details class="faq-item">
+      <summary>可以和流感疫苗、肺炎鏈球菌疫苗同一天一起打嗎？</summary>
+      <p><strong>可以。</strong>可以同一天打在不同隻手臂，不會互相影響效果。不過如果擔心兩針加起來手臂痠痛或疲倦感較明顯，也可以和醫師討論分開幾天施打。</p>
+    </details>
+    <details class="faq-item">
+      <summary>我不確定小時候有沒有長過水痘，打針前要先抽血檢查嗎？</summary>
+      <p><strong>不需要。</strong>台灣多數成年人幾乎都曾接觸過水痘病毒，且抽血抗體會隨年紀變淡而測不準，醫學指引不建議打針前特別驗血。</p>
+    </details>
+    <details class="faq-item">
+      <summary>這支疫苗可以拿來預防小朋友或大人長「水痘」嗎？</summary>
+      <p><strong>不行。</strong>Shingrix 專門用來預防「帶狀疱疹（皮蛇）」及神經痛，不適用於預防初次感染的水痘；若要預防水痘，請接種專用的水痘疫苗。</p>
+    </details>
+
+    <div class="disclaimer">
+      <strong>友善醫療提醒</strong>：本衛教單張僅供一般健康知識參考，無法取代醫師的專業診斷與個別化評估。接種前請主動告知醫師您的慢性病史、過敏史與正在使用的藥物。<br>
+      權威參考來源：<a href="https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA" target="_blank">衛生福利部疾病管制署（帶狀疱疹疫苗）</a> ｜ <a href="https://www.cdc.gov/shingles/vaccines/index.html" target="_blank">美國 CDC 民眾衛教專頁</a> ｜ <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0280849d-5c78-4a9d-8941-4eab429f6bd8" target="_blank">美國 FDA Shingrix 仿單</a>
+    </div>
+  </section>
+</main>
+
+<script>
+  (function() {
+    const root = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    let baseSize = 17.5;
+    function applyTheme(t) {
+      if (t === 'dark') {
+        root.setAttribute('data-theme', 'dark');
+        btn.textContent = '護眼淺黃';
+      } else {
+        root.removeAttribute('data-theme');
+        btn.textContent = '深色模式';
+      }
+      try { localStorage.setItem('edu_shingrix_theme', t); } catch(e) {}
+    }
+    let saved = 'light';
+    try { saved = localStorage.getItem('edu_shingrix_theme') || 'light'; } catch(e) {}
+    applyTheme(saved);
+    btn.addEventListener('click', function() {
+      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+
+    window.changeFont = function(delta) {
+      baseSize = Math.min(22, Math.max(14.5, baseSize + delta));
+      root.style.setProperty('--base-font', baseSize + 'px');
+    };
+
+    const d1 = document.getElementById('eduDose1');
+    d1.value = new Date().toISOString().slice(0, 10);
+    calcEduDate();
+  })();
+
+  function addMonths(dateStr, m) {
+    const d = new Date(dateStr + 'T00:00:00');
+    d.setMonth(d.getMonth() + m);
+    return d.toISOString().slice(0, 10);
+  }
+  function calcEduDate() {
+    const grp = document.getElementById('eduGroup').value;
+    const v = document.getElementById('eduDose1').value;
+    const out = document.getElementById('eduCalcOut');
+    if (!v) return;
+    if (grp === 'std') {
+      out.innerHTML = '建議第 2 劑回診時間：<strong>' + addMonths(v, 2) + ' ～ ' + addMonths(v, 6) + '</strong>（間隔 2 至 6 個月）。記得在行事曆設好提醒喔！';
+    } else {
+      out.innerHTML = '建議第 2 劑回診時間：<strong>' + addMonths(v, 1) + ' ～ ' + addMonths(v, 2) + '</strong>（免疫力較弱者可提早於 1 至 2 個月完成）。';
+    }
+  }
+  function updateCheck() {
+    const n = document.querySelectorAll('.edu-chk:checked').length;
+    const box = document.getElementById('chkSummary');
+    if (n === 0) {
+      box.textContent = '勾選上方符合您的項目，查看個人化提醒。';
+    } else {
+      box.textContent = '您符合 ' + n + ' 項建議接種條件！建議下次看診時向醫師諮詢預約施打帶狀疱疹疫苗。';
+    }
+  }
+  function filterEdu(cat, el) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    el.classList.add('active');
+    document.querySelectorAll('#sideEffectTable tbody tr').forEach(tr => {
+      tr.style.display = (cat === 'all' || tr.dataset.cat === cat) ? '' : 'none';
+    });
+  }
+  function preparePrint() {
+    document.querySelectorAll('details.faq-item').forEach(d => d.setAttribute('open', 'open'));
+    document.querySelectorAll('#sideEffectTable tbody tr').forEach(tr => tr.style.display = '');
+    window.print();
+  }
+</script>
+</body>
+</html>
