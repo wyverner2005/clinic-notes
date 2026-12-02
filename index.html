@@ -32,7 +32,12 @@ h1{font-size:clamp(3.3rem,6.8vw,5.8rem);letter-spacing:.065em;white-space:nowrap
 .cta:hover{background:#4b5d42}
 .cover{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);border-radius:4px;background:#f9f3e6}
 .topics{padding:38px 0 64px;border-top:1px solid var(--line)}
-.empty-note{margin-top:12px;color:var(--muted)}
+.article-list{list-style:none;padding:0;margin:22px 0 0;border-top:1px solid var(--line)}
+.article-list li{border-bottom:1px solid var(--line)}
+.article-list a{display:block;padding:18px 0;text-decoration:none}
+.article-list a:hover .article-title{text-decoration:underline}
+.article-title{display:block;font:700 clamp(1.15rem,2.6vw,1.45rem)/1.45 var(--display)}
+.article-summary{display:block;margin-top:5px;color:var(--muted);font-size:.98rem}
 .about p{color:var(--muted)}
 h2{font-size:clamp(1.85rem,4.2vw,2.7rem);letter-spacing:.06em}
 .about{display:grid;grid-template-columns:1fr 2fr;gap:24px;border-top:1px solid var(--line);padding:40px 0 50px}
@@ -65,7 +70,10 @@ footer .shell{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 
 </section>
 <section class="topics" id="topics" aria-labelledby="topics-title">
   <h2 id="topics-title">衛教文章</h2>
-  <p class="empty-note">文章準備中。</p>
+  <ul class="article-list">
+    <li><a href="shingles-vaccine.html"><span class="article-title">帶狀疱疹疫苗（Shingrix）</span><span class="article-summary">接種前常見的問題、接種時程與接種後的反應。</span></a></li>
+    <li><a href="heart-kidney-health.html"><span class="article-title">護心護腎最新指南｜民眾版</span><span class="article-summary">從定期檢查到日常照護，了解心臟與腎臟如何一起照顧。</span></a></li>
+  </ul>
 </section>
 <section class="about" id="about" aria-labelledby="about-title">
   <h2 id="about-title">關於小誌</h2>
