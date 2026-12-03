@@ -177,6 +177,18 @@
     padding: 15px; margin: 14px 0; overflow-x: auto;
   }
   .svg-box svg { width: 100%; height: auto; display: block; }
+  .article-illustration {
+    max-width: 700px; margin: 22px auto; padding: 0;
+    border: 1px solid var(--border); border-radius: 14px;
+    overflow: hidden; background: var(--surface);
+  }
+  .article-illustration > a { display: block; background: #FDF9E7; }
+  .article-illustration > a:focus-visible { outline: 4px solid var(--primary); outline-offset: -4px; }
+  .article-illustration img { display: block; width: 100%; height: auto; }
+  .article-illustration figcaption { padding: 14px 16px; font-size: .94rem; }
+  .article-illustration h3 { margin: 0 0 6px; font-size: 1.06rem; color: var(--primary); }
+  .article-illustration p { margin: 0; }
+  .illustration-hint { display: inline-block; margin-top: 8px; font-size: .86rem; text-underline-offset: .2em; }
   .checklist { list-style: none; padding: 0; margin: 10px 0 0; }
   .checklist li {
     display: flex; align-items: flex-start; gap: 10px; padding: 9px 12px;
@@ -292,6 +304,9 @@
     }
     svg rect.bar-strong { fill: #222222 !important; }
     svg text { fill: #000000 !important; }
+    .article-illustration { max-width: 145mm; break-inside: avoid; page-break-inside: avoid; }
+    .article-illustration img { width: auto; max-width: 100%; max-height: 175mm; margin: 0 auto; }
+    .article-illustration figcaption { padding: 6px 10px; }
   }
 </style>
 
@@ -372,6 +387,20 @@
       </div>
     </div>
 
+    <figure class="article-illustration" id="shingles-explained">
+      <a href="assets/images/shingles-virus-and-nerve-pain.webp" target="_blank" rel="noopener" aria-label="放大圖解：皮蛇為什麼會找上我（另開分頁）">
+        <img src="assets/images/shingles-virus-and-nerve-pain.webp"
+          srcset="assets/images/shingles-virus-and-nerve-pain-560.webp 560w, assets/images/shingles-virus-and-nerve-pain.webp 1086w"
+          sizes="(max-width: 720px) calc(100vw - 64px), 700px" width="1086" height="1448"
+          decoding="async" alt="皮蛇形成三步驟：得過水痘後病毒潛伏在神經內，年齡增長或免疫力下降時可能再活化，在身體單側形成帶狀疼痛水泡；即使水泡消退，部分人仍可能持續神經痛。疫苗可降低皮蛇及後續神經痛風險。">
+      </a>
+      <figcaption>
+        <h3>圖解｜從水痘到皮蛇，痛的不只是皮膚</h3>
+        <p>皮蛇是體內潛伏的水痘病毒再次活躍。水泡消退後，受影響的神經仍可能持續疼痛；接種疫苗的目的，是降低發病與後續神經痛的風險。</p>
+        <a class="illustration-hint no-print" href="assets/images/shingles-virus-and-nerve-pain.webp" target="_blank" rel="noopener">點圖放大閱讀（另開分頁）</a>
+      </figcaption>
+    </figure>
+
     <div class="svg-box">
       <svg viewBox="0 0 760 235" role="img" aria-label="年齡越大得皮蛇與神經痛風險越高圖解">
         <text x="16" y="24" font-size="15.5" font-weight="800" fill="currentColor">年紀越大，得「皮蛇」與長期神經痛的機會明顯上升（每千人年發生率）</text>
@@ -421,6 +450,19 @@
   <!-- 02 -->
   <section class="sec-frame" id="edu-02">
     <div class="sec-head"><div class="sec-num">02</div><h2>誰建議接種？共打幾劑、怎麼算時間？</h2></div>
+    <figure class="article-illustration" id="vaccine-explained">
+      <a href="assets/images/shingles-vaccine-guide.webp" target="_blank" rel="noopener" aria-label="放大圖解：皮蛇疫苗接種前重點（另開分頁）">
+        <img src="assets/images/shingles-vaccine-guide.webp"
+          srcset="assets/images/shingles-vaccine-guide-560.webp 560w, assets/images/shingles-vaccine-guide.webp 1086w"
+          sizes="(max-width: 720px) calc(100vw - 64px), 700px" width="1086" height="1448"
+          loading="lazy" decoding="async" alt="台灣帶狀疱疹疫苗接種重點：50歲以上成人及18歲以上免疫功能低下者可由醫師評估接種；共2劑，一般間隔2至6個月，免疫功能低下者經評估可縮短為1至2個月。第2劑逾期不用重打，應安排補打。痠痛疲倦多在2至3天內緩解；呼吸困難或臉、喉嚨腫脹需立即就醫。">
+      </a>
+      <figcaption>
+        <h3>圖解｜先評估、打滿兩劑、記下回診時間</h3>
+        <p>台灣建議 50 歲以上成人，以及 18 歲以上免疫功能低下者與醫師討論接種。一般兩劑間隔 2–6 個月；免疫功能低下者的接種時機與間隔，應配合疾病及治療安排個別評估。可使用下方工具記下第 2 劑回診區間。</p>
+        <a class="illustration-hint no-print" href="assets/images/shingles-vaccine-guide.webp" target="_blank" rel="noopener">點圖放大閱讀（另開分頁）</a>
+      </figcaption>
+    </figure>
     <div class="sub-card" style="margin-bottom:14px;">
       <h3>快速自我檢核：以下只要符合任一項，就建議與醫師討論接種</h3>
       <ul class="checklist">
