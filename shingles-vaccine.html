@@ -178,16 +178,19 @@
   }
   .svg-box svg { width: 100%; height: auto; display: block; }
   .article-illustration {
-    max-width: 700px; margin: 22px auto; padding: 0;
+    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    align-items: center; margin: 22px 0; padding: 0;
     border: 1px solid var(--border); border-radius: 14px;
     overflow: hidden; background: var(--surface);
   }
-  .article-illustration > a { display: block; background: #FDF9E7; }
+  .article-illustration > a { display: block; min-width: 0; background: #FDF9E7; }
   .article-illustration > a:focus-visible { outline: 4px solid var(--primary); outline-offset: -4px; }
   .article-illustration img { display: block; width: 100%; height: auto; }
-  .article-illustration figcaption { padding: 14px 16px; font-size: .94rem; }
+  .article-illustration figcaption { min-width: 0; padding: 18px 20px; font-size: 1rem; }
   .article-illustration h3 { margin: 0 0 6px; font-size: 1.06rem; color: var(--primary); }
-  .article-illustration p { margin: 0; }
+  .article-illustration p { margin: 0 0 10px; }
+  .article-illustration p:last-of-type { margin-bottom: 0; }
+  .illustration-note { margin-top: 12px; color: var(--muted); font-size: .8rem; }
   .illustration-hint { display: inline-block; margin-top: 8px; font-size: .86rem; text-underline-offset: .2em; }
   .checklist { list-style: none; padding: 0; margin: 10px 0 0; }
   .checklist li {
@@ -246,6 +249,8 @@
     html { font-size: 16.5px; }
     .kpi-grid, .toc-grid, .grid-2, .redflag-grid { grid-template-columns: 1fr; }
     .hero, .sec-frame { padding: 16px 14px; }
+    .article-illustration { grid-template-columns: 1fr; }
+    .article-illustration figcaption { padding: 16px; }
     table.resp thead { display: none; }
     table.resp tr {
       display: block; border: 1px solid var(--border); border-radius: 10px;
@@ -304,7 +309,7 @@
     }
     svg rect.bar-strong { fill: #222222 !important; }
     svg text { fill: #000000 !important; }
-    .article-illustration { max-width: 145mm; break-inside: avoid; page-break-inside: avoid; }
+    .article-illustration { grid-template-columns: 1fr 1fr; max-width: 100%; break-inside: avoid; page-break-inside: avoid; }
     .article-illustration img { width: auto; max-width: 100%; max-height: 175mm; margin: 0 auto; }
     .article-illustration figcaption { padding: 6px 10px; }
   }
@@ -388,16 +393,18 @@
     </div>
 
     <figure class="article-illustration" id="shingles-explained">
-      <a href="assets/images/shingles-virus-and-nerve-pain.webp" target="_blank" rel="noopener" aria-label="放大圖解：皮蛇為什麼會找上我（另開分頁）">
-        <img src="assets/images/shingles-virus-and-nerve-pain.webp"
-          srcset="assets/images/shingles-virus-and-nerve-pain-560.webp 560w, assets/images/shingles-virus-and-nerve-pain.webp 1086w"
-          sizes="(max-width: 720px) calc(100vw - 64px), 700px" width="1086" height="1448"
-          decoding="async" alt="皮蛇形成三步驟：得過水痘後病毒潛伏在神經內，年齡增長或免疫力下降時可能再活化，在身體單側形成帶狀疼痛水泡；即使水泡消退，部分人仍可能持續神經痛。疫苗可降低皮蛇及後續神經痛風險。">
+      <a href="assets/images/shingles-flank-illustration.webp" target="_blank" rel="noopener" aria-label="放大情境插畫：為什麼水泡消退，還會痛？（另開分頁）">
+        <img src="assets/images/shingles-flank-illustration.webp"
+          srcset="assets/images/shingles-flank-illustration-560.webp 560w, assets/images/shingles-flank-illustration.webp 1200w"
+          sizes="(max-width: 720px) calc(100vw - 64px), 440px" width="1200" height="800"
+          decoding="async" alt="長者掀起衣服查看腰部單側、帶狀分布的紅疹與水泡。">
       </a>
       <figcaption>
-        <h3>圖解｜從水痘到皮蛇，痛的不只是皮膚</h3>
-        <p>皮蛇是體內潛伏的水痘病毒再次活躍。水泡消退後，受影響的神經仍可能持續疼痛；接種疫苗的目的，是降低發病與後續神經痛的風險。</p>
-        <a class="illustration-hint no-print" href="assets/images/shingles-virus-and-nerve-pain.webp" target="_blank" rel="noopener">點圖放大閱讀（另開分頁）</a>
+        <h3>為什麼水泡消退，還會痛？</h3>
+        <p>皮蛇常沿著<strong>身體單側</strong>出現一小片帶狀紅疹、水泡，並伴隨灼熱或刺痛。這是潛伏的水痘病毒再度活躍、影響神經所造成的。</p>
+        <p>即使皮膚已經結痂、看起來痊癒，部分人的神經仍會持續疼痛，像被電到、火燒或針刺，甚至影響穿衣與睡眠。</p>
+        <div class="illustration-note">情境插畫：示意常見外觀，實際皮疹與疼痛表現因人而異。</div>
+        <a class="illustration-hint no-print" href="assets/images/shingles-flank-illustration.webp" target="_blank" rel="noopener">放大插畫（另開分頁）</a>
       </figcaption>
     </figure>
 
@@ -451,16 +458,18 @@
   <section class="sec-frame" id="edu-02">
     <div class="sec-head"><div class="sec-num">02</div><h2>誰建議接種？共打幾劑、怎麼算時間？</h2></div>
     <figure class="article-illustration" id="vaccine-explained">
-      <a href="assets/images/shingles-vaccine-guide.webp" target="_blank" rel="noopener" aria-label="放大圖解：皮蛇疫苗接種前重點（另開分頁）">
-        <img src="assets/images/shingles-vaccine-guide.webp"
-          srcset="assets/images/shingles-vaccine-guide-560.webp 560w, assets/images/shingles-vaccine-guide.webp 1086w"
-          sizes="(max-width: 720px) calc(100vw - 64px), 700px" width="1086" height="1448"
-          loading="lazy" decoding="async" alt="台灣帶狀疱疹疫苗接種重點：50歲以上成人及18歲以上免疫功能低下者可由醫師評估接種；共2劑，一般間隔2至6個月，免疫功能低下者經評估可縮短為1至2個月。第2劑逾期不用重打，應安排補打。痠痛疲倦多在2至3天內緩解；呼吸困難或臉、喉嚨腫脹需立即就醫。">
+      <a href="assets/images/shingles-vaccination-illustration.webp" target="_blank" rel="noopener" aria-label="放大情境插畫：先建立保護，記得完成兩劑（另開分頁）">
+        <img src="assets/images/shingles-vaccination-illustration.webp"
+          srcset="assets/images/shingles-vaccination-illustration-560.webp 560w, assets/images/shingles-vaccination-illustration.webp 1200w"
+          sizes="(max-width: 720px) calc(100vw - 64px), 440px" width="1200" height="800" loading="lazy"
+          decoding="async" alt="護理師為長者在上臂接種疫苗，病人放鬆坐著。">
       </a>
       <figcaption>
-        <h3>圖解｜先評估、打滿兩劑、記下回診時間</h3>
-        <p>台灣建議 50 歲以上成人，以及 18 歲以上免疫功能低下者與醫師討論接種。一般兩劑間隔 2–6 個月；免疫功能低下者的接種時機與間隔，應配合疾病及治療安排個別評估。可使用下方工具記下第 2 劑回診區間。</p>
-        <a class="illustration-hint no-print" href="assets/images/shingles-vaccine-guide.webp" target="_blank" rel="noopener">點圖放大閱讀（另開分頁）</a>
+        <h3>先建立保護，記得完成兩劑</h3>
+        <p><strong>50 歲以上成人</strong>，以及<strong>18 歲以上免疫功能低下者</strong>，可與醫師討論接種。曾得過皮蛇，痊癒後仍可評估。</p>
+        <p>疫苗可降低皮蛇及後續神經痛風險，須完成<strong>兩劑</strong>。一般間隔 <strong>2–6 個月</strong>；免疫功能低下者的時機與間隔，應依疾病及治療個別安排。</p>
+        <div class="illustration-note">情境插畫：疫苗注射於上臂肌肉。</div>
+        <a class="illustration-hint no-print" href="assets/images/shingles-vaccination-illustration.webp" target="_blank" rel="noopener">放大插畫（另開分頁）</a>
       </figcaption>
     </figure>
     <div class="sub-card" style="margin-bottom:14px;">
@@ -561,6 +570,22 @@
   <section class="sec-frame" id="edu-04">
     <div class="sec-head"><div class="sec-num">04</div><h2>打完疫苗常見反應與居家照護</h2></div>
     <p>因為疫苗含有加強保護力的佐劑，打完後身體啟動免疫系統時，可能會有 <strong>1 到 3 天的痠痛或疲倦感</strong>，這代表免疫系統正在工作，通常很快就會恢復。<strong>70 歲以上長輩的不適比例反而比 50–69 歲更低！</strong></p>
+
+    <figure class="article-illustration" id="aftercare-explained">
+      <a href="assets/images/shingles-aftercare-illustration.webp" target="_blank" rel="noopener" aria-label="放大情境插畫：手臂痠痛時，可以這樣照顧自己（另開分頁）">
+        <img src="assets/images/shingles-aftercare-illustration.webp"
+          srcset="assets/images/shingles-aftercare-illustration-560.webp 560w, assets/images/shingles-aftercare-illustration.webp 1200w"
+          sizes="(max-width: 720px) calc(100vw - 64px), 440px" width="1200" height="800" loading="lazy"
+          decoding="async" alt="長者在沙發上休息，用毛巾包住冷敷袋輕敷注射處，旁邊備有飲水。">
+      </a>
+      <figcaption>
+        <h3>手臂痠痛時，可以這樣照顧自己</h3>
+        <p>接種後若手臂痠痛，可用<strong>毛巾包住冷敷袋</strong>，輕敷注射部位，避免用力揉搓；疲倦時適度休息。</p>
+        <p>常見痠痛、疲倦多在 <strong>2–3 天內緩解</strong>。若不適持續或加重，請諮詢醫師；若呼吸困難、臉部或喉嚨腫脹，請立即就醫。</p>
+        <div class="illustration-note">情境插畫：冷敷袋與皮膚之間墊一層毛巾。</div>
+        <a class="illustration-hint no-print" href="assets/images/shingles-aftercare-illustration.webp" target="_blank" rel="noopener">放大插畫（另開分頁）</a>
+      </figcaption>
+    </figure>
 
     <div class="filter-bar no-print">
       <button class="filter-btn active" onclick="filterEdu('all', this)">全部反應</button>
