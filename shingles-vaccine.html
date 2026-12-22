@@ -319,6 +319,38 @@
 .clinic-article-nav{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.95rem;font-weight:650}
 .clinic-article-nav a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em}
 </style>
+<meta name="description" content="山裡有光｜8 張圖卡認識帶狀疱疹疫苗、台灣接種對象、兩劑間隔、疫苗保護力與接種後照護。">
+<style>
+:root{--bg:#F7F2E8;--surface:#FDF9F1;--card:#fffdf7;--border:#d6decc;--border-strong:#98ad97;--text:#263a31;--muted:#52695b;--primary:#294a3c;--primary-soft:#e1e9dd;--shadow:0 5px 16px #294a3c10}
+[data-theme="dark"]{--bg:#111b16;--surface:#19271e;--card:#202f25;--border:#455548;--border-strong:#627865;--text:#f2f4ec;--muted:#d2dfcc;--primary:#d2e5c9;--primary-soft:#2f4333}
+.carousel-hero{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:24px;margin-bottom:24px;box-shadow:var(--shadow)}
+.carousel-hero h1{margin:0;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.35;color:var(--primary);font-family:"Noto Serif TC","Songti TC",serif}
+.carousel-hero .subhead{margin:.45rem 0 1.2rem;color:var(--muted);font-size:.94rem}
+.carousel-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+.card-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;overscroll-behavior-x:contain;scroll-behavior:smooth;border-radius:13px;background:#e1e5d8}
+.card-track article{min-width:100%;scroll-snap-align:start;scroll-snap-stop:always}
+.card-track a,.card-track img{display:block;width:100%;height:auto;aspect-ratio:4/5}
+.card-track a:focus-visible,.card-thumb:focus-visible,.gallery-nav button:focus-visible{outline:3px solid #bd8b35;outline-offset:2px}
+.gallery-nav{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:10px}
+.gallery-nav button{min-width:50px;min-height:44px;border:1px solid var(--border-strong);border-radius:8px;background:var(--card);color:var(--primary);font:inherit;font-weight:700;cursor:pointer}
+.gallery-nav button:disabled{opacity:.35;cursor:not-allowed}
+.gallery-count{font-weight:700;color:var(--primary);font-variant-numeric:tabular-nums}
+.card-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+.card-thumb{display:block;padding:0;border:2px solid transparent;border-radius:7px;background:transparent;cursor:pointer;overflow:hidden;opacity:.78}
+.card-thumb[aria-current="true"]{border-color:var(--primary);opacity:1}
+.card-thumb img{display:block;width:100%;height:auto;aspect-ratio:4/5}
+.carousel-aside h2{margin:0;font-size:1.28rem;color:var(--primary)}
+.carousel-aside p{margin:8px 0 16px;color:var(--muted)}
+.article-actions{display:flex;gap:8px;flex-wrap:wrap}
+.article-actions a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--border-strong);border-radius:9px;padding:8px 13px;color:var(--primary);font-weight:700;font-size:.9rem}
+.article-actions a.primary{background:var(--primary);color:var(--card)}
+.gallery-caption{font-size:.8rem;color:var(--muted);text-align:center;margin:5px 0}
+.detail-heading{font-size:1.45rem;color:var(--primary);margin:24px 0 8px}
+#full-education,#edu-02{scroll-margin-top:115px}
+.print-link{text-decoration:none;display:inline-flex;align-items:center}
+@media(max-width:720px){.carousel-hero{padding:14px}.carousel-layout{grid-template-columns:1fr;gap:16px}.card-thumbs{grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.gallery-caption{font-size:.75rem}.article-actions a{flex:1}.carousel-hero .subhead{margin-bottom:14px}}
+@media print{.carousel-hero,.article-illustration,.svg-box,.checklist,.check-summary,.detail-heading{display:none!important}.sec-frame{border:none!important;padding:0!important}.sec-head{margin-top:8pt}details.faq-item>p{display:block!important}}
+</style>
 </head>
 <body>
 <header class="topbar no-print">
@@ -330,7 +362,7 @@
     <button class="btn" type="button" onclick="changeFont(-1.5)" aria-label="縮小字體">A-</button>
     <button class="btn" type="button" onclick="changeFont(1.5)" aria-label="放大字體">A+</button>
     <button class="btn" id="themeToggle" type="button">深色模式</button>
-    <button class="btn btn-print" type="button" onclick="preparePrint()">黑白列印 / 存成 PDF</button>
+    <a class="btn btn-print print-link" href="assets/downloads/shingles-vaccine-print-v2.pdf" target="_blank" rel="noopener">黑白列印 / PDF</a>
   </div>
 </header>
 <nav class="clinic-article-nav no-print" aria-label="山裡有光文章導覽">
@@ -340,28 +372,25 @@
 
 
 <main class="container">
-  <section class="hero">
-    <h1>遠離「皮蛇」劇痛！帶狀疱疹疫苗（Shingrix）民眾衛教指南</h1>
-    <p>俗稱「皮蛇」的帶狀疱疹，不只會起水泡，更可能留下持續數月甚至數年的「神經抽痛」。新版非活性帶狀疱疹疫苗 Shingrix 保護力高達 7–9 成，是 50 歲以上長輩與免疫力較弱族群的重要保護傘。</p>
-    <div class="kpi-grid">
-      <div class="kpi-card">
-        <div class="kpi-val">50 歲以上</div>
-        <div class="kpi-label">一般成人常規建議接種（免疫較弱者 18–19 歲起即可）</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-val">共打 2 劑</div>
-        <div class="kpi-label">手臂肌肉注射，一般間隔 2–6 個月</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-val">保護力逾 10 年</div>
-        <div class="kpi-label">大幅降低皮蛇與長期神經痛風險</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-val">非活性疫苗</div>
-        <div class="kpi-label">不含活病毒，不會因打針而得皮蛇</div>
-      </div>
-    </div>
-  </section>
+  <section class="carousel-hero no-print" aria-labelledby="carousel-title">
+  <h1 id="carousel-title">皮蛇好了，為什麼還在痛？</h1>
+  <p class="subhead">山裡有光｜帶狀疱疹疫苗（Shingrix）・8 張圖卡</p>
+  <div class="carousel-layout">
+    <div><div class="card-track" id="cardTrack" tabindex="0" aria-label="衛教圖卡，左右滑動或使用方向鍵"><article aria-label="1 / 8：皮蛇好了，為什麼還在痛？"><a href="assets/images/shingles-carousel/shingles-01.webp" target="_blank" rel="noopener" aria-label="放大第 1 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-01.webp" alt="皮蛇不只是水泡。50歲以上或免疫功能低下者可提早了解疫苗。" width="1080" height="1350" fetchpriority="high" decoding="async"></a></article>
+<article aria-label="2 / 8：水痘病毒再次活化"><a href="assets/images/shingles-carousel/shingles-02.webp" target="_blank" rel="noopener" aria-label="放大第 2 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-02.webp" alt="得過水痘後病毒潛伏在神經節，免疫功能下降時可能再活化。身體單側疼痛、紅疹或水泡。" width="1080" height="1350" loading="lazy" decoding="async"></a></article>
+<article aria-label="3 / 8：水泡消退後的神經痛"><a href="assets/images/shingles-carousel/shingles-03.webp" target="_blank" rel="noopener" aria-label="放大第 3 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-03.webp" alt="水泡消退後，灼熱、電擊或針刺感可能持續數月至一年以上。" width="1080" height="1350" loading="lazy" decoding="async"></a></article>
+<article aria-label="4 / 8：台灣建議接種對象"><a href="assets/images/shingles-carousel/shingles-04.webp" target="_blank" rel="noopener" aria-label="放大第 4 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-04.webp" alt="台灣建議50歲以上一般成人及18歲以上免疫不全或低下者評估接種非活性疫苗。" width="1080" height="1350" loading="lazy" decoding="async"></a></article>
+<article aria-label="5 / 8：接種兩劑的時程"><a href="assets/images/shingles-carousel/shingles-05.webp" target="_blank" rel="noopener" aria-label="放大第 5 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-05.webp" alt="一般兩劑間隔2–6個月，超期不用重打；免疫低下者經醫師評估可縮短為1–2個月。" width="1080" height="1350" loading="lazy" decoding="async"></a></article>
+<article aria-label="6 / 8：疫苗保護力與臨床實證"><a href="assets/images/shingles-carousel/shingles-06.webp" target="_blank" rel="noopener" aria-label="放大第 6 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-06.webp" alt="ZOE-50試驗中50歲以上兩劑疫苗平均3.2年相對風險降低97.2%，實際保護力因人而異。" width="1080" height="1350" loading="lazy" decoding="async"></a></article>
+<article aria-label="7 / 8：接種後照護與警訊"><a href="assets/images/shingles-carousel/shingles-07.webp" target="_blank" rel="noopener" aria-label="放大第 7 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-07.webp" alt="常見注射處疼痛、疲倦與發燒，多在2–3天緩解。呼吸困難、臉喉腫脹立即就醫。" width="1080" height="1350" loading="lazy" decoding="async"></a></article>
+<article aria-label="8 / 8：接種前的注意事項"><a href="assets/images/shingles-carousel/shingles-08.webp" target="_blank" rel="noopener" aria-label="放大第 8 張圖卡（另開分頁）"><img src="assets/images/shingles-carousel/shingles-08.webp" alt="曾罹患皮蛇仍可評估；急性皮蛇、發燒、中重度急病、懷孕暫緩。前劑嚴重過敏不能再接種。" width="1080" height="1350" loading="lazy" decoding="async"></a></article></div>
+    <div class="gallery-nav"><button id="prevCard" aria-label="上一張圖卡" type="button" disabled>‹ 上一張</button><span class="gallery-count" id="galleryCount" aria-live="polite">1 / 8</span><button id="nextCard" aria-label="下一張圖卡" type="button">下一張 ›</button></div>
+    <div class="gallery-caption">左右滑動閱讀・點擊圖卡可放大</div></div>
+    <aside class="carousel-aside"><h2>用 8 張圖卡認識皮蛇與疫苗</h2><p>帶狀疱疹可能造成長期神經痛。50 歲以上成人，或 18 歲以上免疫不全／免疫功能低下者，可與醫師討論接種。</p>
+    <div class="card-thumbs" aria-label="選擇圖卡"><button class="card-thumb" type="button" data-slide="0" aria-label="第 1 張：皮蛇好了，為什麼還在痛？" aria-current="true"><img src="assets/images/shingles-carousel/shingles-01.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="1" aria-label="第 2 張：水痘病毒再次活化" ><img src="assets/images/shingles-carousel/shingles-02.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="2" aria-label="第 3 張：水泡消退後的神經痛" ><img src="assets/images/shingles-carousel/shingles-03.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="3" aria-label="第 4 張：台灣建議接種對象" ><img src="assets/images/shingles-carousel/shingles-04.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="4" aria-label="第 5 張：接種兩劑的時程" ><img src="assets/images/shingles-carousel/shingles-05.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="5" aria-label="第 6 張：疫苗保護力與臨床實證" ><img src="assets/images/shingles-carousel/shingles-06.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="6" aria-label="第 7 張：接種後照護與警訊" ><img src="assets/images/shingles-carousel/shingles-07.webp" alt="" loading="lazy" width="1080" height="1350"></button><button class="card-thumb" type="button" data-slide="7" aria-label="第 8 張：接種前的注意事項" ><img src="assets/images/shingles-carousel/shingles-08.webp" alt="" loading="lazy" width="1080" height="1350"></button></div>
+    <div class="article-actions"><a href="#full-education" class="primary">完整衛教</a><a href="#edu-02">第 2 劑回診時間</a><a href="assets/downloads/shingles-vaccine-print-v2.pdf" target="_blank" rel="noopener">A4 黑白列印版</a></div><p style="font-size:.82rem;margin-top:14px">醫學內容更新：2026-12-22</p></aside>
+  </div>
+</section><h2 id="full-education" class="detail-heading">完整衛教與互動工具</h2>
 
   <nav class="toc-grid no-print" aria-label="快速目錄">
     <a class="toc-item" href="#edu-01"><span class="toc-num">01</span>認識「皮蛇」與神經痛</a>
@@ -380,7 +409,7 @@
         <h3>小時候的水痘病毒，一直躲在神經裡</h3>
         <ul>
           <li>只要小時候得過水痘，病毒並不會完全消失，而是「冬眠」在脊椎或臉部的神經節裡。</li>
-          <li><strong>50 歲以後</strong>，或是因為生病、吃類固醇、化療、長期疲勞導致免疫力下降，病毒就會醒過來，沿著神經長出一條會痛的水泡，也就是俗稱的「皮蛇」。</li>
+          <li><strong>50 歲以後</strong>，或因疾病、類固醇或化療等因素使免疫功能下降，病毒可能再次活化，沿著神經長出一條會痛的水泡，也就是俗稱的「皮蛇」。</li>
         </ul>
       </div>
       <div class="sub-card">
@@ -408,50 +437,7 @@
       </figcaption>
     </figure>
 
-    <div class="svg-box">
-      <svg viewBox="0 0 760 235" role="img" aria-label="年齡越大得皮蛇與神經痛風險越高圖解">
-        <text x="16" y="24" font-size="15.5" font-weight="800" fill="currentColor">年紀越大，得「皮蛇」與長期神經痛的機會明顯上升（每千人年發生率）</text>
-        <line x1="56" y1="192" x2="735" y2="192" stroke="currentColor" stroke-opacity="0.35"/>
-        <!-- 7 age groups: 20, 30, 40, 50, 60, 70, >=80 -->
-        <g transform="translate(80,0)">
-          <rect x="0" y="175" width="52" height="17" rx="4" fill="#A7D7C5" class="bar-mild"/>
-          <text x="26" y="169" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">1.3</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" fill="currentColor">20歲</text>
-        </g>
-        <g transform="translate(172,0)">
-          <rect x="0" y="170" width="52" height="22" rx="4" fill="#A7D7C5" class="bar-mild"/>
-          <text x="26" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">1.6</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" fill="currentColor">30歲</text>
-        </g>
-        <g transform="translate(264,0)">
-          <rect x="0" y="163" width="52" height="29" rx="4" fill="#74B49B" class="bar-mid"/>
-          <text x="26" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">2.1</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" fill="currentColor">40歲</text>
-        </g>
-        <g transform="translate(356,0)">
-          <rect x="0" y="135" width="52" height="57" rx="4" fill="#0F5C5C" class="bar-strong"/>
-          <text x="26" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">4.1</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">50歲起</text>
-        </g>
-        <g transform="translate(448,0)">
-          <rect x="0" y="111" width="52" height="81" rx="4" fill="#0F5C5C" class="bar-strong"/>
-          <text x="26" y="104" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">5.9</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">60歲</text>
-        </g>
-        <g transform="translate(540,0)">
-          <rect x="0" y="76" width="52" height="116" rx="4" fill="#B45309" class="bar-strong bar-warn"/>
-          <text x="26" y="69" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">8.5</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">70歲</text>
-        </g>
-        <g transform="translate(632,0)">
-          <rect x="0" y="48" width="52" height="144" rx="4" fill="#991B1B" class="bar-strong bar-danger"/>
-          <text x="26" y="41" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">10.5</text>
-          <text x="26" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">80歲以上</text>
-        </g>
-        <line x1="336" y1="45" x2="336" y2="195" stroke="currentColor" stroke-dasharray="5 4" stroke-width="1.5"/>
-        <text x="344" y="62" font-size="12.5" font-weight="800" fill="currentColor">→ 50 歲起風險大幅攀升，建議提早接種</text>
-      </svg>
-    </div>
+    <div class="sub-card"><h3>年齡與風險</h3><p>帶狀疱疹及疱疹後神經痛的風險會隨年齡增加；免疫功能低下也會提高發病風險。</p></div>
   </section>
 
   <!-- 02 -->
@@ -476,7 +462,7 @@
       <h3>快速自我檢核：以下只要符合任一項，就建議與醫師討論接種</h3>
       <ul class="checklist">
         <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>年滿 50 歲以上的成人</strong>（不論以前有沒有長過水痘或皮蛇）。</span></li>
-        <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>年滿 18–19 歲以上、免疫力較弱者</strong>（例如癌症治療、器官移植、自體免疫疾病、使用類固醇或免疫抑制藥物）。</span></li>
+        <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>年滿 18 歲以上免疫不全或免疫功能低下者</strong>（例如癌症治療、器官移植、自體免疫疾病、使用類固醇或免疫抑制藥物）。</span></li>
         <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>曾經得過皮蛇</strong>（避免再次復發，建議等皮疹完全痊癒後，依醫師建議時間接種）。</span></li>
         <li><input type="checkbox" class="edu-chk" onchange="updateCheck()"><span><strong>以前打過舊款「活性」帶狀疱疹疫苗（Zostavax）</strong>，想獲得更持久保護力。</span></li>
       </ul>
@@ -485,12 +471,12 @@
 
     <div class="calc-box">
       <strong>第 2 劑回診時間小工具（共打 2 劑，打在上臂肌肉）</strong>
-      <p style="margin:6px 0 0;font-size:0.93rem;">一般人第 1 劑與第 2 劑間隔 <strong>2 至 6 個月</strong>；免疫力較弱族群可縮短至 <strong>1 至 2 個月</strong>。<strong>如果不小心超過 6 個月才打第 2 劑，不用重新打第 1 劑</strong>，直接補打第 2 劑依然有效！</p>
+      <p style="margin:6px 0 0;font-size:0.93rem;">一般人第 1 劑與第 2 劑間隔 <strong>2 至 6 個月</strong>；免疫功能低下者經醫師評估可縮短至 <strong>1 至 2 個月</strong>。<strong>如果不小心超過 6 個月才打第 2 劑，不用重新打第 1 劑</strong>，請盡快安排補打第 2 劑。</p>
       <div class="calc-row">
         <label>我的身分：
           <select id="eduGroup" onchange="calcEduDate()">
             <option value="std">一般 50 歲以上成人（隔 2–6 個月）</option>
-            <option value="ic">免疫力較弱族群（隔 1–2 個月）</option>
+            <option value="ic">經醫師評估需縮短時程者（隔 1–2 個月）</option>
           </select>
         </label>
         <label>第 1 劑日期：
@@ -508,8 +494,8 @@
       <div class="sub-card">
         <h3>打滿 2 劑：保護力高又持久</h3>
         <ul>
-          <li>大型臨床試驗顯示，50 歲以上打滿 2 劑的保護力超過 <strong>9 成（97.2%）</strong>，70 歲以上預防長期神經痛也接近 <strong>9 成（89%）</strong>。</li>
-          <li>真實世界追蹤近 200 萬人證實，打滿 2 劑保護力穩定維持在 <strong>7 至 8 成以上</strong>，長期追蹤到 <strong>第 11 年仍保有約 8 成保護力</strong>。</li>
+          <li>50 歲以上成人的 ZOE-50 大型臨床試驗（平均追蹤 3.2 年）顯示，兩劑使帶狀疱疹發生的相對風險降低 <strong>97.2%</strong>。</li>
+          <li>在真實世界研究中，兩劑四年內保護力約 <strong>73–79%</strong>。另一項 ZOE-LTFU 長期追蹤研究，以歷史對照估計第 11 年效力為 <strong>82%</strong>。不同研究及族群的結果不能直接等同，個人保護力因免疫狀態與時間而異。</li>
         </ul>
       </div>
       <div class="sub-card">
@@ -569,7 +555,7 @@
   <!-- 04 -->
   <section class="sec-frame" id="edu-04">
     <div class="sec-head"><div class="sec-num">04</div><h2>打完疫苗常見反應與居家照護</h2></div>
-    <p>因為疫苗含有加強保護力的佐劑，打完後身體啟動免疫系統時，可能會有 <strong>1 到 3 天的痠痛或疲倦感</strong>，這代表免疫系統正在工作，通常很快就會恢復。<strong>70 歲以上長輩的不適比例反而比 50–69 歲更低！</strong></p>
+    <p>因為疫苗含有加強保護力的佐劑，打完後身體啟動免疫系統時，可能會有 <strong>1 到 3 天的痠痛或疲倦感</strong>，通常很快就會恢復。沒有不適也不表示疫苗無效。</p>
 
     <figure class="article-illustration" id="aftercare-explained">
       <a href="assets/images/shingles-aftercare-illustration.webp" target="_blank" rel="noopener" aria-label="放大情境插畫：手臂痠痛時，可以這樣照顧自己（另開分頁）">
@@ -614,7 +600,7 @@
         </tr>
         <tr data-cat="body">
           <td data-label="反應類型"><strong>頭痛、畏寒或輕微發燒</strong></td>
-          <td data-label="常見程度">約 2–4 成（第 2 劑較易出現）</td>
+          <td data-label="常見程度">約 2–4 成</td>
           <td data-label="舒緩方式">多補充溫開水；若影響作息，可依醫師或藥師建議服用止痛退燒藥（如乙醯胺酚）。</td>
         </tr>
         <tr data-cat="body">
@@ -639,8 +625,8 @@
         <p style="margin:0;">疫苗是用來「預防」而非「治療」。若身上正長帶狀疱疹水泡，請先配合醫師治療，等痊癒後再預約打針。</p>
       </div>
       <div class="redflag-card">
-        <h4>懷孕中建議產後再打</h4>
-        <p style="margin:0;">懷孕期間目前缺乏足夠研究資料，一般建議<strong>等生產完再接種</strong>；產後哺乳期間則可以安心施打。</p>
+        <h4>發燒、急性中重度疾病或懷孕</h4>
+        <p style="margin:0;">發燒或急性中重度疾病宜等病況穩定。懷孕期間目前缺乏足夠研究資料，一般建議<strong>等生產完再接種</strong>；產後哺乳期間可與醫師討論接種。</p>
       </div>
       <div class="redflag-card">
         <h4>接種後出現異常警訊請速就醫</h4>
@@ -654,7 +640,7 @@
     <div class="sec-head"><div class="sec-num">06</div><h2>民眾最常問的 6 個問題（點擊展開）</h2></div>
     <details class="faq-item" open>
       <summary>我以前已經得過「皮蛇」，還需要打疫苗嗎？</summary>
-      <p><strong>需要。</strong>皮蛇有可能復發，打疫苗可以大幅降低再次發作的機會。若剛發作過，須等水泡與症狀完全痊癒後再接種（若曾長在眼睛周圍，醫師通常會建議間隔約 1 年再打）。</p>
+      <p><strong>符合接種建議者仍可評估。</strong>皮蛇有可能復發，疫苗可降低發病風險。若剛發作過，須等水泡與症狀完全痊癒後再接種（曾有眼部帶狀疱疹者請與醫師個別討論時機）。</p>
     </details>
     <details class="faq-item">
       <summary>我以前打過舊款帶狀疱疹疫苗（Zostavax），還要打 Shingrix 嗎？</summary>
@@ -662,15 +648,15 @@
     </details>
     <details class="faq-item">
       <summary>忘記打第 2 劑、超過 6 個月了，要全部重打嗎？</summary>
-      <p><strong>不用重打！</strong>研究顯示即使超過 6 個月才補打第 2 劑，保護效果並不會變差，只要盡快安排補打第 2 劑即可。</p>
+      <p><strong>不用重打！</strong>超過 6 個月不必重啟接種系列，請盡快安排補打第 2 劑。</p>
     </details>
     <details class="faq-item">
       <summary>可以和流感疫苗、肺炎鏈球菌疫苗同一天一起打嗎？</summary>
-      <p><strong>可以。</strong>可以同一天打在不同隻手臂，不會互相影響效果。不過如果擔心兩針加起來手臂痠痛或疲倦感較明顯，也可以和醫師討論分開幾天施打。</p>
+      <p><strong>可以。</strong>通常可同一天在不同注射部位施打，由醫師評估。不過如果擔心兩針加起來手臂痠痛或疲倦感較明顯，也可以和醫師討論分開幾天施打。</p>
     </details>
     <details class="faq-item">
       <summary>我不確定小時候有沒有長過水痘，打針前要先抽血檢查嗎？</summary>
-      <p><strong>不需要。</strong>台灣多數成年人幾乎都曾接觸過水痘病毒，且抽血抗體會隨年紀變淡而測不準，醫學指引不建議打針前特別驗血。</p>
+      <p><strong>一般不需要。</strong>50 歲以上成人通常不必先驗水痘抗體；沒有免疫證據的免疫低下者則須個別評估。</p>
     </details>
     <details class="faq-item">
       <summary>這支疫苗可以拿來預防小朋友或大人長「水痘」嗎？</summary>
@@ -679,7 +665,7 @@
 
     <div class="disclaimer">
       <strong>友善醫療提醒</strong>：本衛教單張僅供一般健康知識參考，無法取代醫師的專業診斷與個別化評估。接種前請主動告知醫師您的慢性病史、過敏史與正在使用的藥物。<br>
-      權威參考來源：<a href="https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA" target="_blank">衛生福利部疾病管制署（帶狀疱疹疫苗）</a> ｜ <a href="https://www.cdc.gov/shingles/vaccines/index.html" target="_blank">美國 CDC 民眾衛教專頁</a> ｜ <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0280849d-5c78-4a9d-8941-4eab429f6bd8" target="_blank">美國 FDA Shingrix 仿單</a>
+      醫學內容查核：2026-12-22。<br>臨床研究：<a href="https://pubmed.ncbi.nlm.nih.gov/25916341/" target="_blank" rel="noopener">ZOE-50（2015）</a> ｜ <a href="https://pubmed.ncbi.nlm.nih.gov/38190712/" target="_blank" rel="noopener">Zerbo 真實世界研究（2024）</a> ｜ <a href="https://pubmed.ncbi.nlm.nih.gov/40630610/" target="_blank" rel="noopener">ZOE-LTFU（2025）</a><br>權威參考來源：<a href="https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA" target="_blank">衛生福利部疾病管制署（帶狀疱疹疫苗）</a> ｜ <a href="https://www.cdc.gov/shingles/vaccines/index.html" target="_blank">美國 CDC 民眾衛教專頁</a> ｜ <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0280849d-5c78-4a9d-8941-4eab429f6bd8" target="_blank">美國 FDA Shingrix 仿單</a>
     </div>
   </section>
 </main>
@@ -712,14 +698,17 @@
     };
 
     const d1 = document.getElementById('eduDose1');
-    d1.value = new Date().toISOString().slice(0, 10);
+    const now = new Date();
+    d1.value = [now.getFullYear(), String(now.getMonth()+1).padStart(2,'0'), String(now.getDate()).padStart(2,'0')].join('-');
     calcEduDate();
   })();
 
   function addMonths(dateStr, m) {
-    const d = new Date(dateStr + 'T00:00:00');
-    d.setMonth(d.getMonth() + m);
-    return d.toISOString().slice(0, 10);
+    const [y,mo,day] = dateStr.split('-').map(Number);
+    const d = new Date(y,mo-1+m,1);
+    const last = new Date(d.getFullYear(),d.getMonth()+1,0).getDate();
+    d.setDate(Math.min(day,last));
+    return [d.getFullYear(), String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
   }
   function calcEduDate() {
     const grp = document.getElementById('eduGroup').value;
@@ -729,7 +718,7 @@
     if (grp === 'std') {
       out.innerHTML = '建議第 2 劑回診時間：<strong>' + addMonths(v, 2) + ' ～ ' + addMonths(v, 6) + '</strong>（間隔 2 至 6 個月）。記得在行事曆設好提醒喔！';
     } else {
-      out.innerHTML = '建議第 2 劑回診時間：<strong>' + addMonths(v, 1) + ' ～ ' + addMonths(v, 2) + '</strong>（免疫力較弱者可提早於 1 至 2 個月完成）。';
+      out.innerHTML = '建議第 2 劑回診時間：<strong>' + addMonths(v, 1) + ' ～ ' + addMonths(v, 2) + '</strong>（須經醫師評估適合縮短時程）。';
     }
   }
   function updateCheck() {
@@ -738,7 +727,7 @@
     if (n === 0) {
       box.textContent = '勾選上方符合您的項目，查看個人化提醒。';
     } else {
-      box.textContent = '您符合 ' + n + ' 項建議接種條件！建議下次看診時向醫師諮詢預約施打帶狀疱疹疫苗。';
+      box.textContent = '您勾選了 ' + n + ' 項。建議下次看診時向醫師確認是否適合接種。';
     }
   }
   function filterEdu(cat, el) {
@@ -753,6 +742,18 @@
     document.querySelectorAll('#sideEffectTable tbody tr').forEach(tr => tr.style.display = '');
     window.print();
   }
+</script>
+<script>
+(function(){
+ const track=document.getElementById("cardTrack"), slides=[...track.children], thumbs=[...document.querySelectorAll(".card-thumb")], prev=document.getElementById("prevCard"), next=document.getElementById("nextCard"), count=document.getElementById("galleryCount");let index=0, target=null;
+ function sync(i){index=Math.max(0,Math.min(slides.length-1,i));count.textContent=(index+1)+" / "+slides.length;prev.disabled=index===0;next.disabled=index===slides.length-1;thumbs.forEach((b,j)=>j===index?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));}
+ function go(i){sync(i);target=index;track.scrollTo({left:index*track.clientWidth,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});}
+ let raf=0;track.addEventListener("scroll",()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{let i=Math.round(track.scrollLeft/Math.max(1,track.clientWidth));if(target===null||i===target){target=null;sync(i)}})});
+ track.addEventListener("pointerdown",()=>{target=null});track.addEventListener("wheel",()=>{target=null},{passive:true});
+ prev.addEventListener("click",()=>go(index-1));next.addEventListener("click",()=>go(index+1));thumbs.forEach(b=>b.addEventListener("click",()=>go(Number(b.dataset.slide))));
+ track.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go(index+(e.key==="ArrowRight"?1:-1))}});
+ window.addEventListener("resize",()=>{track.scrollTo({left:index*track.clientWidth,behavior:"instant"})});sync(0);
+})();
 </script>
 </body>
 </html>
