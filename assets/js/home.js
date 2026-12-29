@@ -174,18 +174,6 @@
     return matched;
   }
 
-  function resolveFeaturedArticle() {
-    if (!state.articles.length) return null;
-    var config = (state.data && state.data.config) || {};
-    if (config.featuredSlug) {
-      for (var i = 0; i < state.articles.length; i++) {
-        if (state.articles[i].slug === config.featuredSlug) {
-          return state.articles[i];
-        }
-      }
-    }
-    return state.articles[0];
-  }
 
   /* ---------- 安全 DOM 建構 ---------- */
   function createEl(tag, className, text) {
@@ -217,37 +205,6 @@
     return meta;
   }
 
-  function buildFeaturedCard(article) {
-    var card = createEl('a', 'featured-card' + (article.cover ? ' featured-card--has-cover' : ''));
-    card.href = article.url;
-    card.setAttribute('data-slug', article.slug);
-
-    if (article.cover) {
-      var media = createEl('div', 'featured-media');
-      var img = document.createElement('img');
-      img.src = article.cover;
-      img.alt = article.coverAlt || article.title;
-      img.width = 560;
-      img.height = 373;
-      img.loading = 'eager';
-      media.appendChild(img);
-      card.appendChild(media);
-    }
-
-    var body = createEl('div', 'featured-body');
-    var badges = createEl('div', 'badge-row');
-    badges.appendChild(createEl('span', 'badge-featured', '本期推薦'));
-    badges.appendChild(createEl('span', 'badge-cat', getCategoryLabel(article.primaryCategory)));
-    body.appendChild(badges);
-
-    body.appendChild(createEl('h3', 'card-title', article.title));
-    if (article.summary) {
-      body.appendChild(createEl('p', 'card-summary', article.summary));
-    }
-    body.appendChild(buildMetaRow(article, true));
-    card.appendChild(body);
-    return card;
-  }
 
   function buildArticleCard(article) {
     var card = createEl('a', 'article-card' + (article.cover ? '' : ' article-card--text-only'));
@@ -282,9 +239,8 @@
 
   /* ---------- 畫面渲染 ---------- */
   function renderControls() {
-    var config = (state.data && state.data.config) || {};
-    var searchMin = typeof config.searchMinArticles === 'number' ? config.searchMinArticles : 6;
-    var catMin = typeof config.categoryMinArticles === 'number' ? config.categoryMinArticles : 6;
+    var searchMin = 1;
+    var catMin = 2;
     var total = state.articles.length;
 
     var controlsEl = document.getElementById('library-controls');
@@ -327,6 +283,7 @@
       allBtn.appendChild(createEl('span', 'cat-count', String(total)));
       allBtn.addEventListener('click', function () {
         state.activeCategory = 'all';
+        state.showAll = false;
         renderAll();
       });
       pillsEl.appendChild(allBtn);
@@ -355,8 +312,6 @@
     var latestLimit = typeof config.latestLimit === 'number' ? config.latestLimit : 6;
     var isFiltering = state.activeCategory !== 'all' || normalizeText(state.searchQuery).length > 0;
 
-    var featuredSection = document.getElementById('featured-section');
-    var featuredSlot = document.getElementById('featured-slot');
     var listTitleEl = document.getElementById('latest-title');
     var listMetaEl = document.getElementById('latest-meta');
     var gridEl = document.getElementById('articles-grid');
@@ -369,27 +324,8 @@
       clearBtn.hidden = normalizeText(state.searchQuery).length === 0;
     }
 
-    var featured = resolveFeaturedArticle();
-    var showFeatured = !isFiltering && !state.showAll && Boolean(featured);
-
-    if (featuredSection && featuredSlot) {
-      featuredSection.hidden = !showFeatured;
-      featuredSlot.innerHTML = '';
-      if (showFeatured) {
-        featuredSlot.appendChild(buildFeaturedCard(featured));
-      }
-    }
-
     var matched = getFilteredArticles();
-
-    /* 未篩選且未展開全部時，從最新列表移除本期推薦，避免同屏重複 */
     var listItems = matched;
-    if (showFeatured && featured) {
-      listItems = matched.filter(function (a) {
-        return a.slug !== featured.slug;
-      });
-    }
-
     var totalAvailable = listItems.length;
     var visibleItems = listItems;
     var hasMore = false;
@@ -407,7 +343,7 @@
       } else if (state.showAll) {
         listTitleEl.textContent = '全部衛教文章';
       } else {
-        listTitleEl.textContent = state.articles.length <= 2 ? '更多衛教文章' : '最新衛教文章';
+        listTitleEl.textContent = '衛教文章';
       }
     }
 
@@ -417,7 +353,7 @@
       } else if (state.showAll) {
         listMetaEl.textContent = '共 ' + state.articles.length + ' 篇，依更新日期排序';
       } else if (state.articles.length > 0) {
-        listMetaEl.textContent = '全站收錄 ' + state.articles.length + ' 篇';
+        listMetaEl.textContent = '共 ' + state.articles.length + ' 篇';
       } else {
         listMetaEl.textContent = '';
       }
@@ -431,14 +367,14 @@
     }
 
     if (emptyEl) {
-      emptyEl.hidden = visibleItems.length > 0 || showFeatured;
+      emptyEl.hidden = visibleItems.length > 0;
     }
 
     if (footerEl && toggleBtn) {
-      if (!isFiltering && (hasMore || (state.showAll && state.articles.length > latestLimit + 1))) {
+      if (!isFiltering && (hasMore || (state.showAll && state.articles.length > latestLimit))) {
         footerEl.hidden = false;
         toggleBtn.textContent = state.showAll
-          ? '收合回精選與最新文章'
+          ? '收合文章'
           : '查看全部 ' + state.articles.length + ' 篇衛教文章';
       } else {
         footerEl.hidden = true;
