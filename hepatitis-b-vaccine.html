@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>孩子健檢 B 肝抗體陰性，一定要重打三針嗎？｜山裡有光 家庭醫學衛教</title>
+  <meta name="description" content="孩子或大學生入學健檢 B 型肝炎表面抗體陰性（anti-HBs &lt; 10 mIU/mL）怎麼辦？陳則叡醫師依台灣疾管署建議與台灣大學生本土研究，圖解免疫記憶、基線抗體差異、1–3 劑回復率與三種情境評估路徑。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="孩子健檢 B 肝抗體陰性，一定要重打三針嗎？｜山裡有光" />
+  <meta property="og:description" content="一般健康學生無需例行補打；若屬高風險或特殊情況需要評估，台灣研究看見哪些關鍵差異？帶你 4 分鐘一次看懂。" />
+  <meta property="og:image" content="assets/images/hep-b-student-hero.webp" />
+  <meta property="og:locale" content="zh_TW" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* 山裡有光｜B 型肝炎疫苗衛教文章 v2（暖米白 #F7F2E8 / 森林綠 #294A3C / 暖陽黃 #EEC475） */
+    :root {
+      color-scheme: light;
+      --paper: #F7F2E8;
+      --paper-elevated: #FFFBF4;
+      --paper-subtle: #EFE7D8;
+      --forest: #294A3C;
+      --forest-dark: #1E372D;
+      --forest-tint: #E8F0EC;
+      --sun: #EEC475;
+      --sun-tint: #FBF1DC;
+      --terra: #A85734;
+      --terra-tint: #FAEEE7;
+      --alert-bg: #FDF1EE;
+      --alert-border: #B84A39;
+      --alert-ink: #7A2317;
+      --ink: #1F322B;
+      --ink-secondary: #435750;
+      --ink-muted: #5E7069;
+      --line: rgba(41, 74, 60, 0.15);
+      --line-strong: rgba(41, 74, 60, 0.28);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+      --display: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", Georgia, serif;
+      --sans: "Noto Sans TC", "Noto Sans CJK TC", system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      --font-scale: 1;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      font-size: calc(100% * var(--font-scale, 1));
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      position: relative;
+      isolation: isolate;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.09375rem; /* 17.5px at 100% */
+      line-height: 1.8;
+      overflow-x: clip;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    h1, h2, h3, h4, p, ul, ol, figure, blockquote { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); line-height: 1.35; }
+    a { color: var(--forest); text-underline-offset: 0.22em; }
+    :focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+
+    .skip-link {
+      position: absolute; top: 8px; left: 8px; transform: translateY(-220%);
+      background: var(--paper-elevated); border: 2px solid var(--forest);
+      border-radius: var(--radius-sm); padding: 8px 14px; z-index: 200;
+      text-decoration: none; font-weight: 700;
+    }
+    .skip-link:focus { transform: none; }
+
+    .watercolor-bg {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      overflow: hidden; opacity: 0.55;
+    }
+    .watercolor-bg svg { width: 100%; height: 100%; display: block; }
+
+    /* 精簡黏頂導覽列 */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(247, 242, 232, 0.92);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      width: min(820px, calc(100% - 28px)); margin-inline: auto;
+      min-height: 58px; display: flex; align-items: center;
+      justify-content: space-between; gap: 10px; padding: 6px 0;
+    }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+      padding: 0 8px 0 0; text-decoration: none; font-weight: 700;
+      font-size: 0.95rem; color: var(--forest); white-space: nowrap;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    .font-controls {
+      display: inline-flex; align-items: center;
+      border: 1px solid var(--line-strong); border-radius: var(--radius-pill);
+      background: var(--paper-elevated); overflow: hidden; flex-shrink: 0;
+    }
+    .font-btn {
+      appearance: none; border: 0; background: transparent; color: var(--forest);
+      font-family: var(--sans); font-size: 0.92rem; font-weight: 700;
+      min-width: 44px; min-height: 44px; padding: 0 11px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .font-btn + .font-btn { border-left: 1px solid var(--line); }
+    .font-btn:hover { background: var(--forest-tint); }
+    .font-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .article-shell {
+      width: min(780px, calc(100% - 28px)); margin-inline: auto;
+      padding: 24px 0 64px;
+    }
+
+    .article-kicker {
+      display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px;
+      border-radius: var(--radius-pill); background: var(--forest-tint);
+      color: var(--forest); font-size: 0.88rem; font-weight: 700;
+      letter-spacing: 0.04em; margin-bottom: 14px;
+    }
+    .article-title {
+      font-size: clamp(1.65rem, 4.8vw, 2.25rem); font-weight: 700;
+      color: var(--forest-dark); margin-bottom: 14px; letter-spacing: 0.01em;
+    }
+    .article-lead { font-size: 1.05rem; color: var(--ink-secondary); margin-bottom: 16px; }
+    .meta-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px;
+      font-size: 0.9rem; color: var(--ink-muted); padding-bottom: 18px;
+      border-bottom: 1px solid var(--line); margin-bottom: 22px;
+    }
+
+    /* 首屏 30 秒重點卡片 */
+    .tldr-card {
+      background: var(--paper-elevated); border: 2px solid var(--forest);
+      border-radius: var(--radius-lg); padding: 20px 20px 18px;
+      margin-bottom: 24px; box-shadow: 0 6px 22px rgba(41, 74, 60, 0.07);
+    }
+    .tldr-badge {
+      display: inline-block; background: var(--forest); color: #FFFBF4;
+      font-size: 0.85rem; font-weight: 700; padding: 4px 12px;
+      border-radius: var(--radius-pill); margin-bottom: 14px; letter-spacing: 0.04em;
+    }
+    .tldr-list { list-style: none; padding: 0; display: grid; gap: 14px; }
+    .tldr-list li { padding-left: 14px; border-left: 4px solid var(--sun); }
+    .tldr-q { display: block; font-weight: 700; color: var(--forest); margin-bottom: 3px; }
+
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+    .btn-action {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 8px 16px; border-radius: var(--radius-pill);
+      border: 1px solid var(--line-strong); background: var(--paper-elevated);
+      color: var(--forest); font-family: var(--sans); font-size: 0.92rem;
+      font-weight: 700; text-decoration: none; cursor: pointer;
+    }
+    .btn-action:hover { background: var(--forest-tint); }
+    .btn-action-primary { background: var(--forest); color: #FFFBF4; border-color: var(--forest); }
+    .btn-action-primary:hover { background: var(--forest-dark); }
+
+    .story-figure {
+      margin: 22px 0 26px; background: var(--paper-elevated);
+      border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden;
+    }
+    .story-figure img { width: 100%; height: auto; }
+    .story-figure figcaption {
+      padding: 12px 16px; font-size: 0.9rem; color: var(--ink-secondary);
+      background: rgba(239, 231, 216, 0.55); border-top: 1px solid var(--line);
+    }
+
+    .section { margin-top: 34px; }
+    .section h2 {
+      font-size: clamp(1.32rem, 3.6vw, 1.62rem); color: var(--forest);
+      margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--sun);
+    }
+    .section h3 { font-size: 1.15rem; color: var(--forest-dark); margin: 20px 0 10px; }
+    .section p + p { margin-top: 14px; }
+    .section ul, .section ol { padding-left: 1.35em; margin-top: 10px; display: grid; gap: 8px; }
+
+    .callout {
+      margin: 18px 0; padding: 16px 18px; border-radius: var(--radius-md);
+      background: var(--sun-tint); border-left: 5px solid var(--sun);
+    }
+    .callout-title { font-weight: 700; color: var(--forest-dark); margin-bottom: 6px; }
+    .callout-green { background: var(--forest-tint); border-left-color: var(--forest); }
+    .callout-terra { background: var(--terra-tint); border-left-color: var(--terra); }
+
+    .alert-box {
+      margin: 24px 0; padding: 18px 20px; border-radius: var(--radius-md);
+      background: var(--alert-bg); border: 2px solid var(--alert-border); color: var(--ink);
+    }
+    .alert-box h3 { margin-top: 0; color: var(--alert-ink); font-size: 1.18rem; margin-bottom: 10px; }
+    .alert-box ul { padding-left: 1.3em; display: grid; gap: 8px; }
+
+    /* 三條分流卡片 */
+    .path-grid-3 {
+      display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0 22px;
+    }
+    .path-card {
+      background: var(--paper-elevated); border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md); padding: 18px;
+    }
+    .path-card.highlight { border: 2px solid var(--forest); background: #FFFDF8; }
+    .path-card.caution { border: 2px solid var(--terra); background: #FFFBF7; }
+    .path-tag {
+      display: inline-block; font-size: 0.84rem; font-weight: 700;
+      padding: 3px 11px; border-radius: var(--radius-pill); margin-bottom: 10px;
+    }
+    .path-tag.general { background: var(--forest-tint); color: var(--forest); }
+    .path-tag.highrisk { background: var(--sun); color: var(--forest-dark); }
+    .path-tag.individual { background: var(--terra-tint); color: var(--terra); }
+    .path-card h3 { margin: 0 0 8px; font-size: 1.12rem; }
+
+    /* 水彩健康雜誌風格：主文可視化研究圖表卡（手機 320px/390px 零溢出） */
+    .chart-card {
+      margin: 20px 0 24px;
+      background: linear-gradient(180deg, #FFFDF8 0%, #FBF6EC 100%);
+      border: 1.5px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px 18px;
+      box-shadow: 0 6px 20px rgba(41, 74, 60, 0.06);
+      break-inside: avoid;
+    }
+    .chart-kicker {
+      display: inline-block; font-size: 0.82rem; font-weight: 700;
+      color: var(--forest); background: var(--forest-tint);
+      padding: 3px 10px; border-radius: var(--radius-pill); margin-bottom: 8px;
+    }
+    .chart-title {
+      font-family: var(--display); font-size: 1.2rem; font-weight: 700;
+      color: var(--forest-dark); margin-bottom: 6px;
+    }
+    .chart-sub {
+      font-size: 0.9rem; color: var(--ink-secondary); margin-bottom: 16px;
+    }
+    .bar-list { display: grid; gap: 14px; }
+    .bar-row { display: grid; gap: 5px; }
+    .bar-head {
+      display: flex; justify-content: space-between; align-items: baseline;
+      gap: 8px; flex-wrap: wrap;
+    }
+    .bar-label { font-weight: 700; color: var(--ink); font-size: 0.96rem; }
+    .bar-meta { font-size: 0.84rem; color: var(--ink-muted); font-weight: 400; }
+    .bar-val { font-weight: 700; font-size: 1.08rem; color: var(--forest); }
+    .bar-val.terra { color: var(--terra); }
+    .bar-val.muted { color: #5E7069; }
+    .bar-track {
+      width: 100%; height: 18px; border-radius: 999px;
+      background: #E9E2D4; overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #3A6B57, #294A3C);
+    }
+    .bar-fill.terra { background: linear-gradient(90deg, #C9764E, #A85734); }
+    .bar-fill.sun { background: linear-gradient(90deg, #E7B85B, #C78E2E); }
+    .bar-fill.muted { background: #8E9E97; }
+    .chart-note {
+      margin-top: 14px; padding: 12px 14px; border-radius: var(--radius-sm);
+      background: var(--forest-tint); font-size: 0.88rem; color: var(--ink);
+      line-height: 1.6;
+    }
+    .chart-note.warn { background: var(--terra-tint); }
+    .chart-source {
+      margin-top: 10px; font-size: 0.8rem; color: var(--ink-muted); line-height: 1.5;
+    }
+
+    .step-list { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; }
+    .step-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      background: var(--paper-elevated); border: 1px solid var(--line);
+      border-radius: var(--radius-md); padding: 14px 16px;
+    }
+    .step-num {
+      flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%;
+      background: var(--forest); color: #FFFBF4; font-weight: 700;
+      display: inline-flex; align-items: center; justify-content: center; margin-top: 2px;
+    }
+
+    /* 互動看診準備清單 */
+    .prep-box {
+      margin: 22px 0; padding: 20px; border-radius: var(--radius-lg);
+      background: var(--paper-elevated); border: 1px solid var(--line-strong);
+    }
+    .prep-box h3 { margin-top: 0; margin-bottom: 8px; }
+    .prep-desc { font-size: 0.94rem; color: var(--ink-secondary); margin-bottom: 14px; }
+    .check-list { display: grid; gap: 8px; }
+    .check-row {
+      display: flex; align-items: center; gap: 12px; min-height: 48px;
+      padding: 10px 12px; border-radius: var(--radius-sm);
+      border: 1px solid var(--line); background: var(--paper); cursor: pointer;
+    }
+    .check-row:hover { background: var(--forest-tint); }
+    .check-row input[type="checkbox"] {
+      width: 22px; height: 22px; accent-color: var(--forest); flex-shrink: 0; cursor: pointer;
+    }
+    .prep-summary {
+      margin-top: 14px; padding: 14px 16px; border-radius: var(--radius-sm);
+      background: var(--forest-tint); color: var(--forest-dark);
+      font-size: 0.95rem; display: none;
+    }
+    .prep-summary.visible { display: block; }
+    .prep-actions { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* 折疊區 */
+    details {
+      margin-top: 12px; border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md); background: var(--paper-elevated); overflow: hidden;
+    }
+    summary {
+      min-height: 48px; padding: 12px 16px; font-weight: 700;
+      color: var(--forest-dark); cursor: pointer; display: flex;
+      align-items: center; justify-content: space-between; gap: 12px; list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "＋"; font-size: 1.2rem; color: var(--forest); flex-shrink: 0; }
+    details[open] summary::after { content: "－"; }
+    details[open] summary { border-bottom: 1px solid var(--line); background: var(--forest-tint); }
+    .details-body { padding: 16px; }
+    .deep-dive details summary { background: var(--paper-subtle); }
+
+    footer.site-footer {
+      margin-top: 44px; padding: 24px 20px; border-top: 2px solid var(--forest);
+      background: var(--paper-elevated); border-radius: var(--radius-md);
+      font-size: 0.92rem; color: var(--ink-secondary);
+    }
+    .footer-brand { font-family: var(--display); font-size: 1.12rem; font-weight: 700; color: var(--forest); margin-bottom: 8px; }
+    .footer-sources { margin-top: 12px; padding-left: 1.25em; display: grid; gap: 6px; }
+    .footer-disclaimer {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+      font-size: 0.86rem; color: var(--ink-muted);
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 13mm 14mm; }
+      html { font-size: 100% !important; }
+      body { background: #FFFFFF !important; color: #000000 !important; font-size: 11pt !important; line-height: 1.52 !important; }
+      .watercolor-bg, .topbar, .action-bar, .story-figure, .prep-actions, .skip-link { display: none !important; }
+      .article-shell { width: 100% !important; padding: 0 !important; }
+      .tldr-card, .callout, .alert-box, .path-card, .chart-card, .step-item, .prep-box, details, footer.site-footer {
+        background: #FFFFFF !important; color: #000000 !important;
+        border: 1.2pt solid #000000 !important; box-shadow: none !important; break-inside: avoid;
+      }
+      .bar-track { background: #E6E6E6 !important; border: 0.6pt solid #000000 !important; }
+      .bar-fill, .bar-fill.terra, .bar-fill.sun, .bar-fill.muted { background: #333333 !important; }
+      .bar-val, .bar-val.terra, .bar-val.muted { color: #000000 !important; }
+      .alert-box { border-width: 2pt !important; }
+      .tldr-badge, .path-tag, .step-num, .chart-kicker {
+        background: #FFFFFF !important; color: #000000 !important; border: 1pt solid #000000 !important;
+      }
+      a, h1, h2, h3 { color: #000000 !important; text-decoration: none !important; }
+      .section h2 { border-bottom: 1.5pt solid #000000 !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至文章主文</a>
+
+  <div class="watercolor-bg" aria-hidden="true">
+    <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="sunWash" cx="84%" cy="10%" r="42%">
+          <stop offset="0%" stop-color="#EEC475" stop-opacity="0.34" />
+          <stop offset="100%" stop-color="#F7F2E8" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="hillWash" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#294A3C" stop-opacity="0.06" />
+          <stop offset="100%" stop-color="#294A3C" stop-opacity="0.14" />
+        </linearGradient>
+      </defs>
+      <rect width="1200" height="900" fill="url(#sunWash)" />
+      <path d="M0,760 Q280,660 560,730 T1200,700 L1200,900 L0,900 Z" fill="url(#hillWash)" />
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="index.html">← 返回山裡有光</a>
+      <div class="font-controls" role="group" aria-label="調整文字大小">
+        <button type="button" class="font-btn" id="font-dec" aria-label="縮小字體">A-</button>
+        <button type="button" class="font-btn" id="font-reset" aria-label="恢復預設字體">標準</button>
+        <button type="button" class="font-btn" id="font-inc" aria-label="放大字體">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="article-shell">
+    <article>
+      <div class="article-kicker">疫苗與感染・學生入學健檢</div>
+      <h1 class="article-title">孩子健檢 B 肝抗體陰性，一定要重打三針嗎？</h1>
+      <p class="article-lead">
+        開學季收到國高中或大學入學健檢單，看到「B 型肝炎表面抗體（anti-HBs）陰性」別先急著重打三針。先確認孩子屬於哪一種情況，再看台灣本土研究實際發現了什麼。
+      </p>
+      <div class="meta-row">
+        <span>陳則叡醫師 撰文</span>
+        <span>預估閱讀：約 4 分鐘</span>
+        <span>醫學查核：2026-12-29（台灣疾管署標準）</span>
+      </div>
+
+      <!-- 首屏 30 秒重點區 -->
+      <section class="tldr-card" aria-labelledby="tldr-heading">
+        <span class="tldr-badge" id="tldr-heading">30 秒先看重點</span>
+        <ul class="tldr-list">
+          <li>
+            <span class="tldr-q">1. 一般健康學生需要重打嗎？</span>
+            <strong>多數不需要。</strong>只要免疫功能正常、嬰兒期已依時程完整打滿三劑 B 肝疫苗，且沒有特殊感染風險，抽血抗體低於 10 mIU/mL <strong>不等於失去保護</strong>，台灣疾管署建議<strong>無需例行補打</strong>。
+          </li>
+          <li>
+            <span class="tldr-q">2. 現在先做哪三件事？</span>
+            ① 確認<strong>「B 肝表面抗原（HBsAg）」也是陰性</strong>；② 查出小時候的接種紀錄（兒童健康手冊、健保快易通「健康存摺」或衛生所）；③ 區分孩子屬於「一般學生」、「已完整接種的高風險者」，還是「紀錄不明／未完成接種／免疫低下」。
+          </li>
+          <li>
+            <span class="tldr-q">3. 什麼時候要找醫師或立刻就醫？</span>
+            若 <strong>HBsAg 陽性</strong>、屬<strong>高風險族群</strong>（如醫護實習、家人或伴侶帶原）、<strong>接種紀錄不明／未打滿</strong>或<strong>免疫低下／洗腎</strong>，請帶報告與接種紀錄至門診個別評估；若發生<strong>針扎或高風險血液／性暴露</strong>，請<strong>儘速就醫</strong>，不等一般健檢流程。
+          </li>
+        </ul>
+      </section>
+
+      <div class="action-bar">
+        <button type="button" class="btn-action btn-action-primary" id="btn-print-page">列印本頁（自動展開全文）</button>
+        <a class="btn-action" href="assets/downloads/hepatitis-b-vaccine-print-a4.pdf" download>下載 A4 黑白門診列印版 PDF</a>
+      </div>
+
+      <figure class="story-figure">
+        <img src="assets/images/hep-b-student-hero.webp" width="960" height="540" alt="水彩醫療插畫：台灣大學生坐在陽光灑落的書桌前拆閱入學健檢報告" />
+        <figcaption>收到「B 肝抗體陰性」先確認表面抗原（HBsAg）是否為陰性，並把紙本健檢單與幼時接種紀錄一併留存。</figcaption>
+      </figure>
+
+      <!-- 一、免疫記憶 -->
+      <section class="section" id="sec-why">
+        <h2>為什麼小時候打過三劑，長大檢驗還是「抗體陰性」？</h2>
+        <p>
+          台灣自民國 75 年 7 月起全面為新生兒公費接種 B 型肝炎疫苗。打完疫苗十幾年後，血中測得到的「表面抗體（anti-HBs）」濃度自然可能降到 10 mIU/mL 以下，報告就會寫成「陰性」。
+        </p>
+        <p>
+          但<strong>血中抗體變少，不等於免疫系統把疫苗忘光了</strong>：
+        </p>
+        <ul>
+          <li><strong>血中抗體＝平時巡邏的「巡邏隊」</strong>：平常沒有病毒入侵時，巡邏隊數量會慢慢減少，抽血可能測不到。</li>
+          <li><strong>免疫記憶＝受過訓練的「後備部隊」</strong>：記憶 B 細胞與 T 細胞平時駐紮在體內，真正遇上病毒時通常能迅速喚醒並再次製造抗體。</li>
+        </ul>
+
+        <figure class="story-figure">
+          <img src="assets/images/hep-b-immune-memory.webp" width="960" height="540" alt="水彩醫學隱喻插畫：城池左側有少數綠色盾牌巡邏隊，右側受過訓練的金色後備部隊在病毒出現時迅速動員" />
+          <figcaption>抽血只能點算「巡邏隊」人數，點不到藏在體內待命的「免疫記憶後備部隊」。</figcaption>
+        </figure>
+
+        <div class="callout">
+          <div class="callout-title">誠實看待保護力</div>
+          台灣監測疫苗世代逾 30 年，未見慢性帶原率或急性 B 肝通報上升。但這<strong>不代表人人終生絕對免疫或零感染風險</strong>，單靠一次抗體陰性也無法區分「當年沒產生抗體」與「曾經有抗體後來衰退」，因此高風險族群仍應由醫師個別評估。
+        </div>
+      </section>
+
+      <!-- 二、三種情境分流（臨床一致性修正） -->
+      <section class="section" id="sec-paths">
+        <h2>拿到健檢單先分三種情境：做法不一樣</h2>
+        <p>
+          依台灣衛生福利部疾病管制署（CDC）建議，不同接種史與風險族群不能套用同一套流程：
+        </p>
+
+        <div class="path-grid-3">
+          <div class="path-card">
+            <span class="path-tag general">情境 A｜一般健康學生（已完整接種）</span>
+            <h3>無需例行追加，不必為紅字重打三針</h3>
+            <p>
+              免疫功能正常、確認嬰兒期已完成三劑公費接種、HBsAg 陰性且無特殊感染風險者，台灣疾管署建議<strong>無需全面例行補打</strong>。若因個人考量或出國留學、特定單位明文要求證明，可帶文件與醫師討論自費評估（海外規定屬個案需求，非台灣一般健檢硬性規定）。
+            </p>
+          </div>
+
+          <div class="path-card highlight">
+            <span class="path-tag highrisk">情境 B｜已完整接種，但屬 B 肝高風險族群</span>
+            <h3>先自費追加 1 劑 → 1 個月後複驗</h3>
+            <p>
+              適用對象：醫護／牙醫／醫檢等可能接觸血液之實習生與工作者、B 肝帶原者的同住家人或性伴侶、多重性伴侶、注射藥癮者、身心發展遲緩機構住民與工作者。
+            </p>
+            <ul style="margin-top:8px;">
+              <li>先<strong>自費追加 1 劑</strong> B 肝疫苗，接種後 <strong>1 個月</strong>抽血複驗抗體。</li>
+              <li>若達標（≥ 10 mIU/mL）即可；若仍 &lt; 10 mIU/mL，再由醫師評估依「<strong>0–1–6 個月</strong>」接續完成第 2、3 劑。</li>
+              <li>若完成兩輪完整接種仍測不到抗體（約 5–10% 屬無反應者），無需再重複施打，改落實血液體液防護並定期追蹤 HBsAg。</li>
+            </ul>
+          </div>
+
+          <div class="path-card caution">
+            <span class="path-tag individual">情境 C｜接種紀錄不明／未完成，或免疫低下／血液透析者</span>
+            <h3>不可直接套用「1 劑＋複驗」，須由醫師個別評估</h3>
+            <ul>
+              <li><strong>接種紀錄不明或未完成接種</strong>：請先查明兒童健康手冊（黃卡）、健保快易通「健康存摺」或衛生所紀錄，並確認感染狀態（排除帶原）；確實未完成或無可靠紀錄者，由醫師評估依適用時程（0–1–6 個月）完成疫苗系列（既往有效劑次不必因間隔過長而重打）。</li>
+              <li><strong>免疫功能低下、器官移植、接受血液製劑治療或血液透析病人</strong>：免疫反應與追蹤需求與一般學生不同，須由專科或家醫科醫師個別規劃接種與定期追蹤方案。</li>
+            </ul>
+          </div>
+        </div>
+
+        <p>
+          <strong>費用與公費／自費區分：</strong>新生兒常規 B 肝疫苗為公費；學生入學健檢後因高風險或個人意願追加接種屬<strong>自費項目</strong>，實際費用依各醫療院所公告為準，地方或特定補助依最新官方公告為準。
+        </p>
+      </section>
+
+      <!-- 三、核心特色：台灣本土研究視覺化圖表（主文直接呈現！） -->
+      <section class="section" id="sec-research">
+        <h2>如果因特殊情況決定補打，台灣研究實際看到什麼？</h2>
+        <p>
+          再次強調：<strong>一般健康學生無需例行補打</strong>。但如果屬於醫護實習、家人帶原等高風險族群而進入補打評估，台灣幾項針對大學生的本土研究有兩個非常值得家長與學生認識的發現：
+        </p>
+
+        <!-- 圖表 1：Su 2007 基線抗體分層 -->
+        <div class="chart-card" aria-labelledby="chart1-title">
+          <span class="chart-kicker">研究圖表 1｜基線抗體濃度影響單劑反應</span>
+          <h3 class="chart-title" id="chart1-title">同樣寫著「抗體陰性」，打 1 劑後的反應可能差很多</h3>
+          <p class="chart-sub">
+            台灣 316 名嬰兒期完整接種、抗體不足的大學生，接受 1 劑追加疫苗約 4 週後抽血檢測（anti-HBs ≥ 10 mIU/mL 比例）。整體為 <strong>238／316（約 75%）</strong>，但依接種前殘餘濃度不同，差異很大：
+          </p>
+          <div class="bar-list">
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">接種前 &lt; 0.1 mIU/mL <span class="bar-meta">（近乎無法測得）</span></span>
+                <span class="bar-val terra">49.6%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill terra" style="width:49.6%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">接種前 0.1 至 &lt; 1.0 mIU/mL <span class="bar-meta">（仍有微量抗體）</span></span>
+                <span class="bar-val">91.4%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:91.4%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">接種前 1.0 至 &lt; 10.0 mIU/mL <span class="bar-meta">（仍有少量抗體）</span></span>
+                <span class="bar-val">97.5%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:97.5%;"></div></div>
+            </div>
+          </div>
+          <div class="chart-note">
+            <strong>怎麼看這張圖？</strong>同一張健檢單都印「陰性」，但體內原本留有一點微量抗體的人，打 1 劑後超過九成會回升；近乎測不到者約一半回升。<strong>請注意：0.1 或 1.0 mIU/mL 只是研究觀察分層，不是三個補種門檻或處方標準</strong>，血清陽性率也不等於臨床防感染率。
+          </div>
+          <div class="chart-source">來源：Su FH et al., <em>Vaccine</em> 2007;25:8085–8090（PMID 17920732；分母 N = 316，單劑追加約 4 週後，門檻 ≥ 10 mIU/mL）。</div>
+        </div>
+
+        <!-- 圖表 2A：Jan 2010 短期同批 1-3 劑 -->
+        <div class="chart-card" aria-labelledby="chart2a-title">
+          <span class="chart-kicker">研究圖表 2A｜短期同一批追蹤（0–1–6 個月）</span>
+          <h3 class="chart-title" id="chart2a-title">需要補打的人，追加 1–3 劑後抗體可逐次回升</h3>
+          <p class="chart-sub">
+            台灣 <strong>127 名</strong>嬰兒期完整接種、入組時三項血清皆陰性的大學生，依 0–1–6 個月追加疫苗，於不同時間點測得 anti-HBs ≥ 10 mIU/mL 的比例：
+          </p>
+          <div class="bar-list">
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">第 7–10 天 <span class="bar-meta">（1 劑後早期｜26／127 人）</span></span>
+                <span class="bar-val terra">20.5%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill terra" style="width:20.5%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">第 1 個月 <span class="bar-meta">（第 2 劑前｜96／127 人）</span></span>
+                <span class="bar-val">75.6%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:75.6%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">第 6 個月 <span class="bar-meta">（第 3 劑前｜120／127 人）</span></span>
+                <span class="bar-val">94.5%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:94.5%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">第 7 個月 <span class="bar-meta">（3 劑後 1 個月｜126／127 人）</span></span>
+                <span class="bar-val">99.2%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:99.2%;"></div></div>
+            </div>
+          </div>
+          <div class="chart-note">
+            <strong>怎麼看這張圖？</strong>這說明高風險者若先打 1 劑、滿 1 個月複驗，多數人已能回升，不必所有人一開始就重打三針；未達標者再依序接續也有機會逐次回升。<strong>請注意：各數字為同一批人在各時間點的血清陽性率，不是「上一劑沒反應者再接種」的條件成功率。</strong>
+          </div>
+          <div class="chart-source">來源：Jan CF et al., <em>Hepatology</em> 2010;51:1547–1554（PMID 20209603；分母 N = 127，門檻 ≥ 10 mIU/mL）。</div>
+        </div>
+
+        <!-- 圖表 2B：Family Practice 2020 長期約 4 年自選劑數組 -->
+        <div class="chart-card" aria-labelledby="chart2b-title">
+          <span class="chart-kicker">研究圖表 2B｜長期約 4 年觀察（不同自選組別）</span>
+          <h3 class="chart-title" id="chart2b-title">數年後再測抗體：不同自選劑數組的陽性比例</h3>
+          <p class="chart-sub">
+            台灣 <strong>1,037 名</strong>大學入學三項陰性學生，大學期間自行選擇 0–3 劑追加，平均約 <strong>4 年後</strong>研究所入學再測 anti-HBs ≥ 10 mIU/mL：
+          </p>
+          <div class="bar-list">
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">0 劑（未追加） <span class="bar-meta">（96／541 人）</span></span>
+                <span class="bar-val muted">17.7%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill muted" style="width:17.7%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">追加 1 劑 <span class="bar-meta">（86／165 人）</span></span>
+                <span class="bar-val">52.1%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill sun" style="width:52.1%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">追加 2 劑 <span class="bar-meta">（88／112 人）</span></span>
+                <span class="bar-val">78.6%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:78.6%;"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-label">追加 3 劑 <span class="bar-meta">（199／219 人）</span></span>
+                <span class="bar-val">90.9%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:90.9%;"></div></div>
+            </div>
+          </div>
+          <div class="chart-note warn">
+            <strong>重要判讀提醒：</strong>四組是學生<strong>自行選擇劑數、非隨機分組</strong>，只能呈現長期抽血抗體陽性的相關性，<strong>不能與上方 Jan 2010 短期同批直接合併或相減，更不能當作實際 B 肝感染率或「打越多針保護力越高」的因果證明</strong>。記住一句話：<strong>抗體能回升，不代表每位健康學生都有補打的必要。</strong>
+          </div>
+          <div class="chart-source">來源：<em>Family Practice</em> 2020;37:30–35（PMID 31375819；原文 Table 1，N = 1,037，平均追蹤約 4 年，門檻 ≥ 10 mIU/mL）。</div>
+        </div>
+      </section>
+
+      <!-- 四、日常預防與澄清 -->
+      <section class="section" id="sec-daily">
+        <h2>日常相處會傳染嗎？保護自己的正確方式</h2>
+        <p>
+          <strong>一起吃飯、共餐、擁抱、握手、同班上課，都不是 B 型肝炎的傳播途徑。</strong>B 型肝炎主要經由含病毒的血液或體液透過皮膚傷口或黏膜進入體內，日常防護重點包括：
+        </p>
+        <ul>
+          <li><strong>不共用可能沾血的個人用品</strong>：牙刷、刮鬍刀、指甲剪、刮痧板、針具都應個人專用。</li>
+          <li><strong>確認器械滅菌</strong>：穿耳洞、刺青、紋眉、針灸時，務必使用拋棄式或充分消毒滅菌器具。</li>
+          <li><strong>安全性行為</strong>：正確全程使用保險套，避免無保護性行為。</li>
+        </ul>
+      </section>
+
+      <!-- 五、永遠可見：禁忌症、常見反應與紅旗警訊 -->
+      <section class="section" id="sec-safety">
+        <h2>接種前注意事項、常見反應與何時要立刻就醫</h2>
+        <p>
+          台灣使用之 B 肝疫苗為<strong>基因重組不活化疫苗</strong>，不含活病毒。接種後常見反應多為注射處痠痛紅腫、偶有輕微疲倦或低燒，通常 <strong>1–2 天內</strong>緩解；可隔毛巾輕冷敷、勿用力揉搓，多喝水休息。
+        </p>
+        <ul>
+          <li><strong>不可接種（禁忌症）</strong>：曾對 B 肝疫苗或其中任何成分發生嚴重過敏反應者。</li>
+          <li><strong>建議暫緩</strong>：發燒或正患有急性中重度疾病者，宜待病情穩定後再評估接種。</li>
+        </ul>
+
+        <div class="alert-box" role="alert">
+          <h3>重要警訊：以下情況請儘速或立即就醫，不要等一般健檢流程</h3>
+          <ul>
+            <li><strong>發生針扎、破損皮膚／黏膜接觸疑似帶原者血液，或高風險無保護性暴露</strong>：請<strong>儘速就醫</strong>（愈早愈好，原則上希望於 24 小時內完成評估），由醫師依暴露來源與接種史決定是否緊急給予 B 肝免疫球蛋白（HBIG）與疫苗。</li>
+            <li><strong>健檢報告「B 肝表面抗原（HBsAg）陽性」</strong>：代表體內目前有 B 肝病毒感染，<strong>不可用疫苗治療</strong>，請由醫師安排進一步抽血檢驗與腹部超音波追蹤，切勿自行服用偏方。</li>
+            <li><strong>打完疫苗後呼吸困難、臉部或喉嚨腫脹、全身蕁麻疹</strong>：請<strong>立即就醫</strong>。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 六、看診前準備清單 -->
+      <section class="section" id="sec-prep">
+        <h2>帶孩子看門診前，先準備這些資料</h2>
+        <figure class="story-figure">
+          <img src="assets/images/hep-b-clinic-consult.webp" width="960" height="720" alt="水彩醫療插畫：台灣家醫科醫師在明亮診間與大學生及家長一同檢視健檢報告與兒童健康手冊" />
+          <figcaption>把健檢單、幼時接種紀錄與實習／留學書面規定一次帶齊，門診通常就能釐清最適合的處理方式。</figcaption>
+        </figure>
+
+        <div class="prep-box" id="prep-tool">
+          <h3>門診前自我檢核：整理要問醫師的重點</h3>
+          <p class="prep-desc">勾選符合項目，協助整理就診時要告訴醫師的資訊（僅供溝通準備，不取代醫師個別評估）：</p>
+          <div class="check-list">
+            <label class="check-row">
+              <input type="checkbox" name="prep" value="report" />
+              <span>已備妥紙本入學健檢報告（含 HBsAg 與 anti-HBs 數值）</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="prep" value="record" />
+              <span>已查詢兒童健康手冊（黃卡）、健保快易通「健康存摺」或衛生所接種紀錄</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="prep" value="unknown" />
+              <span>目前查不到幼時接種紀錄，或確定小時候未打滿三劑</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="prep" value="highrisk" />
+              <span>屬醫護實習科系、家人／伴侶為 B 肝帶原者，或有免疫低下／血液透析病史</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="prep" value="hbsagpos" />
+              <span>健檢單上「B 肝表面抗原（HBsAg）」為陽性或看不確定</span>
+            </label>
+          </div>
+          <div class="prep-summary" id="prep-summary" aria-live="polite"></div>
+          <div class="prep-actions">
+            <button type="button" class="btn-action" id="btn-clear-prep">清除勾選</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 七、常見問題 FAQ -->
+      <section class="section" id="sec-faq">
+        <h2>常見問題 FAQ</h2>
+        <details>
+          <summary>如果查不到小時候的黃卡，可以直接只打 1 劑再驗抗體嗎？</summary>
+          <div class="details-body">
+            <strong>不建議直接套用「1 劑＋複驗」方案。</strong>「先追加 1 劑再複驗」適用於<strong>已確認幼時完整接種</strong>的高風險對象；若接種紀錄不明或未打滿，應先查健康存摺或衛生所系統並確認沒有 B 肝帶原，必要時由醫師評估依適用時程（0–1–6 個月）完成疫苗系列（既往有效劑次不必因間隔過長重打）。
+          </div>
+        </details>
+        <details>
+          <summary>醫護實習生如果之前完整接種後就曾測過抗體 ≥ 10，現在還要反覆驗嗎？</summary>
+          <div class="details-body">
+            若已有正式文件證實完整接種後曾達到 anti-HBs ≥ 10 mIU/mL 且免疫功能正常，依國際職業健康指引原則上視為具免疫力，通常不需反覆追加或頻繁複檢；實際實習檢核仍請依就醫評估與實習醫院職業安全規範辦理。
+          </div>
+        </details>
+        <details>
+          <summary>健檢單上寫的數值 0.5 和 0.01，真的有差嗎？需要為了這個數字補打嗎？</summary>
+          <div class="details-body">
+            台灣本土研究（Su 2007）確實看到原本留有微量抗體的人，追加 1 劑後回升比例較高；但這只是幫助醫師理解反應差異的研究發現，<strong>不是一般健康學生需要補打的理由</strong>。決定要不要補打，關鍵仍是「接種史、免疫狀態與暴露風險」。
+          </div>
+        </details>
+      </section>
+
+      <!-- 八、想深入了解（進階流行病學與完整文獻） -->
+      <section class="section deep-dive" id="sec-evidence">
+        <h2>想深入了解：台灣 30 年公衛追蹤與更多研究文獻</h2>
+        <details>
+          <summary>展開閱讀：長期世代追蹤、其他研究與完整參考文獻</summary>
+          <div class="details-body">
+            <ul>
+              <li><strong>台灣 30 年血清流行病學（PMID 27155556）</strong>：2014 年台北地區調查（N = 4,605）顯示，疫苗接種世代（30 歲以下，n = 3,299）HBsAg 帶原率降至 0.5%（非接種世代 30–50 歲為 6.7%）；另有 17,611 名台灣大學新生資料（PMC5817935）顯示 1992 年後出生者 HBsAg 陽性率低於 1%。</li>
+              <li><strong>阿拉斯加 30 年追蹤（Bruce et al., <em>J Infect Dis</em> 2016；PMID 26802139）</strong>：原始 1,578 人血漿源疫苗世代中，最初有反應且 30 年未再接種的 243 人仍有 51% 維持 ≥ 10；低於門檻且完成追加追蹤的 85 人中，75 人（88%）於 1 劑後 30 天達門檻。</li>
+              <li><strong>其他已核對追加研究</strong>：Lu 2009（<em>Vaccine</em>；PMID 19698812）、Chan 2014（<em>PLOS ONE</em>；PMID 25198289，香港醫護新生配對樣本 69 人）、Su 2013（<em>J Hepatol</em>；PMID 23207141，台灣大學生 250 人追蹤 3 年，三組皆未見新感染，但未觀察到新感染不代表已證明臨床等效）。各研究年代、分母與檢驗時間不同，不可合併成單一保護率。</li>
+              <li><strong>官方指引與臨床參考</strong>：台灣 CDC 致醫界通函第 316 號、台灣 CDC 表面抗體陰性者 Q&amp;A、台灣 CDC B 型肝炎疫苗簡介、WHO 2017 B 肝疫苗立場文件、US ACIP 2018 與 CDC Pink Book（海外指引僅供參考，不取代台灣規定）。</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-brand">山裡有光｜水里社區基督聯合診所 家庭醫學衛教</div>
+        <p>撰文：陳則叡醫師｜諮詢電話：<a href="tel:0492871999">049 287-1999</a>｜醫學查核日期：2026-12-29（v2）</p>
+        <ul class="footer-sources">
+          <li>衛生福利部疾病管制署（台灣 CDC）致醫界通函第 316 號、B 肝表面抗體陰性者 Q&amp;A、B 型肝炎疫苗簡介與個人預防接種資料查詢。</li>
+          <li>Su FH et al. <em>Vaccine</em> 2007 (PMID 17920732)；Jan CF et al. <em>Hepatology</em> 2010 (PMID 20209603)；<em>Family Practice</em> 2020 (PMID 31375819)。</li>
+        </ul>
+        <p class="footer-disclaimer">
+          本文章提供一般民眾健康衛教資訊，無法取代醫師個別診療與評估。血清抗體數值不等於臨床感染保護率，若對健檢報告、高風險暴露或接種時程有疑問，請攜帶報告至醫療院所由醫師評估。
+        </p>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      var SCALE_KEY = 'clinic_notes_font_scale';
+      var PREP_KEY = 'hep_b_prep_checks_v2';
+      var scales = [0.92, 1, 1.12, 1.24];
+      var currentIndex = 1;
+
+      function safeGet(key) { try { return window.localStorage.getItem(key); } catch (e) { return null; } }
+      function safeSet(key, val) { try { window.localStorage.setItem(key, val); } catch (e) {} }
+
+      var decBtn = document.getElementById('font-dec');
+      var resetBtn = document.getElementById('font-reset');
+      var incBtn = document.getElementById('font-inc');
+
+      function applyScale(idx) {
+        currentIndex = Math.max(0, Math.min(scales.length - 1, idx));
+        document.documentElement.style.setProperty('--font-scale', String(scales[currentIndex]));
+        if (decBtn) decBtn.disabled = (currentIndex === 0);
+        if (incBtn) incBtn.disabled = (currentIndex === scales.length - 1);
+        safeSet(SCALE_KEY, String(currentIndex));
+      }
+
+      var savedScale = safeGet(SCALE_KEY);
+      if (savedScale !== null) {
+        var parsed = parseInt(savedScale, 10);
+        if (!isNaN(parsed) && parsed >= 0 && parsed < scales.length) currentIndex = parsed;
+      }
+      applyScale(currentIndex);
+
+      if (decBtn) decBtn.addEventListener('click', function () { applyScale(currentIndex - 1); });
+      if (resetBtn) resetBtn.addEventListener('click', function () { applyScale(1); });
+      if (incBtn) incBtn.addEventListener('click', function () { applyScale(currentIndex + 1); });
+
+      var printBtn = document.getElementById('btn-print-page');
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          var detailsList = document.querySelectorAll('details');
+          var prev = [];
+          detailsList.forEach(function (el) { prev.push(el.open); el.open = true; });
+          window.print();
+          setTimeout(function () {
+            detailsList.forEach(function (el, i) { el.open = prev[i]; });
+          }, 400);
+        });
+      }
+
+      var checkboxes = Array.prototype.slice.call(document.querySelectorAll('input[name="prep"]'));
+      var summaryEl = document.getElementById('prep-summary');
+      var clearBtn = document.getElementById('btn-clear-prep');
+
+      function updatePrepSummary() {
+        var selected = checkboxes.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
+        safeSet(PREP_KEY, JSON.stringify(selected));
+        if (!summaryEl) return;
+        if (selected.length === 0) {
+          summaryEl.classList.remove('visible');
+          summaryEl.textContent = '';
+          return;
+        }
+        var notes = [];
+        if (selected.indexOf('hbsagpos') !== -1) {
+          notes.push('• 請優先請醫師確認 HBsAg 檢驗結果並安排肝臟追蹤（HBsAg 陽性不可用疫苗治療）。');
+        }
+        if (selected.indexOf('unknown') !== -1) {
+          notes.push('• 因接種紀錄不明或未打滿，請與醫師核對健康存摺／衛生所紀錄及感染狀態，評估是否依適用時程完成疫苗系列（不直接套用 1 劑＋複驗）。');
+        }
+        if (selected.indexOf('highrisk') !== -1) {
+          notes.push('• 請主動告知實習科系、家人／伴侶帶原或免疫／透析狀況，由醫師依個別風險評估接種與追蹤方式。');
+        }
+        if (selected.indexOf('report') !== -1 || selected.indexOf('record') !== -1) {
+          notes.push('• 紙本健檢報告與接種紀錄已備妥，看診時可一併提供給醫師核對。');
+        }
+        summaryEl.innerHTML = '<strong>本次看診可提醒醫師的重點（僅供溝通準備）：</strong><br>' + notes.join('<br>');
+        summaryEl.classList.add('visible');
+      }
+
+      var savedPrep = safeGet(PREP_KEY);
+      if (savedPrep) {
+        try {
+          var arr = JSON.parse(savedPrep);
+          if (Array.isArray(arr)) checkboxes.forEach(function (c) { c.checked = arr.indexOf(c.value) !== -1; });
+        } catch (e) {}
+      }
+      updatePrepSummary();
+      checkboxes.forEach(function (c) { c.addEventListener('change', updatePrepSummary); });
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          checkboxes.forEach(function (c) { c.checked = false; });
+          updatePrepSummary();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
