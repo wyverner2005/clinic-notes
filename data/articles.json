@@ -48,6 +48,38 @@
   ],
   "articles": [
     {
+      "slug": "hepatitis-b-vaccine",
+      "url": "hepatitis-b-vaccine.html",
+      "title": "健檢 B 肝抗體陰性，一定要補打嗎？給學生與家長的 30 秒看懂指南",
+      "subtitle": "B 型肝炎疫苗與入學健檢衛教",
+      "summary": "嬰兒期已完整接種三劑的一般健康學生，抗體陰性多半不須例行補打；同步看懂台灣三篇本土研究數據、高風險分流，以及紀錄不明或免疫低下者的個別評估原則。",
+      "readingMinutes": 4,
+      "reviewedDate": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "cover": "assets/images/hep-b-student-hero-560.webp",
+      "coverAlt": "水彩醫療插畫：學生拿著入學健檢報告，思考 B 肝抗體陰性是否需要補打",
+      "primaryCategory": "vaccine-infection",
+      "tags": [
+        "B型肝炎疫苗",
+        "入學健檢",
+        "抗體陰性",
+        "免疫記憶",
+        "台灣本土研究"
+      ],
+      "keywords": [
+        "B肝",
+        "B型肝炎",
+        "anti-HBs",
+        "表面抗體陰性",
+        "補打",
+        "入學健檢",
+        "免疫記憶",
+        "高風險",
+        "Su 2007",
+        "Jan 2010"
+      ]
+    },
+    {
       "slug": "shingles-vaccine",
       "url": "shingles-vaccine.html",
       "title": "皮蛇疫苗怎麼打？誰需要打、要打幾次？",
