@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://wyverner2005.github.io/clinic-notes/">
 <meta property="og:image" content="https://wyverner2005.github.io/clinic-notes/assets/images/hero-cover.webp">
 <title>山裡有光｜家庭醫學衛教</title>
-<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/home.css?v=20261229-layout2">
 </head>
 <body id="top">
 <div class="watercolor" aria-hidden="true">
@@ -76,16 +76,12 @@
 <main id="main" class="shell">
   <section class="hero" aria-labelledby="site-title">
     <div class="hero-copy">
-      <p class="hero-eyebrow">家庭醫學衛教圖書館</p>
+      <p class="hero-eyebrow">家庭醫學衛教</p>
       <h1 id="site-title" class="hero-title">山裡有光</h1>
       <p class="hero-byline">
         陳則叡醫師<span class="hero-byline-sep" aria-hidden="true">｜</span><span class="hero-byline-role">水里社區基督聯合診所院長</span>
       </p>
       <p class="hero-desc">把診間裡常見的健康問題，寫成簡單易懂的衛教文章，陪你和家人更安心地照顧自己。</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#topics">瀏覽衛教文章</a>
-        <a class="btn btn-secondary" href="https://scc.pch.org.tw/" aria-label="返回水里社區基督聯合診所官網">返回水基官網</a>
-      </div>
     </div>
     <figure class="hero-figure">
       <img
@@ -100,6 +96,10 @@
   </section>
 
   <section class="library" id="topics" aria-labelledby="latest-title">
+    <div class="section-header">
+      <h2 id="latest-title" class="section-title">衛教文章</h2>
+      <p id="latest-meta" class="section-meta" aria-live="polite"></p>
+    </div>
     <div id="library-controls" class="library-controls" hidden>
       <div id="search-wrap" class="search-wrap" hidden>
         <label class="sr-only" for="search-input">搜尋衛教文章、症狀或俗稱</label>
@@ -107,24 +107,15 @@
           <circle cx="11" cy="11" r="7"/>
           <path d="M21 21l-4.35-4.35"/>
         </svg>
-        <input id="search-input" class="search-input" type="search" placeholder="搜尋主題、症狀或俗稱（例如：皮蛇、血壓、腎臟）" autocomplete="off">
+        <input id="search-input" class="search-input" type="search" placeholder="搜尋衛教文章（例如：皮蛇、血壓）" autocomplete="off">
         <button id="search-clear" class="search-clear" type="button" aria-label="清除搜尋" hidden>&times;</button>
       </div>
 
       <div id="category-block" class="category-block" hidden>
-        <p class="category-label">健康主題探索</p>
         <div id="category-pills" class="category-pills" role="group" aria-label="依健康主題篩選"></div>
       </div>
     </div>
 
-    <div id="featured-section" class="featured-section" aria-label="本期推薦衛教" hidden>
-      <div id="featured-slot"></div>
-    </div>
-
-    <div class="section-header">
-      <h2 id="latest-title" class="section-title">衛教文章</h2>
-      <p id="latest-meta" class="section-meta" aria-live="polite"></p>
-    </div>
 
     <div id="articles-grid" class="articles-grid" aria-live="polite"></div>
 
@@ -136,7 +127,6 @@
         </div>
         <div class="card-body">
           <div class="badge-row">
-            <span class="badge-featured">本期推薦</span>
             <span class="badge-cat">疫苗與感染</span>
           </div>
           <h3 class="card-title">皮蛇疫苗怎麼打？誰需要打、要打幾次？</h3>
@@ -190,6 +180,6 @@
   </div>
 </footer>
 
-<script src="assets/js/home.js" defer></script>
+<script src="assets/js/home.js?v=20261229-layout2" defer></script>
 </body>
 </html>
