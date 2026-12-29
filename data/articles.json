@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0",
+  "site": {
+    "name": "山裡有光",
+    "subtitle": "家庭醫學衛教",
+    "author": "陳則叡醫師",
+    "authorRole": "水里社區基督聯合診所院長",
+    "clinicName": "水里社區基督聯合診所",
+    "clinicUrl": "https://scc.pch.org.tw/"
+  },
+  "config": {
+    "featuredSlug": "shingles-vaccine",
+    "searchMinArticles": 6,
+    "categoryMinArticles": 6,
+    "latestLimit": 6
+  },
+  "categories": [
+    {
+      "id": "vaccine-infection",
+      "label": "疫苗與感染",
+      "description": "成人與長輩疫苗接種、常見傳染病預防與照護"
+    },
+    {
+      "id": "diabetes-metabolism",
+      "label": "糖尿病與代謝",
+      "description": "血糖、血脂、體重管理與日常飲食調整"
+    },
+    {
+      "id": "heart-kidney",
+      "label": "心血管與腎臟",
+      "description": "高血壓、心臟與腎臟定期追蹤與日常保護"
+    },
+    {
+      "id": "musculoskeletal-rehab",
+      "label": "肌肉骨骼與復健",
+      "description": "關節痠痛、肌少症預防、骨質疏鬆與居家伸展"
+    },
+    {
+      "id": "child-family",
+      "label": "兒童與家庭健康",
+      "description": "親子常見症狀觀察、居家照護與家庭健康"
+    },
+    {
+      "id": "daily-prevention",
+      "label": "日常生活與預防保健",
+      "description": "健康檢查解讀、睡眠、飲食與季節保健"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "shingles-vaccine",
+      "url": "shingles-vaccine.html",
+      "title": "皮蛇疫苗怎麼打？誰需要打、要打幾次？",
+      "subtitle": "帶狀疱疹疫苗（Shingrix）民眾衛教",
+      "summary": "整理台灣適用對象、兩劑接種間隔、常見反應與接種後照護，幫您看懂預防皮蛇與神經痛的關鍵重點。",
+      "readingMinutes": 6,
+      "reviewedDate": "2026-12-22",
+      "updatedDate": "2026-12-22",
+      "cover": "assets/images/shingles-vaccination-illustration-560.webp",
+      "coverAlt": "水彩醫療插畫：醫護人員溫和地為民眾進行上臂疫苗接種",
+      "primaryCategory": "vaccine-infection",
+      "tags": [
+        "皮蛇",
+        "帶狀疱疹",
+        "疫苗接種",
+        "50歲以上",
+        "免疫力"
+      ],
+      "keywords": [
+        "皮蛇",
+        "生蛇",
+        "飛蛇",
+        "帶狀疱疹",
+        "Shingrix",
+        "欣剋疹",
+        "神經痛",
+        "水泡",
+        "兩劑",
+        "自費疫苗"
+      ]
+    },
+    {
+      "slug": "heart-kidney-health",
+      "url": "heart-kidney-health.html",
+      "title": "護心也護腎怎麼做？2026 最新心腎保健重點",
+      "subtitle": "2026 ESC/ERA 心腎保健指南民眾版",
+      "summary": "從血壓、尿蛋白與腎功能定期檢查，到日常飲食與用藥配合，一次看懂心臟與腎臟互相保護的實用做法。",
+      "readingMinutes": 6,
+      "reviewedDate": null,
+      "updatedDate": "2026-12-02",
+      "cover": null,
+      "coverAlt": "",
+      "primaryCategory": "heart-kidney",
+      "tags": [
+        "護心護腎",
+        "慢性腎臟病",
+        "高血壓",
+        "定期檢查",
+        "日常生活與預防保健"
+      ],
+      "keywords": [
+        "心臟",
+        "腎臟",
+        "慢性腎臟病",
+        "CKD",
+        "尿蛋白",
+        "血壓",
+        "水腫",
+        "洗腎預防",
+        "ESC",
+        "ERA",
+        "三高"
+      ]
+    }
+  ]
+}
