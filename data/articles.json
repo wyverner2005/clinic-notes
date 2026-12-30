@@ -83,6 +83,37 @@
       "printPdf": "mpox-print-a4-bw.pdf"
     },
     {
+      "slug": "cbti-chronic-insomnia",
+      "url": "cbti-chronic-insomnia.html",
+      "title": "睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I 失眠認知行為治療",
+      "subtitle": "慢性失眠的第一線非藥物治療與 14 天睡眠日誌",
+      "summary": "成人慢性失眠的第一線非藥物治療是失眠認知行為治療（CBT-I）。整理國際指引、今晚就能安全開始的 3 個練習、用藥安全、紅旗警訊與可列印 14 天睡眠日誌。（AI 協助整理、待醫師審閱）",
+      "readingMinutes": 3,
+      "reviewedDate": null,
+      "updatedDate": "2026-12-30",
+      "cover": "assets/images/cbti-clinic.jpg",
+      "coverAlt": "溫暖水彩插畫：在台灣家醫科診間裡，醫師與民眾面對面溫和討論失眠與睡眠日誌",
+      "primaryCategory": "daily-prevention",
+      "tags": [
+        "慢性失眠",
+        "CBT-I",
+        "失眠認知行為治療",
+        "睡眠日誌",
+        "安眠藥安全"
+      ],
+      "keywords": [
+        "失眠",
+        "慢性失眠",
+        "CBT-I",
+        "安眠藥",
+        "睡眠日誌",
+        "刺激控制",
+        "固定起床時間",
+        "睡眠呼吸中止"
+      ],
+      "printPdf": "assets/downloads/cbti-print.pdf"
+    },
+    {
       "slug": "hepatitis-b-vaccine",
       "url": "hepatitis-b-vaccine.html",
       "title": "健檢 B 肝抗體陰性，一定要補打嗎？給學生與家長的 30 秒看懂指南",
