@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14 天睡眠日誌（A4 橫式 2 頁）｜山裡有光 × 水里社區基督聯合診所</title>
+  <style>
+    @page { size: A4 landscape; margin: 9mm 10mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      background: #F7F2E8;
+      color: #111;
+      font-family: "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .toolbar {
+      max-width: 1120px;
+      margin: 0 auto 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: #FFFDF8;
+      border: 1.5px solid #294A3C;
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+    .toolbar-note { font-size: 14px; color: #294A3C; font-weight: 700; }
+    .toolbar-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1.5px solid #294A3C;
+      background: #294A3C;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14.5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-outline { background: #fff; color: #294A3C; }
+    .sheet {
+      max-width: 1120px;
+      margin: 0 auto 24px;
+      background: #fff;
+      border: 1.5px solid #294A3C;
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      color: #000;
+    }
+    .patient-line { font-size: 14px; color: #111; font-weight: 600; }
+    .tip-box {
+      border: 1.2px solid #000;
+      padding: 8px 12px;
+      font-size: 13.5px;
+      margin-bottom: 10px;
+      background: #F9F9F9;
+      line-height: 1.5;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1.1px solid #000;
+      padding: 5px 4px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    th {
+      background: #EFEFEF;
+      font-weight: 700;
+      line-height: 1.32;
+      font-size: 12.5px;
+    }
+    td { height: 50px; }
+    .col-day { width: 9%; }
+    .sub { font-weight: 400; font-size: 12px; color: #222; }
+    .cell-input {
+      width: 100%;
+      min-height: 36px;
+      outline: none;
+      text-align: center;
+      font-size: 13px;
+    }
+    .cell-input:focus { background: #FDF6E4; }
+    .safety-strip {
+      margin-top: 10px;
+      border: 2pt solid #000;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      background: #FFFDF8;
+    }
+    .footer-note {
+      margin-top: 8px;
+      font-size: 12px;
+      color: #222;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .page-break { page-break-before: always; break-before: page; }
+    @media print {
+      body { background: #fff; padding: 0; font-size: 11.5pt; }
+      .no-print { display: none !important; }
+      .sheet { max-width: 100%; border: none; border-radius: 0; padding: 0; margin: 0; }
+      h1 { font-size: 15.5pt; }
+      .patient-line { font-size: 11pt; }
+      .tip-box { background: #fff; font-size: 10.5pt; padding: 6px 10px; margin-bottom: 8px; }
+      table { font-size: 10.5pt; }
+      th { font-size: 10.2pt; padding: 4px 3px; }
+      td { height: 15.2mm; }
+      .sub { font-size: 9.8pt; }
+      .safety-strip { font-size: 10pt; padding: 6px 10px; background: #fff; }
+      .footer-note { font-size: 9.5pt; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div class="toolbar-note">純本機填寫與列印：不收集、不上傳任何個人資料，亦不自動計算或開立睡眠限制處方。</div>
+    <div class="toolbar-btns">
+      <button type="button" class="btn" onclick="window.print()">列印 A4 橫式 2 頁</button>
+      <a class="btn btn-outline" href="assets/downloads/cbti-sleep-diary.pdf" download>下載 14 天日誌 PDF</a>
+      <button type="button" class="btn btn-outline" id="btn-clear">清空本頁填寫</button>
+      <a class="btn btn-outline" href="cbti-chronic-insomnia.html">返回衛教文章</a>
+    </div>
+  </div>
+
+  <!-- Page 1: Week 1 (Day 1-7) -->
+  <div class="sheet">
+    <div class="sheet-head">
+      <h1>14 天睡眠日誌（第 1 週：第 1–7 天）</h1>
+      <div class="patient-line">姓名：＿＿＿＿＿＿　回診日期：＿＿＿＿＿＿</div>
+    </div>
+    <div class="tip-box">
+      <strong>填寫方式：</strong>每天早上起床後花 2 分鐘憑「大概印象」手寫即可，<strong>不要半夜盯著時鐘算時間</strong>。請分開記錄「上床時間」與「關燈嘗試入睡時間」，並記錄助眠藥物名稱、劑量與服用時間；回診時帶給醫師或睡眠專業人員討論，<strong>切勿自行依日誌縮短睡眠</strong>。
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:9%;">日期</th>
+          <th style="width:12%;">1. 上床時間<br /><span class="sub">（進床鋪）</span></th>
+          <th style="width:12%;">2. 嘗試入睡<br /><span class="sub">（關燈準備睡）</span></th>
+          <th style="width:11%;">3. 估計多久<br />入睡（分）</th>
+          <th style="width:12%;">4. 夜醒次數<br />與總清醒時間</th>
+          <th style="width:11%;">5. 最後醒來／<br />正式起床時間</th>
+          <th style="width:10%;">6. 白天午睡<br />時段與長度</th>
+          <th style="width:8%;">7. 日間精神<br /><span class="sub">（1差–5好）</span></th>
+          <th style="width:15%;">8. 助眠藥物（藥名／劑量／時間）<br />與咖啡／酒精</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="col-day"><strong>第 1 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第1天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第1天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 2 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第2天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第2天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 3 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第3天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第3天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 4 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第4天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第4天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 5 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第5天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第5天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 6 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第6天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第6天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 7 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第7天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第7天欄位8"></div></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="footer-note">
+      <span>山裡有光 × 水里社區基督聯合診所（人工預約：049-287-1999｜官網：https://scc.pch.org.tw/）</span>
+      <span>第 1 頁／共 2 頁｜AI 協助整理、待陳則叡醫師審閱（2026-12-30）</span>
+    </div>
+  </div>
+
+  <!-- Page 2: Week 2 (Day 8-14) -->
+  <div class="sheet page-break">
+    <div class="sheet-head">
+      <h1>14 天睡眠日誌（第 2 週：第 8–14 天）</h1>
+      <div class="patient-line">姓名：＿＿＿＿＿＿　回診日期：＿＿＿＿＿＿</div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:9%;">日期</th>
+          <th style="width:12%;">1. 上床時間<br /><span class="sub">（進床鋪）</span></th>
+          <th style="width:12%;">2. 嘗試入睡<br /><span class="sub">（關燈準備睡）</span></th>
+          <th style="width:11%;">3. 估計多久<br />入睡（分）</th>
+          <th style="width:12%;">4. 夜醒次數<br />與總清醒時間</th>
+          <th style="width:11%;">5. 最後醒來／<br />正式起床時間</th>
+          <th style="width:10%;">6. 白天午睡<br />時段與長度</th>
+          <th style="width:8%;">7. 日間精神<br /><span class="sub">（1差–5好）</span></th>
+          <th style="width:15%;">8. 助眠藥物（藥名／劑量／時間）<br />與咖啡／酒精</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td class="col-day"><strong>第 8 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第8天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第8天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 9 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第9天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第9天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 10 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第10天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第10天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 11 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第11天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第11天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 12 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第12天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第12天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 13 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第13天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第13天欄位8"></div></td>
+        </tr>
+
+        <tr>
+          <td class="col-day"><strong>第 14 天</strong><br /><span class="sub">____ / ____</span></td>
+          <td><div class="cell-input" contenteditable="true" aria-label="第14天欄位1"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位2"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位3"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位4"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位5"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位6"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位7"></div></td><td><div class="cell-input" contenteditable="true" aria-label="第14天欄位8"></div></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="safety-strip">
+      <strong>安全提醒與緊急警訊：</strong>
+      ① 睡眠時間調整須由專業人員評估，<strong>請勿自行套公式縮短睡眠或強迫熬夜</strong>。
+      ② 安眠藥請依醫囑使用，<strong>不可擅自加減量、突然停藥或與酒精混用</strong>；高齡或跌倒風險者半夜不強行起床、不摸黑行走；嚴重白天嗜睡請暫勿駕駛並優先就醫。
+      ③ <strong>情緒困擾或需要心理支持：請撥打 1925 安心專線</strong>；<strong>若有立即自傷危險、無法確保安全或急性意識異常：請立即撥打 119 或直接前往急診，不要等待諮詢。</strong>
+    </div>
+    <div class="footer-note">
+      <span>本診所提供家醫科評估與轉介協助（不宣稱完整 CBT-I 或健保給付）｜TSSM 合格名單：https://tssm.org.tw/wake.php?key=wake08</span>
+      <span>第 2 頁／共 2 頁｜AI 協助整理、待陳則叡醫師審閱（2026-12-30）</span>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("btn-clear").addEventListener("click", function () {
+      if (confirm("確定要清空本頁已填寫的文字嗎？（資料僅暫存於本機畫面）")) {
+        document.querySelectorAll(".cell-input").forEach(function (el) { el.textContent = ""; });
+      }
+    });
+  </script>
+</body>
+</html>

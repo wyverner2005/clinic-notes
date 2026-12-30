@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I｜山裡有光</title>
+  <meta name="description" content="成人慢性失眠的第一線非藥物治療是失眠認知行為治療（CBT-I）。整理國際指引、今晚就能安全開始的 3 個練習、用藥安全、紅旗警訊與可列印 14 天睡眠日誌。（AI 協助整理、待醫師審閱）" />
+  <meta property="og:title" content="睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I｜山裡有光" />
+  <meta property="og:description" content="面對持續數月的慢性失眠，認識第一線非藥物治療 CBT-I、四步失眠焦慮循環、安全警訊與 14 天睡眠日誌。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://wyverner2005.github.io/clinic-notes/cbti-chronic-insomnia.html" />
+  <style>
+    :root {
+      --bg: #F7F2E8;
+      --surface: #FFFDF8;
+      --green: #294A3C;
+      --green-soft: #EBF1ED;
+      --yellow: #EEC475;
+      --yellow-soft: #FDF6E4;
+      --red: #B84A39;
+      --red-deep: #7A2317;
+      --red-soft: #FDF1EE;
+      --ink: #1F2622;
+      --muted: #4E5B54;
+      --line: #DCD3C2;
+      --base-size: 18px;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html {
+      font-size: var(--base-size);
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: 1rem;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+    a { color: var(--green); }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 242, 232, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 6px 10px;
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border-radius: 8px;
+    }
+    .back-link:hover, .back-link:focus-visible { background: var(--green-soft); }
+    .font-controls { display: flex; align-items: center; gap: 6px; }
+    .font-btn {
+      min-width: 44px;
+      min-height: 44px;
+      border: 1.5px solid var(--green);
+      background: var(--surface);
+      color: var(--green);
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .font-btn:hover, .font-btn:focus-visible { background: var(--green); color: #fff; }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+    .kicker {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFDF8;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+    }
+    .review-badge {
+      display: inline-block;
+      background: var(--yellow-soft);
+      color: #6B4A00;
+      border: 1px solid #D9B15E;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-left: 6px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: "Noto Serif CJK TC", "Noto Sans CJK TC", serif;
+      color: var(--green);
+      font-size: 1.85rem;
+      line-height: 1.32;
+      margin: 0 0 12px;
+    }
+    .meta-line {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0 0 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+    }
+    .lead {
+      background: var(--surface);
+      border-left: 5px solid var(--yellow);
+      padding: 16px 18px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 0 0 22px;
+      font-size: 1.02rem;
+    }
+    figure.hero-fig, figure.content-fig {
+      margin: 0 0 26px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.6;
+      border-top: 1px solid var(--line);
+    }
+    .summary-box {
+      background: var(--green);
+      color: #FFFDF8;
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      margin: 0 0 22px;
+    }
+    .summary-box h2 {
+      color: var(--yellow);
+      font-size: 1.22rem;
+      margin: 0 0 14px;
+      border: none;
+      padding: 0;
+    }
+    .summary-grid { display: grid; gap: 12px; }
+    .summary-item {
+      background: rgba(255, 253, 248, 0.11);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .summary-item strong {
+      display: block;
+      color: var(--yellow);
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+    .summary-item p { margin: 0; font-size: 0.96rem; line-height: 1.68; }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 32px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid var(--green);
+      background: var(--surface);
+      color: var(--green);
+    }
+    .btn-primary { background: var(--green); color: #FFFDF8; }
+    .btn:hover, .btn:focus-visible { opacity: 0.92; }
+    section { margin-top: 38px; }
+    h2 {
+      font-family: "Noto Serif CJK TC", "Noto Sans CJK TC", serif;
+      color: var(--green);
+      font-size: 1.4rem;
+      line-height: 1.38;
+      margin: 0 0 14px;
+      padding-left: 12px;
+      border-left: 5px solid var(--green);
+    }
+    h3 { color: var(--green); font-size: 1.12rem; margin: 22px 0 8px; }
+    p { margin: 0 0 14px; }
+    ul, ol { margin: 0 0 16px; padding-left: 1.35rem; }
+    li { margin-bottom: 8px; }
+    .card-stack { display: grid; gap: 14px; margin: 16px 0 20px; }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    .step-num {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFDF8;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .step-card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+    .step-card p { margin: 0; font-size: 0.96rem; }
+    /* Vertical 4-step cycle for mobile & desktop */
+    .cycle-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin: 18px 0 22px;
+    }
+    .cycle-node {
+      background: var(--surface);
+      border: 1.5px solid var(--green);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+    }
+    .cycle-node strong { color: var(--green); display: block; margin-bottom: 4px; }
+    .cycle-arrow {
+      text-align: center;
+      color: var(--red);
+      font-weight: 700;
+      font-size: 1.3rem;
+      line-height: 1.3;
+      padding: 4px 0;
+    }
+    .cycle-return {
+      margin-top: 8px;
+      background: var(--yellow-soft);
+      border: 1px solid #D9B15E;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      color: #5E4000;
+      font-weight: 700;
+      text-align: center;
+    }
+    /* Component list: stacked cards on mobile, clean table on desktop */
+    .comp-list { display: grid; gap: 12px; margin: 16px 0 20px; }
+    .comp-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--green);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .comp-item.aux { border-left-color: #C79A3B; }
+    .comp-item.insufficient { border-left-color: var(--red); }
+    .comp-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .comp-title { font-weight: 700; color: var(--green); font-size: 1.04rem; }
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .badge-core { background: var(--green-soft); color: var(--green); }
+    .badge-aux { background: var(--yellow-soft); color: #6B4A00; }
+    .badge-warn { background: var(--red-soft); color: var(--red-deep); }
+    /* Red-flag safety box (NEVER collapsed) */
+    .danger-box {
+      background: var(--red-soft);
+      border: 2px solid var(--red);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    .danger-box h3 {
+      color: var(--red-deep);
+      margin-top: 0;
+      font-size: 1.15rem;
+    }
+    .hotline-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .hotline-card {
+      background: #fff;
+      border-left: 5px solid var(--green);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .hotline-card.urgent {
+      border-left-color: var(--red-deep);
+      background: #FFF9F8;
+    }
+    .clinic-box {
+      background: var(--green-soft);
+      border: 1.5px solid var(--green);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    .clinic-box h3 { margin-top: 0; }
+    /* Details / collapsible academic section */
+    details {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    summary {
+      font-weight: 700;
+      color: var(--green);
+      cursor: pointer;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "＋";
+      display: inline-block;
+      margin-right: 10px;
+      font-weight: 700;
+      color: var(--green);
+    }
+    details[open] summary::before { content: "－"; }
+    .table-wrap { overflow-x: auto; margin: 12px 0; }
+    table.evidence-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    table.evidence-table th, table.evidence-table td {
+      border-bottom: 1px solid var(--line);
+      padding: 10px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.evidence-table th {
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 700;
+    }
+    .nowrap { white-space: nowrap; }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1.5px solid var(--line);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media print {
+      @page { size: A4 portrait; margin: 12mm; }
+      body { background: #fff; color: #000; font-size: 12pt; line-height: 1.5; }
+      .topbar, .action-bar, .no-print { display: none !important; }
+      main { max-width: 100%; padding: 0; }
+      .summary-box, .danger-box, .clinic-box, .step-card, .cycle-node, .comp-item, details {
+        background: #fff !important;
+        color: #000 !important;
+        border: 1pt solid #000 !important;
+        break-inside: avoid;
+      }
+      .danger-box { border: 2.2pt solid #000 !important; }
+      h1, h2, h3, .summary-box h2, .summary-item strong, .comp-title { color: #000 !important; }
+      figure { display: none; }
+      a { color: #000; text-decoration: underline; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a class="back-link" href="index.html">← 返回山裡有光衛教首頁</a>
+      <div class="font-controls" aria-label="字體大小調整">
+        <button type="button" class="font-btn" id="btn-dec" aria-label="縮小字體">A-</button>
+        <button type="button" class="font-btn" id="btn-reset" aria-label="重設字體">標準</button>
+        <button type="button" class="font-btn" id="btn-inc" aria-label="放大字體">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div>
+      <span class="kicker">家庭醫學衛教｜睡眠照護</span>
+      <span class="review-badge">AI 協助整理｜待陳則叡醫師審閱</span>
+    </div>
+    <h1>睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I 失眠認知行為治療</h1>
+    <div class="meta-line">
+      <span>查核日期：2026-12-30（V2 修訂版）</span>
+      <span>預估閱讀：約 3 分鐘</span>
+      <span>水里社區基督聯合診所衛教參考</span>
+    </div>
+
+    <p class="lead">
+      許多人失眠好幾個月，一想到看診就擔心「是不是從此要一輩子吃安眠藥」。其實，多份國際醫學指引已將<strong>失眠認知行為治療（CBT-I）</strong>列為成人慢性失眠的第一線非藥物治療，幫助大腦一步一步把自然睡意練回來。
+    </p>
+
+    <figure class="hero-fig">
+      <img src="assets/images/cbti-clinic.jpg" alt="溫暖水彩插畫：在台灣家醫科診間裡，醫師與民眾面對面溫和討論失眠與睡眠日誌" />
+      <figcaption>看診不是只有開藥；帶著 1–2 週睡眠日誌與醫師討論，能更精準找出失眠原因與合適方向。（水彩示意圖）</figcaption>
+    </figure>
+
+    <section class="summary-box" aria-labelledby="tldr-title">
+      <h2 id="tldr-title">30 秒重點：先看這三件事</h2>
+      <div class="summary-grid">
+        <div class="summary-item">
+          <strong>1. 我需要接受評估嗎？</strong>
+          <p>在有充分睡眠機會下，每週至少 3 晚難入睡、易醒或早醒，持續至少 3 個月且影響白天精神或生活，建議就醫評估（非自行確診）。</p>
+        </div>
+        <div class="summary-item">
+          <strong>2. 現在可以先做什麼？</strong>
+          <p>每天固定起床時間、睡不著時不盯著時鐘焦慮，並記錄 7–14 天睡眠日誌；切勿自行套公式縮短睡眠或擅自停藥。</p>
+        </div>
+        <div class="summary-item">
+          <strong>3. 什麼時候要儘速就醫？</strong>
+          <p>出現嚴重白天嗜睡（暫勿駕駛）、疑似睡眠呼吸中止、情緒低落、急性躁症、未控制癲癇，或想調整安眠藥時，請儘速由醫師評估。</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="action-bar no-print">
+      <a class="btn btn-primary" href="assets/downloads/cbti-print.pdf" download>下載 A4 門診黑白 PDF（2頁）</a>
+      <a class="btn" href="assets/downloads/cbti-sleep-diary.pdf" download>下載 14 天睡眠日誌 PDF</a>
+      <a class="btn" href="cbti-sleep-diary.html">開啟線上／列印睡眠日誌</a>
+      <button type="button" class="btn" id="btn-print">列印本頁</button>
+    </div>
+
+    <!-- P1: 今晚練習放在 30 秒重點之後 -->
+    <section id="tonight">
+      <h2>今晚就能安全開始的 3 個練習</h2>
+      <p>完整的 CBT-I 需由受過訓練的專業人員個別調整，但以下三個步驟安全、不需要套公式，今晚就能先做起來：</p>
+      <div class="card-stack">
+        <div class="step-card">
+          <span class="step-num">練習 1</span>
+          <h3>每天固定時間起床</h3>
+          <p>無論昨晚幾點睡著，盡量在相近時間起床並接觸白天自然光（假日也不要晚起超過 1 小時），幫助生理時鐘重新穩定。</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">練習 2</span>
+          <h3>重建「床＝睡覺」的連結（刺激控制）</h3>
+          <p>半夜醒來覺得清醒煩躁、翻來覆去睡不著時，不要一直盯著時鐘。可在<strong>安全照明</strong>下起身到客廳做平靜無壓力的事，等有睡意再回床。<br /><strong>安全提醒：高齡或有跌倒風險者，切勿強行起身或摸黑行走，請以安全為優先。</strong></p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">練習 3</span>
+          <h3>記錄 7–14 天睡眠日誌</h3>
+          <p>早上起床花 2 分鐘憑大概印象填寫上床時間、嘗試入睡時間、起床時間與用藥紀錄即可，不必半夜看錶。回診時帶給醫師，是最實用的討論工具。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="assess">
+      <h2>什麼情況建議就醫評估慢性失眠？</h2>
+      <p>以下四項是臨床上評估慢性失眠的重要線索，符合時<strong>建議安排醫師評估，而非自行確診</strong>：</p>
+      <ul>
+        <li><strong>有充分睡眠機會</strong>：環境與時間允許睡覺，不是因為熬夜加班或照顧嬰兒而被迫少睡。</li>
+        <li><strong>頻率</strong>：每週至少 <strong>3 晚</strong>出現入睡困難、半夜醒來難再睡，或比預期早醒。</li>
+        <li><strong>持續時間</strong>：上述困擾持續至少 <strong>3 個月</strong>。</li>
+        <li><strong>日間功能受影響</strong>：白天疲倦、注意力下降、情緒煩躁，或影響工作與日常活動。</li>
+      </ul>
+      <p>醫師評估時會同步篩檢其他常見共病或次發原因，包括<strong>阻塞型睡眠呼吸中止症（OSA，如嚴重打呼、呼吸暫停）、不寧腿症候群、慢性疼痛、夜尿、憂鬱或焦慮情緒，以及目前使用的藥物與咖啡因／酒精影響</strong>。</p>
+    </section>
+
+    <section id="cycle">
+      <h2>為什麼越想睡越睡不著？四步失眠焦慮循環</h2>
+      <p>慢性失眠常不是「身體壞掉了」，而是大腦在長期失眠中，不小心學會把「床」和「清醒焦慮」綁在一起：</p>
+      <div class="cycle-flow" role="list" aria-label="四步失眠焦慮循環示意">
+        <div class="cycle-node" role="listitem">
+          <strong>步驟 1｜連續幾晚睡不好，開始擔心今晚又失眠</strong>
+          壓力或生活變動引發短期失眠，心裡開始浮現「今晚沒睡好明天就完了」。
+        </div>
+        <div class="cycle-arrow" aria-hidden="true">↓</div>
+        <div class="cycle-node" role="listitem">
+          <strong>步驟 2｜越用力想睡著，半夜反覆看時鐘</strong>
+          不斷計算「只剩幾小時能睡」，反而讓交感神經更警醒、越看越清醒。
+        </div>
+        <div class="cycle-arrow" aria-hidden="true">↓</div>
+        <div class="cycle-node" role="listitem">
+          <strong>步驟 3｜長時間清醒躺床，大腦把床和焦慮連結</strong>
+          一躺上床大腦就自動進入煩惱模式，即使在客廳很想睡，一進臥室反而醒了。
+        </div>
+        <div class="cycle-arrow" aria-hidden="true">↓</div>
+        <div class="cycle-node" role="listitem">
+          <strong>步驟 4｜隔天補眠、提早躺床，消耗掉隔晚睡意</strong>
+          白天長時間午睡或更早躺床想「補回來」，卻讓下一個夜晚更難入睡。
+        </div>
+        <div class="cycle-return">↻ 回到步驟 1，形成長期慢性失眠循環（示意圖）</div>
+      </div>
+
+      <figure class="content-fig">
+        <img src="assets/images/cbti-sleep-cycle.jpg" alt="溫暖水彩插畫：從深夜翻覆失眠過渡到溫暖晨光灑入臥室與平靜作息" />
+        <figcaption>打破循環的起點不是「逼自己快睡著」，而是透過穩定作息與認知調整，讓大腦重新信任夜晚與晨光。（水彩示意圖）</figcaption>
+      </figure>
+    </section>
+
+    <section id="components">
+      <h2>CBT-I 不只是少喝咖啡：核心元件與輔助角色</h2>
+      <p>許多人以為非藥物治療就是「睡前不滑手機、少喝咖啡」，但國際指引與大型研究都提醒：<strong>單靠睡眠衛生教育通常不足以改善慢性失眠</strong>。完整多元件 CBT-I 包含以下分層：</p>
+      <div class="comp-list">
+        <div class="comp-item">
+          <div class="comp-head">
+            <span class="comp-title">1. 認知重建（Cognitive Restructuring）</span>
+            <span class="badge badge-core">核心元件</span>
+          </div>
+          <p>辨識並鬆動對睡眠的災難化想法（例如「一定要睡滿 8 小時否則身體會垮」），減少上床前的心理壓力。</p>
+        </div>
+        <div class="comp-item">
+          <div class="comp-head">
+            <span class="comp-title">2. 刺激控制（Stimulus Control）</span>
+            <span class="badge badge-core">核心元件</span>
+          </div>
+          <p>讓床與臥室重新只和睡覺（與親密關係）連結，減少清醒時在床上煩惱、滑手機或看時鐘的習慣。</p>
+        </div>
+        <div class="comp-item">
+          <div class="comp-head">
+            <span class="comp-title">3. 專業指導下的睡眠時間調整（Sleep Restriction）</span>
+            <span class="badge badge-core">核心元件</span>
+          </div>
+          <p>由受訓專業人員依據 1–2 週睡眠日誌與身體狀況，個別設計並微調臥床時間以集中睡意。<strong>本衛教不提供自我縮短公式，切勿自行強迫熬夜。</strong></p>
+        </div>
+        <div class="comp-item aux">
+          <div class="comp-head">
+            <span class="comp-title">4. 放鬆訓練（Relaxation）</span>
+            <span class="badge badge-aux">選擇性輔助</span>
+          </div>
+          <p>如腹式呼吸或漸進式肌肉放鬆，可作為降低睡前緊繃的輔助練習，但通常需搭配核心元件；不將其視為必然有害，亦非單一主力。</p>
+        </div>
+        <div class="comp-item insufficient">
+          <div class="comp-head">
+            <span class="comp-title">5. 單獨使用睡眠衛生教育（Sleep Hygiene）</span>
+            <span class="badge badge-warn">不足以單獨治療</span>
+          </div>
+          <p>減少午後咖啡因、營造安靜暗室是良好基礎，但 VA/DoD 2025 指引明確對「單獨使用睡眠衛生治療慢性失眠」提出弱反對建議。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 紅旗警訊、禁忌與立即就醫永遠直接顯示於主文 -->
+    <section id="safety">
+      <h2>用藥安全、特別族群與立即就醫警訊</h2>
+      <div class="danger-box" role="region" aria-labelledby="safety-title">
+        <h3 id="safety-title">請務必留意以下安全邊界</h3>
+        <ul>
+          <li><strong>不可自行縮短睡眠或強迫熬夜</strong>：睡眠限制須由專業人員依睡眠日誌與身體狀況個別設計。</li>
+          <li><strong>安眠藥安全原則（依台灣食藥署建議）</strong>：安眠藥在醫師評估下有其醫療角色，請依醫囑使用；<strong>切勿擅自增減劑量、突然停藥，或與酒精混用</strong>，避免反彈性失眠、戒斷症狀或意外跌倒。</li>
+          <li><strong>嚴重白天嗜睡</strong>：請暫勿駕駛或操作危險機具，優先就醫篩檢原因（如睡眠呼吸中止症等）。</li>
+          <li><strong>雙相情緒障礙（躁鬱症）</strong>：若處於<strong>急性躁症發作請優先就醫</strong>；有雙相病史者，任何睡眠時間調整須由專業人員個別評估。</li>
+          <li><strong>未控制的癲癇</strong>：須先經醫師評估，不可自行進行睡眠限制。</li>
+          <li><strong>高齡或跌倒風險者</strong>：半夜清醒時<strong>不強行起床、不摸黑行走</strong>，優先確認居家夜燈與動線安全。</li>
+        </ul>
+        <div class="hotline-grid">
+          <div class="hotline-card">
+            <strong>情緒困擾或需要心理支持</strong><br />
+            可撥打衛生福利部 <strong>1925（依舊愛我）安心專線</strong>（24 小時免費心理諮詢）。
+          </div>
+          <div class="hotline-card urgent">
+            <strong>緊急危機：立即自傷危險、無法確保安全或急性意識異常</strong><br />
+            請立即撥打 <strong>119</strong> 或直接前往<strong>急診</strong>，不要等待諮詢。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="referral">
+      <h2>如何尋求協助與專業轉介？</h2>
+      <div class="clinic-box">
+        <h3>水里社區基督聯合診所｜家庭醫學科初評與轉介協助</h3>
+        <p>若您有持續失眠困擾、想討論睡眠日誌，或正在使用安眠藥希望安全調整，歡迎先記錄 1–2 週睡眠日誌後掛號與家庭醫學科醫師討論。</p>
+        <ul>
+          <li><strong>官方網站</strong>：<a href="https://scc.pch.org.tw/" target="_blank" rel="noopener">https://scc.pch.org.tw/</a>（已核對家醫科陳則叡醫師門診資訊）</li>
+          <li><strong>人工預約電話</strong>：<span class="nowrap"><strong>049-287-1999</strong></span></li>
+          <li><strong>服務範圍說明</strong>：本診所提供家醫科初評、共病篩檢、用藥安全討論與轉介協助，<strong>不宣稱提供完整多元件 CBT-I 療程或相關健保給付</strong>。</li>
+          <li><strong>完整 CBT-I 專業轉介</strong>：如需接受完整 CBT-I，可由醫師協助轉介睡眠中心、身心科或受過專業訓練人員，亦可查詢 <a href="https://tssm.org.tw/wake.php?key=wake08" target="_blank" rel="noopener">台灣睡眠醫學學會（TSSM）合格人員名單</a>。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- P1: 研究數據放文末折疊區 -->
+    <section id="evidence">
+      <h2>想深入了解：國際指引分級與研究數據</h2>
+      <details>
+        <summary>國際臨床指引推薦強度對照（ACP 2016／AASM 2021／VA/DoD 2025）</summary>
+        <p style="margin-top:10px;">民眾版將 CBT-I 簡述為第一線治療；學術上各指引之推薦等級與介入形式須清楚區分，<strong>不可將簡短行為治療（BBT-I）等同於完整多元件 CBT-I</strong>：</p>
+        <div class="table-wrap">
+          <table class="evidence-table">
+            <thead>
+              <tr>
+                <th>指引機構</th>
+                <th>介入項目</th>
+                <th>推薦強度與證據等級</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="https://doi.org/10.7326/M15-2175" target="_blank" rel="noopener">ACP 2016</a></td>
+                <td>成人慢性失眠首選 CBT-I</td>
+                <td>強推薦（Strong）、中等品質證據</td>
+              </tr>
+              <tr>
+                <td><a href="https://doi.org/10.5664/jcsm.8986" target="_blank" rel="noopener">AASM 2021</a></td>
+                <td>多元件 CBT-I</td>
+                <td>強推薦（Strong）</td>
+              </tr>
+              <tr>
+                <td><a href="https://doi.org/10.5664/jcsm.8986" target="_blank" rel="noopener">AASM 2021</a></td>
+                <td>簡短行為治療（BTI／簡短多元件）</td>
+                <td>有條件推薦（Conditional）</td>
+              </tr>
+              <tr>
+                <td><a href="https://healthquality.va.gov/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf#page=34" target="_blank" rel="noopener">VA/DoD 2025</a></td>
+                <td>完整 CBT-I</td>
+                <td>強推薦（Strong for）</td>
+              </tr>
+              <tr>
+                <td>VA/DoD 2025</td>
+                <td>簡短行為治療（BBT-I）</td>
+                <td>弱推薦（Weak for）</td>
+              </tr>
+              <tr>
+                <td>VA/DoD 2025</td>
+                <td>優先選擇 CBT-I 而非藥物</td>
+                <td>弱推薦（Weak for）</td>
+              </tr>
+              <tr>
+                <td>VA/DoD 2025</td>
+                <td>單獨使用睡眠衛生教育</td>
+                <td>弱反對（Weak against）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <details>
+        <summary>臨床研究數據細節與適用限制（ACP 2016／Furukawa 2024／長期追蹤）</summary>
+        <ul style="margin-top:10px;">
+          <li><strong>ACP 2016 附表 2（群體平均差異）</strong>：相較於<strong>非主動治療對照組</strong>，一般成人接受 CBT-I 平均入睡時間縮短 <strong>11.6 分鐘</strong>、入睡後醒來時間（WASO）減少 <strong>21.4 分鐘</strong>、失眠嚴重度指數（ISI）下降 <strong>4.8 分</strong>、睡眠效率提高 <strong>6.9 個百分點</strong>；高齡族群平均 ISI 下降 <strong>3.6 分</strong>、WASO 減少 <strong>37.6 分鐘</strong>。上述數據皆為群體平均差異，<strong>並非與安眠藥直接對照，亦不保證增加總睡眠時間</strong>。（<a href="https://www.med.upenn.edu/cbti/assets/user-content/documents/ACP%20Insomnia.pdf" target="_blank" rel="noopener">原文附表</a>）</li>
+          <li><strong>Furukawa 2024 元件網絡統合分析</strong>：納入 <strong>241 篇 RCT、共 31,452 位成人</strong>。分析顯示認知重建、刺激控制與專業指導下的睡眠限制等元件<strong>可能有助提高緩解率</strong>（屬統計模型關聯而非確定因果），放鬆訓練為選擇性輔助、單用睡眠衛生不足。在模型推估中，最佳組合相較於「面對面心理教育」（假設對照緩解率 14%）之緩解率差約 <strong>33 個百分點（95% CI: 23–43）</strong>、需治數 <strong>NNT = 3（95% CI: 2.3–4.3）</strong>，但非每個人固定的保證療效。（<a href="https://doi.org/10.1001/jamapsychiatry.2023.5060" target="_blank" rel="noopener">JAMA Psychiatry 2024</a>）</li>
+          <li><strong>長期維持與經典統合分析（分開引用）</strong>：<a href="https://doi.org/10.1016/j.smrv.2019.08.002" target="_blank" rel="noopener">van der Zweerde 2019</a> 評估 CBT-I 療程結束後 3–12 個月的持續效果；<a href="https://pubmed.ncbi.nlm.nih.gov/26054060/" target="_blank" rel="noopener">Trauer 2015</a> 為評估成人慢性失眠 CBT-I 療效之經典統合分析（兩篇研究性質不同，分開引用）。</li>
+          <li><strong>台灣官方來源</strong>：衛生福利部心理健康司（1925 安心專線）、衛生福利部食品藥物管理署（TFDA 鎮靜安眠藥正確用藥指引）。</li>
+        </ul>
+      </details>
+    </section>
+
+    <footer>
+      <p><strong>審閱狀態</strong>：本衛教內容由 AI 協助依據國際指引與台灣官方資料整理，<strong>待陳則叡醫師親自審閱確認</strong>（版本：EDU-CBTI-20261230-V2）。</p>
+      <p><strong>一般衛教聲明</strong>：本頁僅供一般健康知識參考，不能取代個別醫療診斷或處方。若有健康疑慮請諮詢家庭醫師或相關專科醫師。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var sizes = [16, 18, 20, 22];
+      var idx = 1;
+      function applySize(i) {
+        idx = Math.max(0, Math.min(sizes.length - 1, i));
+        root.style.setProperty("--base-size", sizes[idx] + "px");
+        try { localStorage.setItem("cbti_font_idx", String(idx)); } catch (e) {}
+      }
+      try {
+        var saved = parseInt(localStorage.getItem("cbti_font_idx"), 10);
+        if (!isNaN(saved) && saved >= 0 && saved < sizes.length) applySize(saved);
+      } catch (e) {}
+      document.getElementById("btn-dec").addEventListener("click", function () { applySize(idx - 1); });
+      document.getElementById("btn-reset").addEventListener("click", function () { applySize(1); });
+      document.getElementById("btn-inc").addEventListener("click", function () { applySize(idx + 1); });
+      document.getElementById("btn-print").addEventListener("click", function () {
+        var detailsList = document.querySelectorAll("details");
+        detailsList.forEach(function (d) { d.setAttribute("open", "open"); });
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>
