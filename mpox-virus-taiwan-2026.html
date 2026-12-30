@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M 痘最近又增加？病毒是什麼、我需要擔心或打疫苗嗎？｜山裡有光 家庭醫學衛教</title>
+  <meta name="description" content="台灣 M 痘病例創 3 年同期新高、Ib 病毒株成目前主流，我需要擔心嗎？陳則叡醫師依台灣疾管署（2026/12/29）與 WHO 最新資料，圖解病毒分支、分母數據、急症與就醫分流、兩階段結案規範與 2027/1/1 公費疫苗新制。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="M 痘最近又增加？病毒是什麼、我需要擔心或打疫苗嗎？｜山裡有光" />
+  <meta property="og:description" content="3 分鐘看懂 M 痘病毒分支、台灣最新疫情分母、急症與就醫警訊、居家防護與 2027/1/1 公費疫苗新制。" />
+  <meta property="og:image" content="assets/mpox-hero-watercolor.jpg" />
+  <meta property="og:locale" content="zh_TW" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* 山裡有光｜M 痘衛教文章 V2（暖米白 #F7F2E8 / 森林綠 #294A3C / 暖陽黃 #EEC475） */
+    :root {
+      color-scheme: light;
+      --paper: #F7F2E8;
+      --paper-elevated: #FFFBF4;
+      --paper-subtle: #EFE7D8;
+      --forest: #294A3C;
+      --forest-dark: #1E372D;
+      --forest-tint: #E8F0EC;
+      --sun: #EEC475;
+      --sun-tint: #FBF1DC;
+      --terra: #A85734;
+      --terra-tint: #FAEEE7;
+      --alert-bg: #FDF1EE;
+      --alert-border: #B84A39;
+      --alert-ink: #7A2317;
+      --emerg-bg: #F9E3DF;
+      --emerg-border: #9E2A1C;
+      --ink: #1F322B;
+      --ink-secondary: #435750;
+      --ink-muted: #5E7069;
+      --line: rgba(41, 74, 60, 0.15);
+      --line-strong: rgba(41, 74, 60, 0.28);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+      --display: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", Georgia, serif;
+      --sans: "Noto Sans TC", "Noto Sans CJK TC", system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      --font-scale: 1;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      font-size: calc(100% * var(--font-scale, 1));
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      position: relative;
+      isolation: isolate;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.09375rem;
+      line-height: 1.8;
+      overflow-x: clip;
+      overflow-wrap: anywhere;
+    }
+
+    img, svg { max-width: 100%; height: auto; display: block; }
+    h1, h2, h3, h4, p, ul, ol, figure, blockquote { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); line-height: 1.35; }
+    a { color: var(--forest); text-underline-offset: 0.22em; }
+    :focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+    .nowrap { white-space: nowrap; }
+
+    .skip-link {
+      position: absolute; top: 8px; left: 8px; transform: translateY(-220%);
+      background: var(--paper-elevated); border: 2px solid var(--forest);
+      border-radius: var(--radius-sm); padding: 8px 14px; z-index: 200;
+      text-decoration: none; font-weight: 700;
+    }
+    .skip-link:focus { transform: none; }
+
+    .watercolor-bg {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      overflow: hidden; opacity: 0.55;
+    }
+    .watercolor-bg svg { width: 100%; height: 100%; display: block; }
+
+    /* 精簡黏頂導覽列（手機友善 320px/390px：返回與 A-/標準/A+） */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(247, 242, 232, 0.94);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      width: min(820px, calc(100% - 24px)); margin-inline: auto;
+      min-height: 58px; display: flex; align-items: center;
+      justify-content: space-between; gap: 8px; padding: 6px 0;
+    }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 4px; min-height: 44px;
+      padding: 0 4px 0 0; text-decoration: none; font-weight: 700;
+      font-size: 0.9rem; color: var(--forest); white-space: nowrap;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    .font-controls {
+      display: inline-flex; align-items: center;
+      border: 1px solid var(--line-strong); border-radius: var(--radius-pill);
+      background: var(--paper-elevated); overflow: hidden; flex-shrink: 0;
+    }
+    .font-btn {
+      appearance: none; border: 0; background: transparent; color: var(--forest);
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 700;
+      min-width: 40px; min-height: 44px; padding: 0 9px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .font-btn + .font-btn { border-left: 1px solid var(--line); }
+    .font-btn:hover { background: var(--forest-tint); }
+    .font-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .article-shell {
+      width: min(780px, calc(100% - 24px)); margin-inline: auto;
+      padding: 24px 0 64px;
+    }
+
+    .article-kicker {
+      display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px;
+      border-radius: var(--radius-pill); background: var(--forest-tint);
+      color: var(--forest); font-size: 0.88rem; font-weight: 700; margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(1.62rem, 4.5vw, 2.28rem); margin-bottom: 12px; letter-spacing: -0.01em; }
+    .article-lead { color: var(--ink-secondary); margin-bottom: 14px; font-size: 1.04rem; }
+    .byline {
+      display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center;
+      font-size: 0.9rem; color: var(--ink-muted); padding-bottom: 18px;
+      border-bottom: 1px solid var(--line); margin-bottom: 22px;
+    }
+
+    /* 30 秒重點卡片（首屏行動優先） */
+    .quick-card {
+      background: var(--paper-elevated);
+      border: 1.5px solid var(--line-strong);
+      border-left: 6px solid var(--forest);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 24px;
+      box-shadow: 0 6px 22px rgba(41, 74, 60, 0.06);
+    }
+    .quick-card h2 { font-size: 1.2rem; color: var(--forest); margin-bottom: 12px; }
+    .quick-list { list-style: none; padding: 0; display: grid; gap: 12px; }
+    .quick-list li {
+      background: var(--paper); border-radius: var(--radius-sm);
+      padding: 12px 14px; border: 1px solid var(--line);
+    }
+    .quick-q { display: block; font-weight: 700; color: var(--forest); margin-bottom: 4px; }
+    .quick-urgent {
+      background: var(--alert-bg) !important;
+      border: 1.5px solid var(--alert-border) !important;
+    }
+    .quick-urgent .quick-q { color: var(--alert-ink); }
+
+    .action-row {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px;
+    }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 8px 15px; border-radius: var(--radius-pill);
+      border: 1.5px solid var(--forest); background: var(--paper-elevated);
+      color: var(--forest); font-family: var(--sans); font-size: 0.9rem;
+      font-weight: 700; text-decoration: none; cursor: pointer;
+    }
+    .btn-secondary:hover { background: var(--forest-tint); }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 8px 16px; border-radius: var(--radius-pill);
+      border: 1.5px solid var(--forest); background: var(--forest);
+      color: #FFFFFF; font-family: var(--sans); font-size: 0.9rem;
+      font-weight: 700; text-decoration: none; cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--forest-dark); }
+
+    .hero-figure {
+      margin: 0 0 28px; background: var(--paper-elevated);
+      border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden;
+    }
+    .hero-figure figcaption {
+      padding: 12px 16px; font-size: 0.9rem; color: var(--ink-secondary);
+      border-top: 1px solid var(--line); background: var(--paper-elevated);
+    }
+
+    section { margin-bottom: 34px; }
+    section h2 {
+      font-size: clamp(1.28rem, 3.2vw, 1.56rem);
+      color: var(--forest);
+      padding-left: 12px;
+      border-left: 4px solid var(--sun);
+      margin-bottom: 14px;
+    }
+    section h3 {
+      font-size: 1.1rem; color: var(--forest-dark); margin: 18px 0 8px;
+    }
+    section p + p { margin-top: 12px; }
+    section ul, section ol { padding-left: 1.35em; margin-top: 8px; display: grid; gap: 8px; }
+
+    .callout {
+      background: var(--sun-tint); border: 1px solid rgba(238, 196, 117, 0.7);
+      border-left: 5px solid var(--sun); border-radius: var(--radius-md);
+      padding: 16px 18px; margin: 16px 0;
+    }
+    .callout-forest {
+      background: var(--forest-tint); border: 1px solid var(--line-strong);
+      border-left: 5px solid var(--forest); border-radius: var(--radius-md);
+      padding: 16px 18px; margin: 16px 0;
+    }
+
+    /* 紅旗警訊（永遠直接呈現，絕不折疊，清楚分流急診與儘速就醫） */
+    .redflag-box {
+      background: var(--alert-bg);
+      border: 2px solid var(--alert-border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    .redflag-box h3 {
+      color: var(--alert-ink); margin: 0 0 10px; font-size: 1.14rem;
+    }
+    .redflag-tier {
+      background: var(--emerg-bg);
+      border: 1.5px solid var(--emerg-border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      color: var(--alert-ink);
+    }
+    .redflag-box ul { color: var(--alert-ink); }
+
+    /* 圖表與分支卡片 */
+    .chart-card {
+      background: var(--paper-elevated); border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md); padding: 16px; margin: 18px 0;
+    }
+    .chart-title { font-weight: 700; color: var(--forest); margin-bottom: 8px; font-size: 1.02rem; }
+    .chart-note { font-size: 0.88rem; color: var(--ink-muted); margin-top: 10px; }
+
+    .grid-2 {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px; margin: 16px 0;
+    }
+    .info-card {
+      background: var(--paper-elevated); border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md); padding: 16px;
+    }
+    .info-card h3 { margin-top: 0; font-size: 1.06rem; color: var(--forest); margin-bottom: 8px; }
+
+    /* 手機友善表格 */
+    .table-wrap {
+      width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      margin: 14px 0; border-radius: var(--radius-sm); border: 1px solid var(--line-strong);
+      background: var(--paper-elevated);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 480px; font-size: 0.94rem; }
+    th, td { padding: 11px 13px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--forest-tint); color: var(--forest); font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+
+    /* 互動看診準備小工具（無敏感資料持久化） */
+    .tool-box {
+      background: var(--paper-elevated); border: 1.5px solid var(--line-strong);
+      border-radius: var(--radius-md); padding: 18px; margin: 20px 0;
+    }
+    .check-item {
+      display: flex; align-items: flex-start; gap: 12px; min-height: 44px;
+      padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--line);
+      background: var(--paper); cursor: pointer; margin-bottom: 10px;
+    }
+    .check-item:hover { background: var(--forest-tint); }
+    .check-item input { width: 20px; height: 20px; margin-top: 4px; flex-shrink: 0; accent-color: var(--forest); }
+    .date-row {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      margin: 14px 0; padding: 12px; background: var(--paper); border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+    }
+    .date-row label { font-weight: 700; color: var(--forest); }
+    .date-row input[type="date"] {
+      min-height: 44px; padding: 6px 10px; border-radius: var(--radius-sm);
+      border: 1.5px solid var(--line-strong); font-family: var(--sans); font-size: 0.95rem;
+      background: #FFFFFF; color: var(--ink); max-width: 100%;
+    }
+    .prep-output {
+      display: none; margin-top: 12px; padding: 14px 16px; border-radius: var(--radius-sm);
+      background: var(--forest-tint); border-left: 4px solid var(--forest); font-size: 0.95rem;
+    }
+    .prep-output.visible { display: block; }
+    .prep-warn {
+      color: var(--alert-ink); font-weight: 700;
+    }
+
+    /* 折疊區（FAQ 與想深入了解） */
+    details {
+      background: var(--paper-elevated); border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md); margin-bottom: 12px; overflow: hidden;
+    }
+    summary {
+      list-style: none; cursor: pointer; min-height: 50px; padding: 13px 16px;
+      font-weight: 700; color: var(--forest); display: flex; align-items: center;
+      justify-content: space-between; gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "＋"; font-size: 1.15rem; flex-shrink: 0; }
+    details[open] summary::after { content: "－"; }
+    details[open] summary { border-bottom: 1px solid var(--line); background: var(--forest-tint); }
+    .details-body { padding: 16px; font-size: 0.97rem; }
+
+    .site-footer {
+      margin-top: 40px; padding-top: 22px; border-top: 2px solid var(--line-strong);
+      font-size: 0.9rem; color: var(--ink-secondary);
+    }
+    .footer-brand { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--forest); margin-bottom: 6px; }
+    .footer-sources { padding-left: 1.25em; margin: 10px 0; display: grid; gap: 6px; }
+    .footer-disclaimer {
+      margin-top: 12px; padding: 12px 14px; background: var(--paper-subtle);
+      border-radius: var(--radius-sm); font-size: 0.86rem; color: var(--ink-muted);
+    }
+
+    /* 專屬 @media print 黑白門診列印樣式 */
+    @media print {
+      @page { size: A4 portrait; margin: 12mm 14mm; }
+      body { background: #FFFFFF !important; color: #000000 !important; font-size: 11pt !important; line-height: 1.48 !important; }
+      .topbar, .watercolor-bg, .action-row, .tool-box, .hero-figure, .skip-link { display: none !important; }
+      .article-shell { width: 100% !important; padding: 0 !important; }
+      .quick-card, .callout, .callout-forest, .redflag-box, .redflag-tier, .chart-card, .info-card, details {
+        background: #FFFFFF !important; border: 1.2pt solid #000000 !important;
+        box-shadow: none !important; break-inside: avoid;
+      }
+      .redflag-box { border-width: 2.2pt !important; }
+      h1, h2, h3, .quick-q, summary, a, .redflag-box ul, .redflag-tier { color: #000000 !important; }
+      .table-wrap { overflow: visible !important; border: 0 !important; }
+      table { min-width: 0 !important; font-size: 9.5pt !important; }
+      th, td { border: 0.8pt solid #000000 !important; background: #FFFFFF !important; color: #000000 !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要文章內容</a>
+
+  <div class="watercolor-bg" aria-hidden="true">
+    <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+      <circle cx="180" cy="140" r="240" fill="#EEC475" fill-opacity="0.16" />
+      <circle cx="1050" cy="220" r="290" fill="#294A3C" fill-opacity="0.07" />
+      <path d="M0,760 Q320,660 640,730 T1200,700 L1200,900 L0,900 Z" fill="#294A3C" fill-opacity="0.06" />
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="index.html">← 返回山裡有光首頁</a>
+      <div class="font-controls" role="group" aria-label="字體大小調整">
+        <button id="font-dec" class="font-btn" type="button" aria-label="縮小字體">A-</button>
+        <button id="font-reset" class="font-btn" type="button" aria-label="重設預設字體">標準</button>
+        <button id="font-inc" class="font-btn" type="button" aria-label="放大字體">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="article-shell">
+    <article>
+      <div class="article-kicker">疫苗與感染 · 民眾衛教</div>
+      <h1>M 痘最近又增加？病毒是什麼、我需要擔心或打疫苗嗎？</h1>
+      <p class="article-lead">看到新聞寫「台灣 M 痘病例創 3 年同期新高」、「Ib 病毒株成為主流」，先別慌。這篇文章整理台灣疾管署（2026/12/29 公布，統計截至 12/28）與世界衛生組織（WHO）最新資料，陪你和家人用 3–4 分鐘冷靜看懂風險、就醫分流與疫苗規定。</p>
+      <div class="byline">
+        <span>撰文：<strong>陳則叡醫師</strong>（家庭醫學科）</span>
+        <span>醫學查核：2026-12-30（V2 修訂版）</span>
+        <span>閱讀時間：約 4 分鐘</span>
+      </div>
+
+      <!-- 30 秒重點區（首屏明確分流） -->
+      <section class="quick-card" aria-label="30 秒快速重點">
+        <h2>30 秒先看重點：三個你最關心的問題</h2>
+        <ul class="quick-list">
+          <li>
+            <span class="quick-q">1. 平常出門聚餐、搭車需要恐慌嗎？</span>
+            多數情境下，一般大眾日常社交的感染風險仍屬<strong>低度</strong>。M 痘主要經<strong>性接觸等密切皮膚接觸</strong>、直接接觸病灶／體液、近距離呼吸道粒子，或接觸受污染衣物寢具傳播——重點看<strong>暴露行為</strong>，而不是性別或族群身份。
+          </li>
+          <li>
+            <span class="quick-q">2. 誰現在可以考慮接種公費疫苗？</span>
+            一般民眾符合台灣疾管署三項主要公費條件（以官方為準）之一，或屬特定職業與經評估接觸者，建議完成 <strong>2 劑</strong>疫苗（間隔至少 4 週）。<strong>2027/1/1 起</strong>合作院所於可提供服務時段，依安排採皮下或皮內接種（不等於全天）。
+          </li>
+          <li class="quick-urgent">
+            <span class="quick-q">3. 什麼時候要看醫師？怎麼分流？</span>
+            <strong>立即就醫（不必等電話）：</strong>出現<strong>呼吸困難、意識改變或無法喝水</strong>。<br />
+            <strong>儘速就醫：</strong>出現不明皮疹、水泡或膿疱（<strong>即使沒有發燒</strong>），或伴隨眼周病灶／眼痛、劇痛、吞嚥或排尿困難、高燒不退、病灶迅速惡化，請戴口罩儘速就醫，可先聯絡院所告知接觸史。晚期 HIV、明顯免疫低下者、孕婦、幼兒更應及早評估。
+          </li>
+        </ul>
+        <div class="action-row">
+          <a class="btn-primary" href="https://gov.tw/3SG" target="_blank" rel="noopener">查詢公費合作院所（疾管署）</a>
+          <a class="btn-secondary" href="mpox-print-a4-bw.pdf" target="_blank" rel="noopener">下載 A4 黑白衛教單（PDF）</a>
+          <button id="btn-print-page" class="btn-secondary" type="button">列印本頁（自動展開全文）</button>
+        </div>
+      </section>
+
+      <figure class="hero-figure">
+        <img src="assets/mpox-hero-watercolor.jpg" alt="水彩醫療插畫：台灣成人在陽光灑落的窗邊木桌前喝茶，平靜閱讀手機上的家庭醫學衛教文章" />
+        <figcaption>面對疫情新聞，比起零碎恐慌，看懂傳播途徑、辨識就醫分流與掌握官方疫苗管道更能保護自己與家人。</figcaption>
+      </figure>
+
+      <!-- 一、病毒是什麼 -->
+      <section id="sec-virus">
+        <h2>一、M 痘病毒是什麼？為什麼跟水痘、皮蛇不一樣？</h2>
+        <p>M 痘（mpox，舊稱猴痘）是由 <strong>M 痘病毒（MPXV）</strong>引起的傳染病。它屬於痘病毒科、<strong>正痘病毒屬（Orthopoxvirus）</strong>的有套膜<strong>雙股 DNA 病毒</strong>，和過去的天花病毒是親戚，但與造成水痘及帶狀疱疹（皮蛇）的疱疹病毒<strong>完全不同家族</strong>。因此，小時候長過水痘或打過水痘／皮蛇疫苗，並不能預防 M 痘。</p>
+
+        <figure class="hero-figure" style="margin-top:16px;">
+          <img src="assets/mpox-virus-clades-watercolor.jpg" alt="水彩科學示意圖（非按比例）：左側為磚形有套膜的 M 痘正痘病毒，右側為圓形的水痘疱疹病毒，呈現兩者屬於不同病毒家族" />
+          <figcaption><strong>病毒家族示意圖（非按比例）</strong>：左側磚形構造代表正痘病毒屬（M 痘），右側圓形代表疱疹病毒科（水痘／皮蛇），兩者診斷與疫苗無法互換。</figcaption>
+        </figure>
+
+        <div class="grid-2">
+          <div class="info-card">
+            <h3>第一分支（Clade I：Ia、Ib）</h3>
+            <p><strong>Ib 子分支</strong>於 2023 年在剛果民主共和國被辨識後，自 2024 年中陸續擴散至非洲以外多國。<strong>Ia 子分支</strong>過去多與中非人畜共通傳播相關，近年亦在剛果與歐洲出現經密切接觸傳播的案例。</p>
+          </div>
+          <div class="info-card">
+            <h3>第二分支（Clade II：IIa、IIb）</h3>
+            <p><strong>IIb 子分支</strong>是 2022–2023 年全球跨國疫情的主要流行株，迄今仍在世界多地持續流行；<strong>IIa 子分支</strong>則主要見於西非地區。</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>看懂分支差異，不需過度恐慌：</strong><br />
+          ① <strong>Ib 和 IIb 都可經密切接觸傳播，包括性接觸。Ib 也有家戶傳播紀錄。現有資料仍難直接比較兩者的致死率。免疫功能低下者感染後，應及早就醫評估。</strong><br />
+          ② <strong>Ib 沒有「全球全面取代」II：</strong>台灣與部分國家目前以 Ib 為主，但全球仍有 Ia、Ib、IIa、IIb 多分支並存。
+        </div>
+      </section>
+
+      <!-- 二、台灣為什麼增加 -->
+      <section id="sec-data">
+        <h2>二、最近台灣又為什麼增加？先看懂兩組「不同分母」的數字</h2>
+        <p>依據台灣疾管署 <strong>2026 年 12 月 29 日</strong>新聞稿（統計截至 <strong>2026 年 12 月 28 日</strong>），今年國內病例自 9 月起呈上升趨勢，2026 年全年累計 <strong>99 例</strong>確診（85 例本土、14 例境外移入），高於 2024 年同期的 93 例與 2025 年同期的 64 例。另外，自 <strong>2026 年 5 月 5 日</strong>出現首例境外移入 Ib 型以來，5 月起確診病例中已有 <strong>88%</strong> 為 Ib 型（累計 75 例：64 例本土、11 例境外）。</p>
+
+        <div class="chart-card">
+          <div class="chart-title">圖解台灣最新數據：全年度（N=99）與 5 月起 Ib 占比（分母不同，分開看最清楚）</div>
+          <svg viewBox="0 0 680 260" width="100%" role="img" aria-label="台灣 2024 至 2026 年同期 M 痘確診病例比較，以及 2026 年 5 月起 Ib 型占比 88% 圖表">
+            <!-- Left Panel: Full Year -->
+            <rect x="4" y="6" width="356" height="248" rx="12" fill="#F7F2E8" stroke="rgba(41,74,60,0.2)"/>
+            <text x="20" y="34" font-family="Noto Sans TC, sans-serif" font-size="14" font-weight="700" fill="#294A3C">① 2026 全年累計（至 12/28，N=99）</text>
+
+            <text x="20" y="76" font-family="Noto Sans TC, sans-serif" font-size="13" font-weight="700" fill="#1F322B">2026 同期</text>
+            <rect x="96" y="58" width="198" height="26" rx="6" fill="#294A3C"/>
+            <text x="302" y="76" font-family="Noto Sans TC, sans-serif" font-size="14" font-weight="700" fill="#294A3C">99 例</text>
+
+            <text x="20" y="122" font-family="Noto Sans TC, sans-serif" font-size="13" fill="#435750">2024 同期</text>
+            <rect x="96" y="104" width="186" height="26" rx="6" fill="#8DA696"/>
+            <text x="290" y="122" font-family="Noto Sans TC, sans-serif" font-size="13" font-weight="700" fill="#435750">93 例</text>
+
+            <text x="20" y="168" font-family="Noto Sans TC, sans-serif" font-size="13" fill="#435750">2025 同期</text>
+            <rect x="96" y="150" width="128" height="26" rx="6" fill="#B9C9BE"/>
+            <text x="232" y="168" font-family="Noto Sans TC, sans-serif" font-size="13" font-weight="700" fill="#435750">64 例</text>
+
+            <text x="20" y="212" font-family="Noto Sans TC, sans-serif" font-size="12" fill="#435750">2026 全年：85 例本土、14 例境外</text>
+            <text x="20" y="232" font-family="Noto Sans TC, sans-serif" font-size="12" fill="#5E7069">自 2026 年 9 月起病例呈上升趨勢</text>
+
+            <!-- Right Panel: May Onward -->
+            <rect x="372" y="6" width="304" height="248" rx="12" fill="#E8F0EC" stroke="#294A3C" stroke-width="1.5"/>
+            <text x="388" y="34" font-family="Noto Sans TC, sans-serif" font-size="14" font-weight="700" fill="#294A3C">② 5 月起分母：Ib 型為主</text>
+            <text x="388" y="106" font-family="Noto Serif TC, serif" font-size="48" font-weight="700" fill="#294A3C">88%</text>
+            <text x="506" y="84" font-family="Noto Sans TC, sans-serif" font-size="13" font-weight="700" fill="#1F322B">累計 75 例 Ib 型</text>
+            <text x="506" y="104" font-family="Noto Sans TC, sans-serif" font-size="12" fill="#435750">（64 本土／11 境外）</text>
+            <rect x="388" y="128" width="268" height="16" rx="8" fill="#FFFFFF"/>
+            <rect x="388" y="128" width="236" height="16" rx="8" fill="#294A3C"/>
+            <text x="388" y="172" font-family="Noto Sans TC, sans-serif" font-size="12" fill="#1F322B">統計起點：2026/5/5 首例境外 Ib 至 12/28</text>
+            <text x="388" y="194" font-family="Noto Sans TC, sans-serif" font-size="12" fill="#435750">※ 88% 分母為「5 月起確診病例」，</text>
+            <text x="388" y="214" font-family="Noto Sans TC, sans-serif" font-size="12" fill="#435750">   不可直接拿 75 除以全年 99。</text>
+          </svg>
+          <p class="chart-note">資料來源：台灣疾管署 2026-12-29 新聞稿（統計截至 2026-12-28）。疫調顯示國內 Ib 個案中 76% 未完整接種 2 劑疫苗、20% 近 5 年曾染性病；截至 2026/11 底全國逾 11 萬人曾接種 1 劑，仍有近 3 成（28%）待補打第 2 劑。</p>
+        </div>
+
+        <p><strong>放眼全球怎麼看？</strong>台灣與部分國家目前確實觀察到 Ib 成為主要流行株，但全球疫情仍呈多分支並存，<strong>不能因台灣或個別國家的占比，推論全球已由 Ib 全面取代 II 型</strong>。</p>
+      </section>
+
+      <!-- 三、傳播途徑 -->
+      <section id="sec-transmission">
+        <h2>三、M 痘怎麼傳染？重點是「風險行為」，不是身份</h2>
+        <ul>
+          <li><strong>性接觸等密切皮膚接觸：</strong>目前最主要的傳播途徑；需留意<strong>保險套雖可降低部分性病風險，但對 M 痘的保護有限</strong>（無法覆蓋生殖器以外的皮膚病灶）。</li>
+          <li><strong>直接接觸病灶、體液或近距離呼吸道粒子：</strong>直接接觸皮疹、水泡、膿疱、結痂，或與個案長時間面對面接觸呼吸道粒子。</li>
+          <li><strong>受污染物品與家戶密切接觸：</strong>接觸感染者使用過的衣物、寢具、毛巾；Ib 與 IIb 皆可經密切接觸傳播，Ib 亦有家戶傳播紀錄。</li>
+        </ul>
+        <div class="callout-forest">
+          <strong>去污名提醒：</strong>任何人不分性別、性傾向或族群，只要有上述密切暴露都可能感染。把焦點放在「減少高風險暴露、及早接種與就醫」，而不是貼標籤或過度誇大一般日常社交風險，才是真正有效的防疫。
+        </div>
+      </section>
+
+      <!-- 四、症狀與紅旗警訊（永遠直接顯示，清楚分流） -->
+      <section id="sec-symptoms">
+        <h2>四、症狀、潛伏期與【就醫分流警訊】</h2>
+        <p>M 痘潛伏期最長可達 <strong>21 天</strong>（部分個案在發病前 1–4 天即可能具傳染力）。常見症狀包含皮膚或黏膜病灶（從紅疹發展為水泡、膿疱到結痂；可能出現在臉部、軀幹、四肢、口腔或生殖器），並可能伴隨發燒、畏寒、頭痛、肌肉痠痛、疲倦或淋巴結腫大。<strong>請特別注意：部分患者未必會先發燒，只要出現不明皮疹、水泡或膿疱，即使沒有發燒，也建議戴口罩儘速就醫。</strong>多數免疫正常者會在 2–4 週內逐漸康復。</p>
+
+        <div class="redflag-box" role="alert">
+          <h3>就醫分流警訊（請依緊急程度立即行動）</h3>
+          <div class="redflag-tier">
+            <strong>【立即就醫／急診，不必等電話】：</strong>若出現<strong>呼吸困難、意識改變或無法喝水</strong>，請直接儘速就醫，不要因等待聯絡而延誤。
+          </div>
+          <ul>
+            <li><strong>【儘速就醫評估】：</strong>眼痛、視力模糊或眼周出現病灶；劇烈疼痛（如肛門直腸痛）；吞嚥或排尿困難；高燒不退；病灶迅速惡化、廣泛融合或紅腫化膿。</li>
+            <li><strong>【高風險族群及早評估】：</strong>晚期 HIV、明顯免疫功能低下者、孕婦及幼兒（與哺乳婦女、長者）若出現疑似症狀，應及早就醫由醫師評估。</li>
+          </ul>
+          <p style="margin-top:10px; font-weight:700; color:var(--alert-ink);">※ 治療須由醫師專業評估，切勿自行購藥、塗抹偏方或擠破水泡。</p>
+        </div>
+
+        <h3>懷疑自己感染了怎麼辦？就醫與居家防護 4 步驟</h3>
+        <figure class="hero-figure" style="margin:14px 0;">
+          <img src="assets/mpox-care-prevention-watercolor.jpg" alt="水彩醫療插畫：明亮診間裡，家醫科醫師與佩戴口罩的年輕成人平靜討論症狀與居家照護方式" />
+          <figcaption>懷疑感染時，戴好口罩並可先聯絡醫療院所告知暴露或旅遊史，能讓醫護團隊安全又隱密地協助您。</figcaption>
+        </figure>
+        <ol>
+          <li><strong>戴口罩儘速就醫，可先聯絡院所：</strong>出現不明皮疹、水泡或膿疱（即使沒有發燒）請佩戴醫用口罩儘速就醫，可先致電醫療院所告知接觸史或旅遊史；若屬上述緊急危險症狀則直接就醫，不必等電話。</li>
+          <li><strong>疑似採檢依衛生單位指示管理：</strong>接受採檢後，應配合衛生單位指示做好隔離與防護，直到檢驗陰性排除為止。</li>
+          <li><strong>覆蓋病灶、不共用用品：</strong>與家人同處時戴口罩並以衣物或敷料遮蓋病灶；不共用寢具、衣物、毛巾與餐具；不擠破水泡、不刮除病灶處毛髮。</li>
+          <li><strong>確診依台灣「兩階段居家自主健康管理」，不可自行結案：</strong>確診者須依衛生單位指示防護，<strong>不能自行認定康復結案</strong>，須經醫療／衛生人員評估同時符合：<strong>至少 24 小時未發燒、48 小時無新病灶、所有痂皮脫落且底下長出新皮膚、且無黏膜病灶</strong>。WHO 另建議康復後 12 週內性行為全程使用保險套。</li>
+        </ol>
+      </section>
+
+      <!-- 五、台灣疫苗與 2027 新制 -->
+      <section id="sec-vaccine">
+        <h2>五、台灣公費 M 痘疫苗誰能打？2027/1/1 新制與保護力說明</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:26%;">項目</th>
+                <th>台灣現行規定與注意事項（以疾管署最新公告為準）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>公費接種對象</strong></td>
+                <td>一般民眾三大主要條件（以官方為準）：① <strong>近 1 年有風險性行為者</strong>（含多重性伴侶、性交易服務者、於營業場所發生性行為者等）；② <strong>過去曾罹患性病</strong>；③ <strong>性接觸對象符合上述任一條件者</strong>。<br />此外，<strong>特定職業（如高風險醫療／實驗室人員）及經衛生單位評估之高風險接觸者</strong>亦屬公費對象。</td>
+              </tr>
+              <tr>
+                <td><strong>劑次、間隔與接種方式</strong></td>
+                <td>完整接種共 <strong>2 劑</strong>（JYNNEOS 非複製型活性減毒疫苗），兩劑間隔<strong>至少 4 週（28 天）</strong>。<strong>未滿 18 歲、有蟹足腫病史、嚴重免疫不全者應採皮下接種。</strong></td>
+              </tr>
+              <tr>
+                <td><strong>近期密切接觸（暴露後預防 PEP）</strong></td>
+                <td>若近期密切接觸確診個案，請<strong>立即聯絡當地衛生局或撥 1922</strong>。於最後暴露後 <strong>4 天內</strong>接種預防效果最佳；仍無症狀者可於 <strong>14 天內</strong>評估接種（4–14 天內接種可能減輕病情，<strong>非保證</strong>）；並自最後接觸日起自我健康監測 <strong>21 天</strong>。<strong>若已出現疑似症狀，請先就醫。</strong></td>
+              </tr>
+              <tr>
+                <td><strong>2027/1/1 起新制</strong></td>
+                <td>符合公費資格者至合作醫療院所（2026/12/29 疾管署公告時點為全國 328 家，最新名單以官網為準），於<strong>院所可提供服務時段</strong>依院所安排採皮下或皮內接種（<strong>不等於全天 24 小時或所有時段皆可隨到隨打</strong>）。</td>
+              </tr>
+              <tr>
+                <td><strong>自費接種管道</strong></td>
+                <td>不符公費條件但<strong>經醫師確認確有暴露風險者</strong>，可至旅遊醫學合約醫院（2026/12/29 公告時點為全國 8 家）自費接種。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <strong>如何正確看待疫苗保護力？</strong><br />
+          完成兩劑疫苗可降低罹病風險，但接種後仍需落實防護。台灣疾管署所列之群體觀察性估計（完成 2 劑約 9 成、僅 1 劑約 4–8 成），其主要臨床資料源自 <strong>Clade IIb 有症狀感染</strong>；目前對 <strong>Clade Ib 的精確保護力尚未確定</strong>，亦不構成對特殊族群或暴露後預防（PEP）的個人保證。
+        </div>
+
+        <p><strong>要去哪裡查詢合作院所？</strong>請至疾管署「M 痘疫苗接種服務合作醫療院所」最新名單查詢（<a href="https://gov.tw/3SG" target="_blank" rel="noopener">https://gov.tw/3SG</a>）或撥打免付費防疫專線 <strong>1922</strong>（0800-001922）。<em>（※ 水里社區基督聯合診所僅提供一般健康諮詢，不宣稱具備 M 痘疫苗庫存或合作院所資格，請以疾管署最新名單為準。）</em></p>
+      </section>
+
+      <!-- 互動看診與接種準備小工具（不持久化敏感資料） -->
+      <section class="tool-box" aria-label="看診與接種準備小工具">
+        <h2 style="margin-bottom:10px; border-left:4px solid var(--forest);">看診／接種前準備清單（僅供當次溝通整理）</h2>
+        <p style="font-size:0.95rem; color:var(--ink-secondary); margin-bottom:14px;">勾選符合您目前的情況，頁面會即時整理就醫或致電 1922 時可先確認的重點。<strong>為保護您的隱私，本工具不會儲存任何勾選或日期資料，離開或重新整理頁面後將自動清空</strong>，且不取代醫師個別診斷。</p>
+
+        <label class="check-item"><input type="checkbox" name="prep" value="symp" /><span>我目前有不明皮疹、水泡、膿疱（即使沒有發燒），或發燒、淋巴結腫大等疑似症狀</span></label>
+        <label class="check-item"><input type="checkbox" name="prep" value="expose" /><span>我近期與疑似或確診 M 痘個案有密切接觸，需要確認暴露後評估與 21 天監測</span></label>
+        <label class="check-item"><input type="checkbox" name="prep" value="elig" /><span>我或伴侶可能符合台灣疾管署公費接種條件（近 1 年風險性行為、曾罹患性病或伴侶符合條件）</span></label>
+        <label class="check-item"><input type="checkbox" name="prep" value="dose1" /><span>我已經打過第 1 劑 M 痘疫苗，想確認何時可補打第 2 劑</span></label>
+
+        <div class="date-row">
+          <label for="dose1-date">若曾打第 1 劑，可填寫接種日期試算第 2 劑最早日期（選填，不可填未來日期）：</label>
+          <input id="dose1-date" type="date" value="" autocomplete="off" />
+        </div>
+
+        <div id="prep-summary" class="prep-output" aria-live="polite"></div>
+        <div class="action-row">
+          <button id="btn-clear-prep" class="btn-secondary" type="button">清除重填</button>
+        </div>
+      </section>
+
+      <!-- 常見問題與想深入了解（折疊區） -->
+      <section id="sec-more">
+        <h2>六、常見問題與想深入了解</h2>
+
+        <details>
+          <summary>FAQ：懷孕或哺乳期間可以接種 M 痘疫苗嗎？</summary>
+          <div class="details-body">
+            依台灣疾管署疫苗管理指引，目前使用的 JYNNEOS 為非複製型活性減毒疫苗，懷孕與哺乳<strong>並非接種禁忌症</strong>；但因相關族群使用經驗有限，且孕婦感染 M 痘重症及影響胎兒風險較高，建議具暴露風險之孕婦或哺乳婦女與醫師充分討論利弊後決定。
+          </div>
+        </details>
+
+        <details>
+          <summary>FAQ：打完 2 劑疫苗後，還需要做防護嗎？</summary>
+          <div class="details-body">
+            需要。完成兩劑可降低罹病風險，但沒有任何疫苗能提供 100% 絕對免疫，且保險套對 M 痘皮膚病灶的保護亦有限；維持安全性行為、留意伴侶與自身皮膚狀況，依然是最穩妥的保護方式。
+          </div>
+        </details>
+
+        <details>
+          <summary>想深入了解：德國 2026 年 Clade Ia 群聚、抗病毒藥物 Tecovirimat 臨床試驗與台灣規範</summary>
+          <div class="details-body">
+            <ul>
+              <li><strong>德國 Clade Ia 與 Ib 需清楚分開（WHO 2026-DON633，2026-12-18）</strong>：德國自 2024 年檢出 Ib 並自 2025 年底出現 Ib 本土傳播；而 2026 年 11 月德國通報 WHO 的漢堡／什勒斯維希-霍爾斯坦 <strong>5 例群聚屬於 Clade Ia</strong>（1 女 4 男，發病於 10/18–10/27），其中<strong>三名住院者均康復出院</strong>，截至 12/16 密切接觸者未見續發病例。此為非洲以外首起記錄到的 Ia 社區傳播群聚，應與德國 Ib 疫情分開判讀。詳見 <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633" target="_blank" rel="noopener">WHO 2026-DON633</a>。</li>
+              <li><strong>抗病毒藥物 Tecovirimat（TPOXX®）的研究實證與台灣規範</strong>：多數輕症患者以支持性照護（止痛退燒、水分與傷口照護、預防次發感染）即可康復。近年兩項大型隨機對照試驗——剛果 <strong>PALM 007</strong>（Clade I，<a href="https://pubmed.ncbi.nlm.nih.gov/40239067/" target="_blank" rel="noopener"><em>N Engl J Med</em> 2025</a>）與 <strong>STOMP / ACTG5418</strong>（Clade II，<a href="https://pubmed.ncbi.nlm.nih.gov/41740032/" target="_blank" rel="noopener"><em>N Engl J Med</em> 2026;394:884–895</a>）——均<strong>未證實在其研究族群可加快病情改善</strong>。台灣重症或高風險個案（如出血／融合病灶、眼部病灶、腦炎、敗血症、嚴重免疫不全、幼兒或孕婦）依疾管署<a href="https://www.cdc.gov.tw/File/Get/CBRXhEHP1VQP7M5hv95WoA" target="_blank" rel="noopener">《TPOXX® 使用方案》</a>專案評估使用，患者切勿自行購藥。</li>
+              <li><strong>Clade Ib 傳播與臨床嚴重度文獻</strong>：參考 <a href="https://cdn.who.int/media/docs/default-source/documents/epp/tag-ve/mpxv_clade_ib_risk_evaluation.pdf" target="_blank" rel="noopener">WHO TAG-VE Clade Ib Risk Evaluation</a> 及剛果南基伍省前瞻性世代研究（Brosius I et al., <a href="https://pubmed.ncbi.nlm.nih.gov/39892407/" target="_blank" rel="noopener"><em>Lancet</em> 2025;405:547–559</a>）。</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-brand">山裡有光｜水里社區基督聯合診所 家庭醫學衛教</div>
+        <p>撰文：陳則叡醫師｜一般健康諮詢：<a href="tel:0492871999">049 287-1999</a>（非 M 痘疫苗預約專線）｜<a href="https://scc.pch.org.tw/" target="_blank" rel="noopener">水里社區基督聯合診所官網</a>｜醫學查核：2026-12-30（V2）</p>
+        <ul class="footer-sources">
+          <li>衛生福利部疾病管制署（台灣 CDC）：<a href="https://www.cdc.gov.tw/Bulletin/Detail/MXTFSNzZPVHtLbYaGpCw2w?typeid=9" target="_blank" rel="noopener">2026-12-29 新聞稿</a>、<a href="https://www.cdc.gov.tw/Bulletin/Detail/dmFV0XO6hWSZITOoWb_6uQ?typeid=9" target="_blank" rel="noopener">2026-12-02 新聞稿</a>、<a href="https://www.cdc.gov.tw/File/Get/NW5evTNUD8uJVU7l3We32w" target="_blank" rel="noopener">M 痘疫苗 JYNNEOS® 使用及管理方案</a>、<a href="https://www.cdc.gov.tw/Category/MPage/Qb-Lfz8PNcjdNvrAVNCVtQ" target="_blank" rel="noopener">M 痘臨床指引與居家自主健康管理</a>、<a href="https://www.cdc.gov.tw/File/Get/CBRXhEHP1VQP7M5hv95WoA" target="_blank" rel="noopener">TPOXX® 使用方案</a>、公費合作院所查詢（<a href="https://gov.tw/3SG" target="_blank" rel="noopener">https://gov.tw/3SG</a>）與 1922 防疫專線。</li>
+          <li>世界衛生組織（WHO）與同行審查文獻：<a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633" target="_blank" rel="noopener">WHO DON 2026-DON633</a>、<a href="https://cdn.who.int/media/docs/default-source/documents/epp/tag-ve/mpxv_clade_ib_risk_evaluation.pdf" target="_blank" rel="noopener">WHO TAG-VE Clade Ib Risk Evaluation</a>、<a href="https://www.who.int/publications/i/item/B09434" target="_blank" rel="noopener">WHO Clinical Management Living Guideline</a>、<a href="https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50" target="_blank" rel="noopener">WHO Weekly Epidemiological Record (WER 101-50)</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/39892407/" target="_blank" rel="noopener">Brosius et al., Lancet 2025</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/40239067/" target="_blank" rel="noopener">PALM 007, NEJM 2025</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/41740032/" target="_blank" rel="noopener">STOMP, NEJM 2026</a>。</li>
+        </ul>
+        <p class="footer-disclaimer">
+          本文章提供一般民眾健康衛教資訊，無法取代醫師個別診療與醫療評估。水里社區基督聯合診所電話僅供一般健康諮詢，公費 M 痘疫苗合作院所資格與庫存請以疾管署最新公告（<a href="https://gov.tw/3SG" target="_blank" rel="noopener">https://gov.tw/3SG</a>）或 1922 專線為準。
+        </p>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      var SCALE_KEY = 'clinic_notes_font_scale';
+      var scales = [0.92, 1, 1.12, 1.24];
+      var currentIndex = 1;
+
+      function safeGet(key) { try { return window.localStorage.getItem(key); } catch (e) { return null; } }
+      function safeSet(key, val) { try { window.localStorage.setItem(key, val); } catch (e) {} }
+
+      /* 隱私保護：清除舊版可能殘留之敏感勾選鍵（僅限本工具鍵） */
+      try { window.localStorage.removeItem('mpox_prep_checks_v1'); } catch (e) {}
+
+      var decBtn = document.getElementById('font-dec');
+      var resetBtn = document.getElementById('font-reset');
+      var incBtn = document.getElementById('font-inc');
+
+      function applyScale(idx) {
+        currentIndex = Math.max(0, Math.min(scales.length - 1, idx));
+        document.documentElement.style.setProperty('--font-scale', String(scales[currentIndex]));
+        if (decBtn) decBtn.disabled = (currentIndex === 0);
+        if (incBtn) incBtn.disabled = (currentIndex === scales.length - 1);
+        safeSet(SCALE_KEY, String(currentIndex));
+      }
+
+      var savedScale = safeGet(SCALE_KEY);
+      if (savedScale !== null) {
+        var parsed = parseInt(savedScale, 10);
+        if (!isNaN(parsed) && parsed >= 0 && parsed < scales.length) currentIndex = parsed;
+      }
+      applyScale(currentIndex);
+
+      if (decBtn) decBtn.addEventListener('click', function () { applyScale(currentIndex - 1); });
+      if (resetBtn) resetBtn.addEventListener('click', function () { applyScale(1); });
+      if (incBtn) incBtn.addEventListener('click', function () { applyScale(currentIndex + 1); });
+
+      var printBtn = document.getElementById('btn-print-page');
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          var detailsList = document.querySelectorAll('details');
+          var prev = [];
+          detailsList.forEach(function (el) { prev.push(el.open); el.open = true; });
+          window.print();
+          setTimeout(function () {
+            detailsList.forEach(function (el, i) { el.open = prev[i]; });
+          }, 400);
+        });
+      }
+
+      var checkboxes = Array.prototype.slice.call(document.querySelectorAll('input[name="prep"]'));
+      var dateInput = document.getElementById('dose1-date');
+      var summaryEl = document.getElementById('prep-summary');
+      var clearBtn = document.getElementById('btn-clear-prep');
+
+      function formatDate(d) {
+        var y = d.getFullYear();
+        var m = String(d.getMonth() + 1).padStart(2, '0');
+        var day = String(d.getDate()).padStart(2, '0');
+        return y + '-' + m + '-' + day;
+      }
+
+      function getTodayLocal() {
+        var now = new Date();
+        return new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      }
+
+      if (dateInput) {
+        dateInput.value = '';
+        dateInput.setAttribute('min', '2022-01-01');
+        dateInput.setAttribute('max', formatDate(getTodayLocal()));
+      }
+
+      function updatePrepSummary() {
+        var selected = checkboxes.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
+        var dVal = dateInput ? dateInput.value.trim() : '';
+        if (!summaryEl) return;
+
+        if (selected.length === 0 && !dVal) {
+          summaryEl.innerHTML = '';
+          summaryEl.classList.remove('visible');
+          return;
+        }
+
+        var notes = [];
+        if (selected.indexOf('symp') !== -1) {
+          notes.push('• <strong class="prep-warn">優先就醫（不建議先接種疫苗）：</strong>若出現呼吸困難、意識改變或無法喝水，請立即就醫不必等電話；其餘不明皮疹、水泡或膿疱（即使沒有發燒）請戴口罩儘速就醫，可先聯絡院所告知暴露或旅遊史，並落實覆蓋病灶與不共用用品。');
+        }
+        if (selected.indexOf('expose') !== -1) {
+          notes.push('• <strong>近期密切接觸評估：</strong>請立即聯絡當地衛生局或撥打 <strong>1922</strong>。最後暴露後 4 天內接種預防效果最佳，仍無症狀者可於 14 天內評估（4–14 天可能減輕病情，非保證），並自最後接觸日起監測 21 天；若已有症狀請先就醫。');
+        }
+        if (selected.indexOf('elig') !== -1) {
+          notes.push('• <strong>公費資格確認：</strong>您勾選的情形可向合作院所確認公費資格（以官方最新條件為準）。請至 <a href="https://gov.tw/3SG" target="_blank" rel="noopener">https://gov.tw/3SG</a> 查詢最新名單；2027/1/1 起於合作院所可提供服務時段依安排採皮下或皮內接種（不等於全天）。');
+        }
+        if (selected.indexOf('dose1') !== -1) {
+          notes.push('• <strong>補打第 2 劑：</strong>兩劑間隔須至少 4 週（28 天）；未滿 18 歲、有蟹足腫病史或嚴重免疫不全者應採皮下接種。攜帶健保卡與接種紀錄至合作院所確認即可。');
+        }
+
+        if (dVal) {
+          var parts = dVal.split('-');
+          var dt = (parts.length === 3) ? new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2])) : new Date(NaN);
+          var today = getTodayLocal();
+          if (isNaN(dt.getTime()) || dt.getFullYear() < 2022) {
+            notes.push('• <strong class="prep-warn">日期提醒：</strong>請輸入 2022 年以後的合理第 1 劑接種日期。');
+          } else if (dt.getTime() > today.getTime()) {
+            notes.push('• <strong class="prep-warn">日期無法試算：</strong>第 1 劑接種日期不可為未來日期，請重新選擇實際已接種的日期。');
+          } else {
+            var nextDt = new Date(dt.getTime());
+            nextDt.setDate(nextDt.getDate() + 28);
+            notes.push('• <strong>第 2 劑間隔試算（僅供參考）：</strong>若第 1 劑日期為 ' + dVal + '，滿 4 週（28 天）的最早日期為 <strong>' + formatDate(nextDt) + '</strong>，實際接種時程請以醫療院所核對為準。');
+          }
+        }
+
+        summaryEl.innerHTML = '<strong>給您的就醫／諮詢準備重點：</strong><br />' + notes.join('<br />');
+        summaryEl.classList.add('visible');
+      }
+
+      checkboxes.forEach(function (cb) { cb.addEventListener('change', updatePrepSummary); });
+      if (dateInput) {
+        dateInput.addEventListener('change', updatePrepSummary);
+        dateInput.addEventListener('input', updatePrepSummary);
+      }
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          checkboxes.forEach(function (cb) { cb.checked = false; });
+          if (dateInput) dateInput.value = '';
+          updatePrepSummary();
+        });
+      }
+      updatePrepSummary();
+    })();
+  </script>
+</body>
+</html>
