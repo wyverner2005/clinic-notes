@@ -48,6 +48,37 @@
   ],
   "articles": [
     {
+      "slug": "dora-insomnia",
+      "url": "dora-insomnia.html",
+      "title": "明明很累，為什麼大腦還睡不著？認識雙重食慾素受體拮抗劑（DORA）",
+      "subtitle": "睡眠衛教・認識失眠用藥機轉",
+      "summary": "慢性失眠第一線治療為失眠認知行為治療（CBT-I）。客觀認識雙重食慾素受體拮抗劑（DORA）機轉、台灣核准仿單重點、用藥安全與就醫警訊。",
+      "readingMinutes": 5,
+      "reviewedDate": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "cover": "images/dora-insomnia/01-awake-night.jpg",
+      "coverAlt": "溫暖水彩插畫：一位約四十多歲的台灣女性夜晚躺在床上，身體疲憊卻難以入睡，窗外透進柔和月光",
+      "primaryCategory": "daily-prevention",
+      "tags": [
+        "慢性失眠",
+        "CBT-I",
+        "DORA",
+        "雙重食慾素受體拮抗劑",
+        "用藥安全"
+      ],
+      "keywords": [
+        "失眠",
+        "慢性失眠",
+        "CBT-I",
+        "DORA",
+        "lemborexant",
+        "食慾素",
+        "OX1R",
+        "OX2R",
+        "安眠藥安全"
+      ]
+    },
+    {
       "slug": "mpox-virus-taiwan-2026",
       "url": "mpox-virus-taiwan-2026.html",
       "title": "M 痘最近又增加？病毒是什麼、我需要擔心或打疫苗嗎？",
