@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>明明很累，為什麼大腦還睡不著？認識雙重食慾素受體拮抗劑（DORA）｜山裡有光</title>
+  <meta name="description" content="慢性失眠第一線治療為失眠認知行為治療（CBT-I）。客觀認識雙重食慾素受體拮抗劑（DORA）機轉、台灣核准仿單重點、用藥安全與就醫警訊。">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="明明很累，為什麼大腦還睡不著？認識雙重食慾素受體拮抗劑（DORA）">
+  <meta property="og:description" content="從生活失眠困擾出發，認識 CBT-I 第一線治療、DORA 作用於正常覺醒系統的機轉，以及台灣核准仿單與用藥安全提醒。">
+  <meta property="og:locale" content="zh_TW">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #F7F2E8;
+      --bg-card: #FDFBF7;
+      --bg-soft-green: #EEF3EF;
+      --bg-warm-yellow: #FBF3DF;
+      --bg-alert: #FDF1EE;
+      --brand-green: #294A3C;
+      --brand-green-dark: #1E382D;
+      --brand-yellow: #EEC475;
+      --brand-yellow-deep: #9A6B16;
+      --alert-red: #9E2F1E;
+      --alert-border: #B84A39;
+      --text-main: #222A26;
+      --text-muted: #4E5B54;
+      --border-soft: #DFD7C8;
+      --base-font: 18px;
+      --radius: 16px;
+      --max-width: 760px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: var(--base-font);
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: 1rem;
+      line-height: 1.8;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+
+    /* 精簡黏頂導覽列（支援 320px/390px 與 24px 放大時自動換行兩列，不以 overflow-x 隱藏錯誤） */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(247, 242, 232, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 12px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 4px 4px 4px 0;
+      color: var(--brand-green);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      line-height: 1.35;
+      max-width: 100%;
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      text-decoration: underline;
+      outline: 2px solid var(--brand-yellow);
+      outline-offset: 2px;
+    }
+
+    .font-controls {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      max-width: 100%;
+    }
+
+    .font-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 4px 10px;
+      border-radius: 10px;
+      border: 1.5px solid var(--brand-green);
+      background: var(--bg-card);
+      color: var(--brand-green);
+      font-weight: 700;
+      font-size: 0.86rem;
+      line-height: 1.2;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .font-btn:hover,
+    .font-btn:focus-visible {
+      background: var(--brand-green);
+      color: #FFFFFF;
+      outline: 2px solid var(--brand-yellow);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 480px) {
+      .topbar-inner { flex-direction: column; align-items: stretch; }
+      .font-controls { justify-content: flex-end; }
+    }
+    .mechanism-contrast { max-width: 680px; margin-inline: auto; }
+    .mechanism-contrast img { width: 100%; height: auto; display: block; }
+    /* 主內容容器 */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    /* 審稿狀態提示（私下審核用） */
+    .review-banner {
+      background: var(--bg-soft-green);
+      border: 1px solid #C5D5CA;
+      border-left: 4px solid var(--brand-green);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      color: var(--brand-green-dark);
+    }
+
+    /* 文章標頭 */
+    .article-header {
+      margin-bottom: 24px;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--brand-green);
+      background: var(--bg-warm-yellow);
+      border: 1px solid #E5CE9A;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      max-width: 100%;
+    }
+
+    h1 {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: 1.68rem;
+      line-height: 1.38;
+      color: var(--brand-green);
+      margin: 0 0 14px;
+      font-weight: 700;
+    }
+
+    .article-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin-bottom: 16px;
+    }
+
+    .lead {
+      font-size: 1.02rem;
+      color: var(--text-main);
+      margin: 0;
+    }
+
+    /* 30 秒重點區（首屏核心） */
+    .summary-card {
+      background: var(--brand-green);
+      color: #F7F2E8;
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      margin: 24px 0 28px;
+    }
+
+    .summary-title {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--brand-yellow);
+      margin: 0 0 14px;
+    }
+
+    .summary-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .summary-list li {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 4px solid var(--brand-yellow);
+      border-radius: 8px;
+      padding: 12px 14px;
+      line-height: 1.7;
+    }
+
+    .summary-q {
+      display: block;
+      font-weight: 700;
+      color: var(--brand-yellow);
+      margin-bottom: 4px;
+    }
+
+    /* 章節排版 */
+    section {
+      margin-top: 36px;
+    }
+
+    h2 {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: 1.36rem;
+      line-height: 1.42;
+      color: var(--brand-green);
+      margin: 0 0 14px;
+      padding-left: 12px;
+      border-left: 4px solid var(--brand-yellow);
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      line-height: 1.5;
+      color: var(--brand-green-dark);
+      margin: 22px 0 10px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul, ol {
+      margin: 0 0 16px;
+      padding-left: 1.35em;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* 圖片與圖說 */
+    figure {
+      margin: 22px 0 26px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+    }
+
+    figcaption {
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .schematic-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand-green);
+      background: var(--bg-soft-green);
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-right: 6px;
+    }
+
+    /* 機轉圖例 */
+    .legend-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 14px 16px 6px;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.9rem;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.55;
+    }
+
+    .legend-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 5px;
+      border: 1.5px solid rgba(0, 0, 0, 0.15);
+    }
+
+    .dot-amber { background: #EEC475; }
+    .dot-teal { background: #4E8577; }
+    .dot-green { background: #294A3C; }
+
+    /* 重點提示框 */
+    .callout {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--brand-green);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 18px 0;
+    }
+
+    .callout-warm {
+      background: var(--bg-warm-yellow);
+      border-color: #E5CE9A;
+      border-left-color: var(--brand-yellow-deep);
+    }
+
+    /* 紅旗危險警訊區（永遠直顯，絕不折疊） */
+    .red-flag-box {
+      background: var(--bg-alert);
+      border: 2px solid var(--alert-border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      margin: 22px 0;
+    }
+
+    .red-flag-title {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--alert-red);
+      margin: 0 0 12px;
+    }
+
+    .red-flag-list {
+      margin: 0;
+      padding-left: 1.25em;
+    }
+
+    .red-flag-list li {
+      margin-bottom: 10px;
+      color: #2B1612;
+    }
+
+    .red-flag-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .red-flag-note {
+      margin: 14px 0 0;
+      padding-top: 12px;
+      border-top: 1px solid #E5B9B0;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: #4A211B;
+    }
+
+    /* 極簡比較表格（去直格線、手機自動堆疊） */
+    .table-wrap {
+      margin: 20px 0 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    table.compare-table th,
+    table.compare-table td {
+      padding: 14px 14px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+      line-height: 1.65;
+    }
+
+    table.compare-table thead th {
+      background: var(--bg-soft-green);
+      color: var(--brand-green);
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    table.compare-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: normal;
+      max-width: 100%;
+    }
+
+    .badge-green {
+      background: var(--bg-soft-green);
+      color: var(--brand-green);
+    }
+
+    .badge-warm {
+      background: var(--bg-warm-yellow);
+      color: #6B490A;
+    }
+
+    /* 手機寬度自動轉為卡片式堆疊，確保 320px/390px 在 18px 與 24px 字級皆不溢出 */
+    @media (max-width: 640px) {
+      table.compare-table thead {
+        display: none;
+      }
+
+      table.compare-table,
+      table.compare-table tbody,
+      table.compare-table tr,
+      table.compare-table td {
+        display: block;
+        width: 100%;
+      }
+
+      table.compare-table tr {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--border-soft);
+      }
+
+      table.compare-table tr:last-child {
+        border-bottom: none;
+      }
+
+      table.compare-table td {
+        padding: 6px 0;
+        border-bottom: none;
+      }
+
+      table.compare-table td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: var(--brand-green);
+        margin-bottom: 2px;
+      }
+    }
+
+    /* 折疊區（FAQ 與 想深入了解） */
+    details {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      margin-bottom: 12px;
+    }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 16px;
+      min-height: 48px;
+      font-weight: 700;
+      color: var(--brand-green);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      line-height: 1.5;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "＋";
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--brand-green);
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "－";
+    }
+
+    details[open] summary {
+      border-bottom: 1px solid var(--border-soft);
+      background: var(--bg-soft-green);
+      border-radius: 13px 13px 0 0;
+    }
+
+    .details-body {
+      padding: 16px;
+    }
+
+    .deep-dive details {
+      border: 1.5px solid var(--brand-green);
+    }
+
+    .ref-list {
+      padding-left: 1.25em;
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+
+    .ref-list li {
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: var(--brand-green);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .ref-list a,
+    footer a {
+      text-decoration: underline;
+    }
+
+    /* 頁尾 */
+    footer {
+      margin-top: 44px;
+      padding-top: 22px;
+      border-top: 2px solid var(--border-soft);
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+
+    .footer-brand {
+      font-weight: 700;
+      color: var(--brand-green);
+      margin-bottom: 6px;
+    }
+
+    @media (min-width: 641px) {
+      .container {
+        padding: 28px 24px 64px;
+      }
+
+      h1 {
+        font-size: 1.92rem;
+      }
+
+      .legend-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 精簡黏頂控制列 -->
+  <nav class="topbar" aria-label="頁面導覽與字體縮放">
+    <div class="topbar-inner">
+      <a class="back-link" href="https://wyverner2005.github.io/clinic-notes/">← 山裡有光衛教首頁</a>
+      <div class="font-controls" role="group" aria-label="調整字體大小">
+        <button type="button" class="font-btn" id="font-dec" aria-label="縮小字體">A-</button>
+        <button type="button" class="font-btn" id="font-reset" aria-label="重設預設字體">標準</button>
+        <button type="button" class="font-btn" id="font-inc" aria-label="放大字體">A+</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="review-banner" role="note">
+      <strong>一般睡眠衛教</strong>｜本文介紹失眠治療與藥物機轉，不是個別用藥建議，也不推薦指定商品或代表任何院所的供藥服務。
+    </div>
+
+    <article>
+      <header class="article-header">
+        <span class="kicker">睡眠衛教・認識失眠用藥機轉</span>
+        <h1>明明很累，為什麼大腦還睡不著？認識雙重食慾素受體拮抗劑（DORA）</h1>
+        <div class="article-meta">
+          <span>撰文：陳則叡醫師</span>
+          <span>預估閱讀時間：約 4–5 分鐘（含常見問題約 5–6 分鐘）</span>
+          <span>最後查核：2026-12-31</span>
+        </div>
+        <p class="lead">
+          白天累到眼皮沉重，晚上躺上床卻依然翻來覆去，是許多慢性失眠族群的無奈日常。除了先透過非藥物方式調整睡眠，近年也常聽到一種作用標的不同的處方藥類別「雙重食慾素受體拮抗劑（DORA）」。這篇文章以白話說明它的定位、運作原理與用藥安全界線。
+        </p>
+      </header>
+
+      <!-- 30 秒重點區（首屏核心三問） -->
+      <section class="summary-card" aria-label="30秒重點整理">
+        <h2 class="summary-title">30 秒先看重點</h2>
+        <ul class="summary-list">
+          <li>
+            <span class="summary-q">1. 我是適用對象嗎？</span>
+            慢性失眠第一線治療是<strong>失眠認知行為治療（CBT-I）</strong>，不是直接吃安眠藥就好。若非藥物調整仍不足，才由醫師個別評估是否搭配處方藥（例如 lemborexant，台灣核准用於<strong>失眠症</strong>；成人失眠可表現為入睡困難或睡眠維持困難，18 歲以下安全性與有效性尚未確立）。
+          </li>
+          <li>
+            <span class="summary-q">2. 現在該做什麼？</span>
+            先從規律起床、白天光照與正確睡眠習慣開始，並記錄一週作息方便就醫討論。若已在服用失眠藥物，看診時務必告知所有用藥與保健品，<strong>切勿自行併用其他安眠藥，也勿自行停藥、加量或換藥</strong>。
+          </li>
+          <li>
+            <span class="summary-q">3. 什麼時候要立刻求助或看醫師？</span>
+            失眠長期影響白天生活時應預約就醫。若服藥後出現<strong>夢遊、夢駕等複雜睡眠行為</strong>，應立即停用該藥並就醫；若出現<strong>呼吸困難、臉喉腫脹或立即自傷危險</strong>，請<strong>立刻撥打 119 或前往急診</strong>。
+          </li>
+        </ul>
+      </section>
+
+      <!-- 圖 1：睡不著的生活畫面 -->
+      <figure>
+        <img src="images/dora-insomnia/01-awake-night.jpg" alt="溫暖水彩插畫：一位約四十多歲的台灣女性穿著淺綠色棉質睡衣，夜晚躺在安靜微暗的臥室床上，身體疲憊卻睜著眼睛望向天花板難以入睡，窗外透進柔和月光，床旁有微亮小夜燈與電風扇。">
+        <figcaption>
+          身體很累卻睡不著，可能涉及難以降低的警覺、睡眠壓力與生理節律等多重因素，單靠「硬逼自己睡」往往越躺越清醒。
+        </figcaption>
+      </figure>
+
+      <!-- 第一節：慢性失眠定義與 CBT-I 第一線治療 -->
+      <section>
+        <h2>先說結論：慢性失眠，CBT-I 才是第一線治療</h2>
+        <p>
+          醫學上所謂的<strong>慢性失眠</strong>，是指在<strong>有充分睡眠機會與環境</strong>的前提下，入睡困難、半夜易醒或過早醒來<strong>每週至少發生 3 晚、持續至少 3 個月</strong>，且造成白天疲憊、注意力下降或情緒煩躁等日間功能影響。
+        </p>
+        <p>
+          美國內科醫師學會（ACP）等臨床指引明確建議，<strong>失眠認知行為治療（CBT-I）</strong>是成人慢性失眠的首選第一線治療。CBT-I 不只是調整作息與白天照光，還包含幾個核心練習：
+        </p>
+        <ul>
+          <li><strong>刺激控制：</strong>躺床許久睡不著時先起身做平靜活動，有睡意再回床，重新建立「床＝睡覺」的連結。</li>
+          <li><strong>專業個別化的睡眠時間調整：</strong>依個人睡眠日誌逐步調整躺床時數以提高睡眠效率（須由專業人員引導，<strong>切勿自行激進限制睡眠時間</strong>）。</li>
+          <li><strong>認知重整與放鬆練習：</strong>修正「今晚睡不好明天就完了」的焦慮想法，並搭配腹式呼吸或漸進式肌肉放鬆降低身心緊繃。</li>
+        </ul>
+        <p>
+          若非藥物治療仍不足，或因共病需要階段性協助，才由醫師依個別狀況評估是否搭配處方助眠藥。
+        </p>
+
+        <!-- 圖 2：天色與日常習慣 -->
+        <figure>
+          <img src="images/dora-insomnia/02-cbti-rhythm.jpg" alt="溫暖水彩插畫：柔和呈現台灣住家從早晨到夜晚的光線變化，左側金色晨光透過傳統鐵窗花照在木桌的熱茶與筆記本上，右側過渡到傍晚微暗柔和的床頭燈與整齊床鋪，象徵規律日夜節律與睡前放鬆習慣。">
+          <figcaption>
+            固定起床、白天接受自然光，並搭配 CBT-I 的刺激控制與認知調整，有助於讓睡眠節律逐步穩定。
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- 第二節：DORA 機轉與客觀比較 -->
+      <section>
+        <h2>什麼是 DORA？調節清醒訊號，不等於關閉大腦</h2>
+        <p>
+          人體的睡眠與清醒受多重機制共同調節，包含白天累積的睡眠壓力、生理時鐘，以及下視丘分泌的<strong>食慾素（orexin）</strong>——這是大腦中負責維持正常清醒狀態的訊號之一。
+        </p>
+        <p>
+          以<strong>雙重食慾素受體拮抗劑（DORA）</strong>中的 <strong>lemborexant（台灣商品名：達衛眠 Dayvigo）</strong>為例，它以競爭性拮抗作用抑制 <strong>OX1R 與 OX2R 食慾素受體</strong> 的訊號，暫時降低正常的清醒驅動，讓身體較容易進入並維持睡眠。
+        </p>
+
+        <div class="callout callout-warm">
+          <strong>先建立正確認知：</strong>失眠成因多元，DORA 作用於人體正常的覺醒系統，<strong>不表示失眠者一定有「食慾素過多」，也無法單憑症狀推斷體內食慾素濃度</strong>。它的作用是降低清醒驅動，<strong>不等於關閉大腦、不保證一定睡著</strong>，也不可宣稱是「最好」或「全面優於其他安眠藥」。
+        </div>
+
+        <!-- 圖 3：清醒訊號與受體機轉示意圖 -->
+        <figure>
+          <img src="images/dora-insomnia/03-dora-mechanism.jpg" alt="原創柔和3D與水彩風格機轉示意圖：暖米白底色上繪有森林綠細胞膜與兩個凹槽狀受體結構（代表 OX1R 與 OX2R），青綠色圓潤阻斷物（代表 DORA）先占據受體凹槽，使上方漂浮的暖黃色光球（代表食慾素清醒訊號）暫時無法結合。">
+          <div class="legend-grid" aria-label="示意圖圖例說明">
+            <div class="legend-item">
+              <span class="legend-dot dot-amber" aria-hidden="true"></span>
+              <span><strong>暖黃色光球</strong>：食慾素（orexin）維持清醒訊號</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot dot-green" aria-hidden="true"></span>
+              <span><strong>森林綠凹槽</strong>：OX1R／OX2R 食慾素受體</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot dot-teal" aria-hidden="true"></span>
+              <span><strong>青綠色阻斷物</strong>：DORA（如 lemborexant）暫時占據受體，降低清醒驅動</span>
+            </div>
+          </div>
+          <figcaption>
+            <span class="schematic-badge">示意圖，非按比例</span>
+            本圖參考公開結構概念重繪為一般民眾易懂之原創示意，呈現阻斷 OX1R／OX2R 受體以降低清醒訊號，並非精確分子原子構造。
+          </figcaption>
+        </figure>
+
+        <h3>一張圖看懂：正常訊號與 DORA 作用的差別</h3>
+        <figure class="mechanism-contrast">
+          <img src="images/dora-insomnia/05-dora-receptor-contrast.png" width="1520" height="2080" loading="lazy" alt="兩個對照示意區。上方食慾素與 OX1R、OX2R 受體結合，促進清醒訊號；下方青綠色 DORA 競爭性拮抗兩種受體，使食慾素訊號受抑制，降低清醒驅動。">
+          <figcaption><span class="schematic-badge">機轉概念圖，非分子構造</span>
+            食慾素訊號參與正常覺醒；DORA 競爭性拮抗兩種受體，降低清醒驅動，而非讓大腦停止活動。示意依<a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd" target="_blank" rel="noopener noreferrer">藥品仿單第 12.1–12.2 節</a>繪製，並非真實分子結合過程，也不代表每位患者的療效。
+          </figcaption>
+        </figure>
+
+        <h3>和傳統部分 GABA-A 類助眠藥差在哪裡？</h3>
+        <p>
+          相較於許多傳統作用在 <strong>GABA-A 受體</strong>（增強中樞神經抑制訊號）的助眠藥，DORA 鎖定的是食慾素系統。兩類處方藥<strong>作用標的不同</strong>，各有適用情境與風險考量，須由醫師依個人年齡、共病與用藥交互作用個別評估。
+        </p>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">比較面向</th>
+                <th scope="col">傳統部分 GABA-A 類助眠藥</th>
+                <th scope="col">雙重食慾素受體拮抗劑（DORA，如 lemborexant）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="比較面向"><strong>主要作用標的</strong></td>
+                <td data-label="傳統部分 GABA-A 類助眠藥">作用於 GABA-A 受體，增強中樞神經廣泛抑制訊號</td>
+                <td data-label="雙重食慾素受體拮抗劑（DORA，如 lemborexant）">阻斷 OX1R／OX2R 受體，降低正常清醒驅動</td>
+              </tr>
+              <tr>
+                <td data-label="比較面向"><strong>定位與核准</strong></td>
+                <td data-label="傳統部分 GABA-A 類助眠藥"><span class="badge badge-warm">須醫師個別評估</span><br>依藥物半衰期考量入睡或維持需求與耐受性</td>
+                <td data-label="雙重食慾素受體拮抗劑（DORA，如 lemborexant）"><span class="badge badge-green">須醫師個別評估</span><br>台灣核准用於失眠症（18 歲以下安全性與有效性未確立）</td>
+              </tr>
+              <tr>
+                <td data-label="比較面向"><strong>共同安全提醒</strong></td>
+                <td data-label="傳統部分 GABA-A 類助眠藥" colspan="2">皆可能造成隔日嗜睡、警覺降低或複雜睡眠行為；皆須避免飲酒、勿自行併用其他鎮靜藥，也勿自行停換藥。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 第三節：台灣仿單重點與夜晚安全守則 -->
+      <section>
+        <h2>用藥前要知道的 5 個安全守則（依台灣仿單）</h2>
+
+        <!-- 圖 4：夜晚安全情境 -->
+        <figure>
+          <img src="images/dora-insomnia/04-night-safety.jpg" alt="溫暖水彩插畫：寧靜的台灣臥室木質床頭櫃，桌上放著經典指針時鐘、一杯放在編織杯墊上的白開水、一本闔上的書與散發柔和暖光的床頭燈，窗外為靜謐夜色，畫面中無藥盒與酒類。">
+          <figcaption>
+            睡前確認距離起床至少留有 7 小時以上空檔，配白開水服用且遠離酒精，是降低隔日嗜睡風險的基本原則。
+          </figcaption>
+        </figure>
+
+        <ul>
+          <li><strong>睡前服用且至少保留 7 小時睡眠：</strong>每日僅於就寢前服用一次；若距離計畫起床時間<strong>不足 7 小時</strong>請勿服藥。<strong>隨餐或餐後立即服用可能延遲入睡效果</strong>。</li>
+          <li><strong>留意 CYP3A 交互作用與肝功能限制：</strong>應避免與強效或中效 CYP3A 抑制劑及誘導劑併用；若併用<strong>弱效 CYP3A 抑制劑</strong>或有<strong>中度肝功能不全</strong>，須由醫師評估劑量上限（每日上限 5 mg）；<strong>重度肝功能不全不建議使用</strong>。請主動告知所有藥物與保健品，<strong>切勿自行調整劑量</strong>。</li>
+          <li><strong>勿自行併用其他安眠／鎮靜藥，並避免飲酒：</strong>台灣仿單不建議與其他失眠治療藥物同時使用；酒精會加重中樞抑制與隔日嗜睡，服藥期間請勿飲酒。</li>
+          <li><strong>留意隔日警覺力與特殊共病：</strong>隔天若感到睏倦或注意力下降，請避免開車或操作危險機械。若有嚴重呼吸系統疾病（如中重度睡眠呼吸中止症、慢性阻塞性肺病）、高齡跌倒風險、懷孕或哺乳情形，請先告知醫師評估。</li>
+          <li><strong>不要自行停換原本的其他安眠藥：</strong>半夜醒來不可補服；若覺得效果不佳或有不適，請回診討論，勿自行停用、加量或更換原本任何失眠藥物。</li>
+        </ul>
+      </section>
+
+      <!-- 第四節：禁忌症、常見反應與紅旗警訊（永遠直顯，不折疊） -->
+      <section>
+        <h2>禁忌症、可能反應與緊急就醫警訊</h2>
+
+        <div class="callout">
+          <p><strong>台灣仿單正式禁忌症（第 4 節）：</strong><strong>猝睡症（Narcolepsy）患者禁用</strong>。</p>
+          <p style="margin-bottom:0;"><strong>其他重要避免與告知事項：</strong>曾對 lemborexant 或本品任一成分出現過敏反應者，應避免使用並主動告知醫師（此為重要過敏安全提醒，非列於台灣仿單第 4 節正式禁忌欄）。</p>
+        </div>
+
+        <p>
+          常見不良反應包括<strong>日間嗜睡、疲倦、頭痛或生動夢境</strong>；部分使用者可能發生<strong>睡眠癱瘓</strong>（俗稱鬼壓床）、入睡前或醒來時幻覺，或類似猝倒的短暫肌無力。
+        </p>
+
+        <div class="red-flag-box" role="alert" aria-labelledby="red-flag-heading">
+          <h3 class="red-flag-title" id="red-flag-heading">出現以下警訊，請依緊急程度立即處理</h3>
+          <ul class="red-flag-list">
+            <li><strong>複雜睡眠行為：</strong>在未完全清醒狀態下發生夢遊、夢駕（開車）、進食、煮食、打電話或其他活動（無論是否記得），可能造成嚴重傷害，<strong>一旦發生請立即停用該藥並儘速就醫</strong>。</li>
+            <li><strong>嚴重過敏（急症）：</strong>若服藥後出現臉部、嘴唇、舌頭或喉嚨腫脹、呼吸困難等嚴重過敏症狀，請停用疑似引起過敏的藥物，<strong>立刻撥打 119 或前往急診</strong>。</li>
+            <li><strong>自傷或自殺意念：</strong>請立即尋求醫療協助，不要等下次回診；若有立即自傷危險，<strong>立刻撥打 119 或前往急診</strong>。1925 安心專線可提供心理支持，但不能取代緊急醫療。不要因情緒變化自行突然停掉原本其他鎮靜藥。</li>
+            <li><strong>情緒惡化或異常行為改變：</strong>原有憂鬱加劇、出現異常思考或明顯行為變化時，請<strong>儘速求醫並由醫師評估是否調整或停藥</strong>。</li>
+            <li><strong>嚴重隔日嗜睡、暈厥或跌倒風險、反覆睡眠癱瘓或明顯幻覺：</strong>請立即避免駕駛與危險作業，並儘速回診由醫師評估。</li>
+          </ul>
+          <p class="red-flag-note">
+            <strong>來源區分與安全提醒：</strong>上述警示係整合台灣核准仿單（TFDA）與美國 FDA 處方藥警語（DailyMed）整理，並非所有項目皆於台灣仿單明文列為「立即停藥」。若您同時或原本有使用其他安眠／鎮靜藥，請勿自行突然停掉這些藥物；急症立即就醫，由醫療人員決定如何處置。
+          </p>
+        </div>
+      </section>
+
+      <!-- 第五節：常見問題 FAQ -->
+      <section>
+        <h2>常見問題 FAQ</h2>
+
+        <details>
+          <summary>這類藥是不是「完全不會成癮或依賴」？</summary>
+          <div class="details-body">
+            <p>
+              <strong>不能宣稱完全無成癮或零依賴風險。</strong>雖然 DORA 作用機轉與傳統苯二氮平類不同，臨床試驗中未觀察到典型的停藥戒斷徵象或反彈性失眠，但在美國 FDA 仍屬管制處方藥、台灣亦為醫師處方藥，仍須在醫師定期追蹤下使用並配合 CBT-I。
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>半夜醒來睡不著，可以再補吃一顆，或自己加吃別顆安眠藥嗎？</summary>
+          <div class="details-body">
+            <p>
+              <strong>都不可以。</strong>依台灣仿單規定，每日僅限就寢前服用一次且須保留至少 7 小時睡眠時間，且不建議與其他失眠治療藥物同時使用；半夜補服或自行混用會明顯提高隔日嗜睡與意外風險。
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>如果原本就有吃其他安眠藥，可以直接停掉改換嗎？</summary>
+          <div class="details-body">
+            <p>
+              <strong>切勿自行停換藥。</strong>突然自行停用原本的其他安眠鎮靜藥可能引起反彈失眠或戒斷不適，調整方案務必與醫師討論。若本藥引發複雜睡眠行為，應停用本藥並儘速就醫；遇嚴重過敏、呼吸困難或立即自傷危險，先尋求緊急醫療，由醫療人員評估其他用藥。
+            </p>
+          </div>
+        </details>
+      </section>
+
+      <!-- 第六節：想深入了解（臨床研究設計、限制與查核文獻） -->
+      <section class="deep-dive">
+        <h2>想深入了解：臨床研究設計、限制與查核文獻</h2>
+        <details>
+          <summary>展開閱讀：SUNRISE-1／SUNRISE-2 研究細節、限制與完整來源</summary>
+          <div class="details-body">
+            <h3>1. 結構與機轉概念參考</h3>
+            <p>
+              食慾素（orexin-A／orexin-B）透過結合 G 蛋白偶聯受體 OX1R 與 OX2R 參與維持正常覺醒。Lemborexant 為可逆性雙重食慾素受體拮抗劑。本文第 3 張圖係參考公開結構生物學資料庫（RCSB PDB 7XRR 與 7L1U）之結合概念重繪為一般民眾易懂之原創示意圖（非按比例，不代表原子層級構造）。
+            </p>
+
+            <h3>2. SUNRISE-1（特定中高齡族群之 1 個月第三期隨機雙盲試驗）</h3>
+            <p>
+              SUNRISE-1 納入 1,006 位<strong>55 歲以上女性與 65 歲以上男性</strong>失眠患者，隨機分配接受 lemborexant 5 mg、10 mg、活性對照藥 zolpidem ER 6.25 mg 或安慰劑，為期 1 個月，以多導睡眠生理檢查（PSG）評估客觀睡眠指標：
+            </p>
+            <ul>
+              <li><strong>主要終點：</strong>入睡潛伏期（LPS）相對安慰劑（placebo）顯著縮短。</li>
+              <li><strong>關鍵次要終點：</strong>睡眠效率（SE）與入睡後清醒時間（WASO）相對安慰劑顯著改善；<strong>後半夜入睡後清醒時間（WASO2H）相對 zolpidem ER 6.25 mg</strong> 亦有統計顯著差異，1 個月時 lemborexant 5 mg 與 10 mg 相對 zolpidem ER 6.25 mg <strong>約少 6.7 分鐘與 8.0 分鐘</strong>。</li>
+            </ul>
+            <p>
+              <strong>研究限制與利益揭露：</strong>本試驗僅納入特定中高齡族群、雙盲對照期僅 1 個月，且活性對照組使用該年齡層建議之 zolpidem ER 6.25 mg 劑量，<strong>不能等同於在所有成人族群或全項安全性上均全面更優</strong>。本試驗由藥廠（Eisai）資助。
+            </p>
+
+            <h3>3. SUNRISE-2（12 個月第三期隨機雙盲試驗：區分安慰劑對照期與純活性治療期）</h3>
+            <p>
+              SUNRISE-2 納入 949 位 18 歲以上成人失眠患者，總計 12 個月，全程維持<strong>雙盲設計</strong>，但分為兩個不同證據層級的階段：
+            </p>
+            <ul>
+              <li><strong>前 6 個月（隨機雙盲安慰劑對照期，PMID 32585700）：</strong>受試者隨機分配接受 lemborexant 5 mg、10 mg 或安慰劑，以睡眠日誌評估主觀入睡時間（sSOL）、主觀睡眠效率（sSE）與主觀入睡後清醒時間（sWASO），相較安慰劑達統計顯著改善。</li>
+              <li><strong>後 6 個月（雙盲設計下純活性藥物治療期，active-treatment-only，PMID 33636648）：</strong>原安慰劑組<strong>重新隨機分配</strong>至 lemborexant 5 mg 或 10 mg，原用藥組持續原劑量治療至第 12 個月，用以觀察長期療效維持與耐受性。此階段仍為雙盲設計而非開放標籤，但因已無安慰劑對照組，證據層級仍不同於前 6 個月對照期。本試驗亦由藥廠資助。</li>
+            </ul>
+
+            <h3>4. 查核文獻與官方資料來源（查核日期：2026-12-31）</h3>
+            <ol class="ref-list">
+              <li>
+                Qaseem A, Kansagara D, Forciea MA, et al. Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians (ACP). <em>Ann Intern Med</em>. 2016;165(2):125–133.<br>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/27136449/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/27136449/</a>
+              </li>
+              <li>
+                Rosenberg R, Murphy P, Zammit G, et al. Comparison of Lemborexant With Placebo and Zolpidem Tartrate Extended Release for the Treatment of Older Adults With Insomnia Disorder: A Phase 3 Randomized Clinical Trial (SUNRISE 1). <em>JAMA Netw Open</em>. 2019;2(12):e1918254.<br>
+                PubMed：<a href="https://pubmed.ncbi.nlm.nih.gov/31880796/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/31880796/</a><br>
+                PMC 全文：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6991236/" target="_blank" rel="noopener noreferrer">https://pmc.ncbi.nlm.nih.gov/articles/PMC6991236/</a>
+              </li>
+              <li>
+                Kärppä M, Yardley J, Pinner K, et al. Long-term efficacy and tolerability of lemborexant compared with placebo in adults with insomnia disorder: results from the phase 3 randomized clinical trial SUNRISE 2 (6-month placebo-controlled period). <em>Sleep</em>. 2020;43(9):zsaa123.<br>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/32585700/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32585700/</a>
+              </li>
+              <li>
+                Yardley J, Kärppä M, Inoue Y, et al. Long-term effectiveness and safety of lemborexant in adults with insomnia disorder: results from a phase 3 randomized clinical trial (SUNRISE 2, 12-month double-blind active-treatment-only period). <em>Sleep Med</em>. 2021;80:333–342.<br>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/33636648/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/33636648/</a>
+              </li>
+              <li>
+                台灣核准中文仿單（公立醫院公開可讀版，重點參考第 2–5、7 節）：高雄市立凱旋醫院藥品仿單《達衛眠膜衣錠 Dayvigo》<br>
+                <a href="https://ksph.kcg.gov.tw/7/dfiles_pdf/Dayvigo.pdf" target="_blank" rel="noopener noreferrer">https://ksph.kcg.gov.tw/7/dfiles_pdf/Dayvigo.pdf</a>
+              </li>
+              <li>
+                台灣核准中文仿單（第二備查來源）：國軍高雄總醫院藥品仿單《達衛眠膜衣錠》<br>
+                <a href="https://reg.802.mnd.gov.tw/Med/images/drug/ODAY01/Guide1.pdf" target="_blank" rel="noopener noreferrer">https://reg.802.mnd.gov.tw/Med/images/drug/ODAY01/Guide1.pdf</a>
+              </li>
+              <li>
+                U.S. FDA DailyMed Prescribing Information: DAYVIGO (lemborexant) tablets<br>
+                <a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd" target="_blank" rel="noopener noreferrer">https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd</a>
+              </li>
+              <li>
+                RCSB Protein Data Bank (PDB) 結構概念參考（僅供示意圖原理核對）：<br>
+                PDB 7XRR：<a href="https://www.rcsb.org/structure/7XRR" target="_blank" rel="noopener noreferrer">https://www.rcsb.org/structure/7XRR</a> ｜
+                PDB 7L1U：<a href="https://www.rcsb.org/structure/7L1U" target="_blank" rel="noopener noreferrer">https://www.rcsb.org/structure/7L1U</a>
+              </li>
+            </ol>
+          </div>
+        </details>
+      </section>
+    </article>
+
+    <footer>
+      <div class="footer-brand">山裡有光｜陳則叡醫師 撰文</div>
+      <p>
+        查核日期：2026-12-31｜版本：1.2
+      </p>
+      <p>
+        一般衛教與法規提醒：本文僅提供一般民眾健康與醫學機轉知識參考，無法取代醫師面對面診斷與個別化治療建議。依台灣
+        <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001" target="_blank" rel="noopener noreferrer">《藥事法》第 24、67 條</a>
+        與
+        <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021" target="_blank" rel="noopener noreferrer">《醫療法》第 86、87 條</a>
+        分別規範藥品廣告與醫療廣告。本文以一般健康知識為目的，不鼓勵自行用藥、指定商品或招徠醫療業務，不代表任何醫療院所之藥品庫存、價格或供藥承諾。
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = "shanli_edu_font_size";
+      var MIN_SIZE = 16;
+      var MAX_SIZE = 24;
+      var DEFAULT_SIZE = 18;
+      var root = document.documentElement;
+
+      function getSavedSize() {
+        try {
+          var saved = parseInt(localStorage.getItem(STORAGE_KEY), 10);
+          if (!isNaN(saved) && saved >= MIN_SIZE && saved <= MAX_SIZE) {
+            return saved;
+          }
+        } catch (e) {}
+        return DEFAULT_SIZE;
+      }
+
+      function applySize(size) {
+        var clamped = Math.max(MIN_SIZE, Math.min(MAX_SIZE, size));
+        root.style.setProperty("--base-font", clamped + "px");
+        try {
+          localStorage.setItem(STORAGE_KEY, String(clamped));
+        } catch (e) {}
+        return clamped;
+      }
+
+      var currentSize = applySize(getSavedSize());
+
+      var decBtn = document.getElementById("font-dec");
+      var incBtn = document.getElementById("font-inc");
+      var resetBtn = document.getElementById("font-reset");
+
+      if (decBtn) {
+        decBtn.addEventListener("click", function () {
+          currentSize = applySize(currentSize - 1);
+        });
+      }
+      if (incBtn) {
+        incBtn.addEventListener("click", function () {
+          currentSize = applySize(currentSize + 1);
+        });
+      }
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          currentSize = applySize(DEFAULT_SIZE);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
