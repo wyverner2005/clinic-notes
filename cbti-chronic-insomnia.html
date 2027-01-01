@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I｜山裡有光</title>
-  <meta name="description" content="成人慢性失眠的第一線非藥物治療是失眠認知行為治療（CBT-I）。整理國際指引、今晚就能安全開始的 3 個練習、用藥安全、紅旗警訊與可列印 14 天睡眠日誌。" />
+  <meta name="description" content="成人慢性失眠的第一線非藥物治療是失眠認知行為治療（CBT-I）。整理國際指引、今晚真的睡不著三步驟實用應對（短暫離床、腹式呼吸、4-7-8 呼吸）、用藥安全、紅旗警訊與可列印 14 天睡眠日誌。" />
   <meta property="og:title" content="睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I｜山裡有光" />
-  <meta property="og:description" content="面對持續數月的慢性失眠，認識第一線非藥物治療 CBT-I、四步失眠焦慮循環、安全警訊與 14 天睡眠日誌。" />
+  <meta property="og:description" content="面對持續數月的慢性失眠，認識第一線非藥物治療 CBT-I、今晚睡不著三步驟實用應對、安全警訊與 14 天睡眠日誌。" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://wyverner2005.github.io/clinic-notes/cbti-chronic-insomnia.html" />
   <style>
@@ -388,19 +388,266 @@
       font-size: 0.88rem;
       color: var(--muted);
     }
+    /* Practical 3-step guide: 今晚真的睡不著，怎麼辦？ */
+    .night-guide {
+      display: grid;
+      gap: 16px;
+      margin: 18px 0 20px;
+    }
+    .night-step {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--green);
+      border-radius: var(--radius);
+      padding: 18px 18px 16px;
+    }
+    .night-step--optional {
+      border-top-color: #C79A3B;
+    }
+    .night-step-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .night-icon {
+      flex: 0 0 52px;
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: var(--green-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .night-step--optional .night-icon {
+      background: var(--yellow-soft);
+    }
+    .night-step-titles {
+      min-width: 0;
+      flex: 1;
+    }
+    .night-step-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .night-step-titles h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      line-height: 1.38;
+      color: var(--green);
+    }
+    .night-points {
+      margin: 0 0 12px;
+      padding-left: 1.25rem;
+      font-size: 0.96rem;
+      line-height: 1.75;
+    }
+    .night-points li {
+      margin-bottom: 7px;
+    }
+    .do-avoid-grid {
+      display: grid;
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .do-box, .avoid-box {
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.93rem;
+      line-height: 1.65;
+    }
+    .do-box {
+      background: var(--green-soft);
+      border: 1px solid #C5D6CB;
+    }
+    .avoid-box {
+      background: var(--red-soft);
+      border: 1px solid #E8C4BC;
+    }
+    .do-box strong {
+      display: block;
+      color: var(--green);
+      margin-bottom: 4px;
+    }
+    .avoid-box strong {
+      display: block;
+      color: var(--red-deep);
+      margin-bottom: 4px;
+    }
+    .step-caution {
+      background: var(--red-soft);
+      border-left: 4px solid var(--red);
+      border-radius: 0 10px 10px 0;
+      padding: 11px 14px;
+      margin-top: 10px;
+      font-size: 0.93rem;
+      line-height: 1.68;
+      color: var(--ink);
+    }
+    .step-caution strong {
+      color: var(--red-deep);
+    }
+    .breath-diagram {
+      background: linear-gradient(135deg, rgba(235, 241, 237, 0.72) 0%, rgba(253, 246, 228, 0.72) 100%);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin: 12px 0;
+    }
+    .breath-diagram-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--green);
+      margin: 0 0 10px;
+    }
+    .breath-svg {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      margin: 0 auto 10px;
+    }
+    .breath-two-col {
+      display: grid;
+      gap: 10px;
+    }
+    .breath-phase {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .breath-phase strong {
+      display: block;
+      color: var(--green);
+      margin-bottom: 2px;
+    }
+    .rhythm-grid {
+      display: grid;
+      gap: 10px;
+    }
+    .rhythm-tile {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--green);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .rhythm-tile--hold {
+      border-top-color: #C79A3B;
+    }
+    .rhythm-tile--exhale {
+      border-top-color: #4D7C8A;
+    }
+    .rhythm-count {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--green);
+      margin-bottom: 2px;
+    }
+    .rhythm-tile--hold .rhythm-count { color: #6B4A00; }
+    .rhythm-tile--exhale .rhythm-count { color: #245361; }
+    .rhythm-tile p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .night-note {
+      background: var(--yellow-soft);
+      border: 1.5px solid #D9B15E;
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin: 18px 0 14px;
+      font-size: 0.95rem;
+      line-height: 1.72;
+    }
+    .night-note h3 {
+      margin: 0 0 8px;
+      font-size: 1.06rem;
+      color: #5E4000;
+    }
+    .night-note ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+    .night-note li:last-child {
+      margin-bottom: 0;
+    }
+    .night-refs {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.68;
+    }
+    .night-refs h3 {
+      margin: 0 0 8px;
+      font-size: 0.96rem;
+      color: var(--green);
+    }
+    .night-refs ul {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    .night-refs li {
+      margin-bottom: 6px;
+      overflow-wrap: anywhere;
+    }
+    .night-refs li:last-child {
+      margin-bottom: 0;
+    }
+    @media (min-width: 560px) {
+      .do-avoid-grid,
+      .breath-two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+      .rhythm-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    @media (max-width: 420px) {
+      .font-btn { white-space: nowrap; flex-shrink: 0; padding: 0 8px; }
+    }
+    @media (max-width: 380px) {
+      main { padding: 20px 14px 56px; }
+      .night-step { padding: 15px 14px; }
+      .night-icon { flex: 0 0 44px; width: 44px; height: 44px; }
+      .breath-diagram { padding: 12px; }
+      .night-note { padding: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
     @media print {
       @page { size: A4 portrait; margin: 12mm; }
       body { background: #fff; color: #000; font-size: 12pt; line-height: 1.5; }
       .topbar, .action-bar, .no-print { display: none !important; }
       main { max-width: 100%; padding: 0; }
-      .summary-box, .danger-box, .clinic-box, .step-card, .cycle-node, .comp-item, details {
+      .summary-box, .danger-box, .clinic-box, .step-card, .cycle-node, .comp-item, .night-step, .breath-diagram, .night-note, .step-caution, .night-refs, .do-box, .avoid-box, .breath-phase, .rhythm-tile, details {
         background: #fff !important;
         color: #000 !important;
         border: 1pt solid #000 !important;
         break-inside: avoid;
       }
       .danger-box { border: 2.2pt solid #000 !important; }
-      h1, h2, h3, .summary-box h2, .summary-item strong, .comp-title { color: #000 !important; }
+      h1, h2, h3, .summary-box h2, .summary-item strong, .comp-title, .night-step-titles h3, .breath-diagram-title, .rhythm-count, .night-note h3, .night-refs h3 { color: #000 !important; }
       figure { display: none; }
       a { color: #000; text-decoration: underline; }
     }
@@ -424,8 +671,9 @@
     </div>
     <h1>睡不好好幾個月，難道只能吃安眠藥？認識 CBT-I 失眠認知行為治療</h1>
     <div class="meta-line">
-      <span>查核日期：2026-12-30（V2 修訂版）</span>
-      <span>預估閱讀：約 3 分鐘</span>
+      <span>查核日期：2026-12-30</span>
+      <span>更新日期：2027-01-01（V2 實用應對修訂）</span>
+      <span>預估閱讀：約 4 分鐘</span>
       <span>水里社區基督聯合診所衛教參考</span>
     </div>
 
@@ -483,6 +731,185 @@
           <h3>記錄 7–14 天睡眠日誌</h3>
           <p>早上起床花 2 分鐘憑大概印象填寫上床時間、嘗試入睡時間、起床時間與用藥紀錄即可，不必半夜看錶。回診時帶給醫師，是最實用的討論工具。</p>
         </div>
+      </div>
+    </section>
+
+    <section id="cant-sleep-tonight" aria-labelledby="cant-sleep-title">
+      <h2 id="cant-sleep-title">今晚真的睡不著，<span class="nowrap">怎麼辦？</span></h2>
+      <p>半夜翻來覆去睡不著、越躺越焦躁時，先把「非睡著不可」的壓力放下來。以下三個溫和步驟幫您打破清醒焦慮、讓身體慢慢降溫：</p>
+
+      <div class="night-guide">
+        <!-- 步驟 ①：短暫離開床 -->
+        <article class="night-step" aria-labelledby="night-step-1">
+          <div class="night-step-head">
+            <div class="night-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <circle cx="18" cy="18" r="15" fill="#A8C79F" fill-opacity="0.32" />
+                <circle cx="24" cy="12" r="7" fill="#EEC475" fill-opacity="0.45" />
+                <path d="M15.5 10.5C12.2 11.4 10 14.3 10 17.8C10 21.9 13.3 25.2 17.4 25.2C20.2 25.2 22.6 23.7 23.8 21.5C22.9 21.8 21.9 22 20.9 22C16.8 22 13.5 18.7 13.5 14.6C13.5 13.1 14.3 11.6 15.5 10.5Z" stroke="#294A3C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#FFFDF8" />
+                <path d="M19 25.5H27M20.5 22.5H25.5" stroke="#294A3C" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="night-step-titles">
+              <div class="night-step-badges">
+                <span class="step-num" style="margin-bottom:0;">步驟 ①</span>
+                <span class="badge badge-core">刺激控制核心</span>
+              </div>
+              <h3 id="night-step-1">短暫離開床，別在床上硬撐</h3>
+            </div>
+          </div>
+
+          <ul class="night-points">
+            <li><strong>什麼時候離床</strong>：感覺大概清醒了 <strong>15–20 分鐘</strong>，或開始覺得<strong>越躺越焦躁、腦袋停不下來</strong>時就先起身；<strong>不要盯著時鐘、不必計時</strong>，憑感覺估計就好。</li>
+            <li><strong>去哪裡、做什麼</strong>：移動到<strong>昏暗且安全</strong>的地方（例如開小夜燈的客廳椅子），做平靜、低刺激的活動；不要在沙發上直接睡著。</li>
+            <li><strong>什麼時候回床</strong>：等到<strong>真的覺得有睡意</strong>（眼皮沉重、打哈欠）再回到床上；若回床後仍清醒煩躁，<strong>必要時可重複此步驟</strong>。</li>
+            <li><strong>隔天早上</strong>：無論昨晚睡了多久，隔天仍維持<strong>固定起床時間</strong>，幫助生理時鐘重新對齊。</li>
+          </ul>
+
+          <div class="do-avoid-grid">
+            <div class="do-box">
+              <strong>建議的低刺激活動</strong>
+              紙本閱讀（輕鬆不燒腦的書報）、輕柔伸展、靜坐發呆、聽輕柔舒緩的聲音。
+            </div>
+            <div class="avoid-box">
+              <strong>先避開這些讓大腦醒來的事</strong>
+              滑手機或盯著強光螢幕、處理工作或回訊息、喝酒精飲品（酒精雖一時微醺，卻會讓後半夜更易醒）。
+            </div>
+          </div>
+
+          <div class="step-caution" role="note">
+            <strong>夜間防跌安全提醒：</strong>高齡長輩、行動不便、容易頭暈，或剛服用鎮靜安眠藥等<strong>夜間高跌倒風險者，切勿摸黑走動或勉強起身</strong>；請務必開妥安全夜燈、確認走道無障礙，並依個人安全狀況與醫護人員討論調整作法（例如改在安全有支撐的位置進行靜態放鬆）。
+          </div>
+        </article>
+
+        <!-- 步驟 ②：腹式呼吸 -->
+        <article class="night-step" aria-labelledby="night-step-2">
+          <div class="night-step-head">
+            <div class="night-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <circle cx="17" cy="19" r="14" fill="#AACEDD" fill-opacity="0.38" />
+                <circle cx="23" cy="13" r="8" fill="#A8C79F" fill-opacity="0.35" />
+                <path d="M8 18C10.5 14 14.5 14 17 18C19.5 22 23.5 22 28 18" stroke="#294A3C" stroke-width="2" stroke-linecap="round" />
+                <path d="M10 23.5C13 20.5 16 20.5 18.5 23.5C21 26.5 24 26.5 27 23.5" stroke="#294A3C" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.72" />
+              </svg>
+            </div>
+            <div class="night-step-titles">
+              <div class="night-step-badges">
+                <span class="step-num" style="margin-bottom:0;">步驟 ②</span>
+                <span class="badge badge-core">基礎放鬆練習</span>
+              </div>
+              <h3 id="night-step-2">腹式呼吸：讓胸肩鬆下來</h3>
+            </div>
+          </div>
+
+          <ul class="night-points">
+            <li><strong>姿勢準備</strong>：在椅子或安全處<strong>舒適坐著</strong>（背部有支撐），<strong>一手輕放胸口、一手輕放腹部</strong>。</li>
+            <li><strong>呼吸方式</strong>：用<strong>鼻子溫和吸氣</strong>，感受下方放在腹部的手<strong>微微隆起</strong>；接著<strong>慢慢吐氣</strong>，讓腹部<strong>自然回落</strong>。</li>
+            <li><strong>放鬆要領</strong>：整個過程<strong>胸口與肩膀保持放鬆、不用力聳肩</strong>，放胸口的手盡量平穩少起伏。</li>
+            <li><strong>練習時間與心態</strong>：先練 <strong>1–2 分鐘</strong>即可；目標是幫緊繃的身體慢下來，<strong>不要求自己立刻睡著</strong>。</li>
+          </ul>
+
+          <div class="breath-diagram" role="region" aria-label="腹式呼吸節奏示意">
+            <p class="breath-diagram-title">腹式呼吸示意（自然慢節奏，不需憋氣）</p>
+            <svg class="breath-svg" viewBox="0 0 360 66" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <ellipse cx="98" cy="34" rx="74" ry="22" fill="#A8C79F" fill-opacity="0.34" />
+              <ellipse cx="262" cy="34" rx="74" ry="22" fill="#AACEDD" fill-opacity="0.36" />
+              <path d="M24 46 C 62 46, 76 16, 118 16 C 160 16, 174 46, 212 46 C 244 46, 260 22, 294 22 C 318 22, 326 42, 340 46" stroke="#294A3C" stroke-width="2.6" stroke-linecap="round" />
+              <circle cx="118" cy="16" r="4.5" fill="#294A3C" />
+              <circle cx="212" cy="46" r="4.5" fill="#4D7C8A" />
+              <circle cx="294" cy="22" r="4" fill="#294A3C" fill-opacity="0.6" />
+            </svg>
+            <div class="breath-two-col">
+              <div class="breath-phase">
+                <strong>鼻吸 → 腹部微隆</strong>
+                一手放胸、一手放腹；胸肩放鬆不用力，只讓腹部緩緩鼓起。
+              </div>
+              <div class="breath-phase">
+                <strong>慢吐 → 腹部自然回落</strong>
+                不急著催眠自己，專心感受吐氣時肩膀跟著往下鬆。
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 步驟 ③：4-7-8 呼吸法 -->
+        <article class="night-step night-step--optional" aria-labelledby="night-step-3">
+          <div class="night-step-head">
+            <div class="night-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <circle cx="14" cy="18" r="12" fill="#EEC475" fill-opacity="0.42" />
+                <circle cx="24" cy="19" r="10" fill="#AACEDD" fill-opacity="0.38" />
+                <path d="M7 24L13 13H21L29 24" stroke="#294A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="13" cy="13" r="2.2" fill="#294A3C" />
+                <circle cx="21" cy="13" r="2.2" fill="#C79A3B" />
+                <circle cx="29" cy="24" r="2.2" fill="#4D7C8A" />
+              </svg>
+            </div>
+            <div class="night-step-titles">
+              <div class="night-step-badges">
+                <span class="step-num" style="margin-bottom:0; background:#7A5400;">步驟 ③</span>
+                <span class="badge badge-aux">可選放鬆技巧</span>
+              </div>
+              <h3 id="night-step-3">4-7-8 呼吸法：放慢吐氣的選用練習</h3>
+            </div>
+          </div>
+
+          <div class="breath-diagram" role="region" aria-label="4-7-8 呼吸法拍數示意">
+            <p class="breath-diagram-title">4-7-8 呼吸節奏示意（重點在放慢吐氣，拍數可依舒適度彈性調整）</p>
+            <svg class="breath-svg" viewBox="0 0 360 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <ellipse cx="64" cy="40" rx="48" ry="22" fill="#A8C79F" fill-opacity="0.35" />
+              <ellipse cx="164" cy="28" rx="64" ry="20" fill="#EEC475" fill-opacity="0.38" />
+              <ellipse cx="282" cy="44" rx="64" ry="22" fill="#AACEDD" fill-opacity="0.4" />
+              <line x1="20" y1="60" x2="340" y2="60" stroke="#DCD3C2" stroke-width="1.2" stroke-dasharray="4 4" />
+              <path d="M24 58 C 44 58, 66 20, 96 20 L 216 20 C 254 20, 294 58, 336 58" stroke="#294A3C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="96" cy="20" r="4.5" fill="#294A3C" />
+              <circle cx="216" cy="20" r="4.5" fill="#C79A3B" />
+              <circle cx="336" cy="58" r="4.5" fill="#4D7C8A" />
+            </svg>
+            <div class="rhythm-grid">
+              <div class="rhythm-tile">
+                <span class="rhythm-count">鼻吸 4 拍</span>
+                <p>溫和經鼻吸氣，照自己舒服的速度默數即可。</p>
+              </div>
+              <div class="rhythm-tile rhythm-tile--hold">
+                <span class="rhythm-count">屏息 7 拍</span>
+                <p>輕輕停住不憋硬撐；拍數可縮短，或直接省去閉氣。</p>
+              </div>
+              <div class="rhythm-tile rhythm-tile--exhale">
+                <span class="rhythm-count">嘴慢吐 8 拍</span>
+                <p>微噘嘴緩慢吐氣，讓吐氣比吸氣長且柔順。</p>
+              </div>
+            </div>
+          </div>
+
+          <ul class="night-points">
+            <li><strong>輪數建議</strong>：初學者先從 <strong>1–2 輪</strong>開始，待身體適應舒適後再視情況做到<strong>最多 4 輪</strong>。</li>
+            <li><strong>彈性調整</strong>：每個人的肺活量不同，<strong>拍數可按比例縮短（例如 2-3-4 或 3-5-6），或完全省去閉氣</strong>；重點是<strong>不要憋氣到不舒服、也不要大力急促造成過度換氣</strong>。</li>
+          </ul>
+
+          <div class="step-caution" role="note">
+            <strong>不適即停與族群提醒：</strong>練習中若出現<strong>頭暈、喘、胸悶或任何不適，請立即停止並恢復自然呼吸</strong>。有<strong>心肺疾病</strong>（如氣喘、慢性阻塞性肺病、心臟疾病）或懷孕等特殊狀況者，請先依醫護人員評估是否適合閉氣練習。
+          </div>
+        </article>
+      </div>
+
+      <div class="night-note" role="note" aria-labelledby="night-note-title">
+        <h3 id="night-note-title">把期待放輕鬆：正確認識呼吸練習與就醫邊界</h3>
+        <ul>
+          <li><strong>4-7-8 是可選放鬆技巧，不是 CBT-I 替代</strong>：目前 4-7-8 呼吸法<strong>直接治療失眠的臨床證據有限</strong>，它<strong>無法取代完整的 CBT-I</strong>（美國睡眠醫學會 AASM 2021 指引對<strong>多成分 CBT-I</strong> 提出<strong>強建議</strong>），也<strong>不保證能快速入睡</strong>。</li>
+          <li><strong>不要把它當成「睡眠考試」</strong>：若一邊做呼吸一邊緊張檢查「怎麼還沒睡著」，反而會讓交感神經更清醒；做完仍無睡意，就回到步驟 ① 靜靜陪伴自己即可。</li>
+          <li><strong>用藥與就醫提醒</strong>：<strong>切勿自行調整、增減或停用安眠藥</strong>；若失眠<strong>嚴重或持續</strong>（例如每週 3 晚以上、持續數週至 3 個月，或明顯影響白天精神、情緒與行車安全），請儘速就醫由醫師評估。</li>
+        </ul>
+      </div>
+
+      <div class="night-refs" aria-labelledby="night-refs-title">
+        <h3 id="night-refs-title">本段參考來源</h3>
+        <ul>
+          <li><strong>AASM 2021 成人慢性失眠行為與心理治療臨床指引</strong>（多成分 CBT-I 強建議；刺激控制與放鬆訓練單一元件有條件建議，並強調跌倒高風險者須依安全調整）：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/" target="_blank" rel="noopener noreferrer">Edinger et al., J Clin Sleep Med 2021 (PMC7853203)</a></li>
+          <li><strong>AASM 2021 系統性回顧、統合分析與 GRADE 評核</strong>（刺激控制與腹式呼吸等放鬆訓練之實證整理）：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7853211/" target="_blank" rel="noopener noreferrer">Edinger et al., J Clin Sleep Med 2021 (PMC7853211)</a></li>
+          <li><strong>史丹佛大學失眠計畫（Stanford Sleep Health and Insomnia Program）刺激控制操作指引</strong>（估計 15–20 分鐘離床、不看時鐘、低刺激活動、固定起床時間）：<a href="https://med.stanford.edu/content/dam/sm/insomnia/documents/cbtigroup/Stimulus-Control-Procedures.pdf" target="_blank" rel="noopener noreferrer">Stimulus Control Procedures (PDF)</a></li>
+          <li><strong>克里夫蘭診所（Cleveland Clinic）4-7-8 呼吸衛教</strong>（練習步驟、輪數調整與初學頭暈／氣短提醒）：<a href="https://health.clevelandclinic.org/4-7-8-breathing" target="_blank" rel="noopener noreferrer">4-7-8 Breathing Method For Sleep and Relaxation</a></li>
+        </ul>
       </div>
     </section>
 
@@ -674,6 +1101,7 @@
           <li><strong>ACP 2016 附表 2（群體平均差異）</strong>：相較於<strong>非主動治療對照組</strong>，一般成人接受 CBT-I 平均入睡時間縮短 <strong>11.6 分鐘</strong>、入睡後醒來時間（WASO）減少 <strong>21.4 分鐘</strong>、失眠嚴重度指數（ISI）下降 <strong>4.8 分</strong>、睡眠效率提高 <strong>6.9 個百分點</strong>；高齡族群平均 ISI 下降 <strong>3.6 分</strong>、WASO 減少 <strong>37.6 分鐘</strong>。上述數據皆為群體平均差異，<strong>並非與安眠藥直接對照，亦不保證增加總睡眠時間</strong>。（<a href="https://www.med.upenn.edu/cbti/assets/user-content/documents/ACP%20Insomnia.pdf" target="_blank" rel="noopener">原文附表</a>）</li>
           <li><strong>Furukawa 2024 元件網絡統合分析</strong>：納入 <strong>241 篇 RCT、共 31,452 位成人</strong>。分析顯示認知重建、刺激控制與專業指導下的睡眠限制等元件<strong>可能有助提高緩解率</strong>（屬統計模型關聯而非確定因果），放鬆訓練為選擇性輔助、單用睡眠衛生不足。在模型推估中，最佳組合相較於「面對面心理教育」（假設對照緩解率 14%）之緩解率差約 <strong>33 個百分點（95% CI: 23–43）</strong>、需治數 <strong>NNT = 3（95% CI: 2.3–4.3）</strong>，但非每個人固定的保證療效。（<a href="https://doi.org/10.1001/jamapsychiatry.2023.5060" target="_blank" rel="noopener">JAMA Psychiatry 2024</a>）</li>
           <li><strong>長期維持與經典統合分析（分開引用）</strong>：<a href="https://doi.org/10.1016/j.smrv.2019.08.002" target="_blank" rel="noopener">van der Zweerde 2019</a> 評估 CBT-I 療程結束後 3–12 個月的持續效果；<a href="https://pubmed.ncbi.nlm.nih.gov/26054060/" target="_blank" rel="noopener">Trauer 2015</a> 為評估成人慢性失眠 CBT-I 療效之經典統合分析（兩篇研究性質不同，分開引用）。</li>
+          <li><strong>刺激控制與放鬆呼吸參考資料</strong>：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/" target="_blank" rel="noopener noreferrer">AASM 2021 臨床指引（PMC7853203）</a>與<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7853211/" target="_blank" rel="noopener noreferrer">系統性回顧（PMC7853211）</a>對多成分 CBT-I 提出強建議，對刺激控制與放鬆訓練單一元件為有條件建議；操作細則另參考 <a href="https://med.stanford.edu/content/dam/sm/insomnia/documents/cbtigroup/Stimulus-Control-Procedures.pdf" target="_blank" rel="noopener noreferrer">Stanford Stimulus Control Procedures</a> 與 <a href="https://health.clevelandclinic.org/4-7-8-breathing" target="_blank" rel="noopener noreferrer">Cleveland Clinic 4-7-8 Breathing</a>。</li>
           <li><strong>台灣官方來源</strong>：衛生福利部心理健康司（1925 安心專線）、衛生福利部食品藥物管理署（TFDA 鎮靜安眠藥正確用藥指引）。</li>
         </ul>
       </details>
