@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>膽固醇正常，心血管就安全了嗎？認識脂蛋白(a) Lp(a)｜山裡有光</title>
+  <meta name="description" content="健檢壞膽固醇 LDL-C 正常，為什麼家族仍有人年輕心肌梗塞？家庭醫學科陳則叡醫師帶您認識脂蛋白(a) Lp(a)：遺傳特性、血管道路比喻、檢驗門檻、家族篩檢與最新實證治療。" />
+  <meta property="og:title" content="膽固醇正常，心血管就安全了嗎？｜認識脂蛋白(a) Lp(a)" />
+  <meta property="og:description" content="認識脂蛋白(a)：成人一生建議至少檢驗一次。了解遺傳風險、檢驗門檻、家族篩檢與真正有效的整體風險管理。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_TW" />
+  <style>
+    :root {
+      --bg: #F7F2E8;
+      --surface: #FFFDF8;
+      --surface-alt: #EFE8D8;
+      --primary: #294A3C;
+      --primary-dark: #1D352B;
+      --accent: #EEC475;
+      --accent-soft: #F9ECCD;
+      --alert-bg: #FDF1EE;
+      --alert-border: #B84A39;
+      --alert-text: #7A2317;
+      --text: #1F2623;
+      --muted: #525E58;
+      --border: #D9D0BE;
+      --font-scale: 1;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: calc(18px * var(--font-scale));
+      line-height: 1.8;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    /* Sticky minimal top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(247, 242, 232, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+    }
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 4px 8px 4px 0;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .back-link:hover, .back-link:focus-visible { text-decoration: underline; }
+    .font-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .font-btn {
+      min-width: 44px;
+      min-height: 44px;
+      border: 1.5px solid var(--primary);
+      background: var(--surface);
+      color: var(--primary);
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      padding: 0 10px;
+    }
+    .font-btn:hover, .font-btn:focus-visible {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 18px 48px;
+    }
+
+    /* Header */
+    .brand-kicker {
+      display: inline-block;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-family: "Noto Serif TC", "Songti TC", Georgia, serif;
+      color: var(--primary);
+      font-size: calc(1.75rem * var(--font-scale));
+      line-height: 1.32;
+      margin: 0 0 10px;
+      font-weight: 800;
+    }
+    .subtitle {
+      font-size: calc(1.12rem * var(--font-scale));
+      color: var(--primary-dark);
+      font-weight: 700;
+      margin: 0 0 14px;
+      line-height: 1.5;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    /* Action buttons (non-sticky, top or bottom) */
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 22px;
+    }
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid var(--primary);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--primary);
+    }
+
+    /* Scenario box */
+    .scenario-box {
+      background: var(--surface);
+      border-left: 5px solid var(--accent);
+      border-radius: 0 14px 14px 0;
+      padding: 16px 18px;
+      margin: 18px 0 24px;
+      box-shadow: 0 2px 10px rgba(41, 74, 60, 0.05);
+    }
+    .scenario-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--accent-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    /* 30-second summary */
+    .tldr-card {
+      background: var(--primary);
+      color: #F7F2E8;
+      border-radius: 16px;
+      padding: 20px 20px 18px;
+      margin: 22px 0 32px;
+    }
+    .tldr-card h2 {
+      color: var(--accent);
+      margin: 0 0 14px;
+      font-size: calc(1.22rem * var(--font-scale));
+      border: none;
+      padding: 0;
+    }
+    .tldr-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .tldr-list li {
+      background: rgba(255, 253, 248, 0.08);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .tldr-q {
+      display: block;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    /* Headings & Paragraphs */
+    section { margin-top: 36px; }
+    h2 {
+      font-family: "Noto Serif TC", "Songti TC", Georgia, serif;
+      color: var(--primary);
+      font-size: calc(1.38rem * var(--font-scale));
+      line-height: 1.38;
+      margin: 0 0 14px;
+      padding-left: 12px;
+      border-left: 5px solid var(--primary);
+    }
+    h3 {
+      color: var(--primary-dark);
+      font-size: calc(1.12rem * var(--font-scale));
+      margin: 22px 0 8px;
+      line-height: 1.45;
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 1.3em; }
+    li { margin-bottom: 8px; }
+    .nowrap { white-space: nowrap; }
+
+    /* Figures & Illustrations */
+    figure {
+      margin: 22px 0 26px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .svg-wrap {
+      padding: 14px;
+      background: #FFFDF8;
+    }
+    .svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: var(--surface-alt);
+      line-height: 1.6;
+    }
+
+    /* Minimal Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 22px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      color: var(--primary);
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: none; }
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .badge-green { background: #E3EFE8; color: var(--primary); }
+    .badge-amber { background: var(--accent-soft); color: #6B4B00; }
+    .badge-red { background: var(--alert-bg); color: var(--alert-text); }
+
+    /* Callouts */
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    .alert-box {
+      background: var(--alert-bg);
+      border: 2px solid var(--alert-border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 26px 0;
+      color: var(--alert-text);
+    }
+    .alert-box h2 {
+      color: var(--alert-text);
+      border-left-color: var(--alert-border);
+      margin-bottom: 10px;
+    }
+
+    /* Closing Banner */
+    .closing-quote {
+      background: var(--primary);
+      color: #F7F2E8;
+      border-radius: 16px;
+      padding: 24px 20px;
+      margin: 34px 0 26px;
+      text-align: center;
+    }
+    .closing-quote p {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: calc(1.22rem * var(--font-scale));
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 8px;
+      line-height: 1.55;
+    }
+    .closing-quote .sub-note {
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: #F7F2E8;
+      margin: 0;
+    }
+
+    /* Details / Accordion */
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--primary);
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "＋";
+      display: inline-block;
+      margin-right: 10px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    details[open] summary::before { content: "－"; }
+    .details-body {
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      margin-top: 8px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 2px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--primary); word-break: break-all; }
+
+    /* Print rules */
+    @media print {
+      .topbar, .action-bar { display: none !important; }
+      body { background: #FFFFFF; color: #000000; font-size: 12.5pt; line-height: 1.5; }
+      .tldr-card, .closing-quote { background: #FFFFFF; color: #000000; border: 1.5pt solid #000000; }
+      .tldr-card h2, .tldr-q, .closing-quote p { color: #000000; }
+      .alert-box { background: #FFFFFF; color: #000000; border: 2.2pt solid #000000; }
+      figure, .info-card, .table-wrap, details { break-inside: avoid; }
+    }
+  .v2-art{width:100%;height:auto;display:block;border-radius:12px;font-family:"Noto Sans TC","Noto Sans CJK TC",sans-serif;}
+</style>
+</head>
+<body>
+  <header class="topbar" aria-label="頁首導覽與字體控制">
+    <div class="topbar-inner">
+      <a class="back-link" href="https://wyverner2005.github.io/clinic-notes/">← 返回山裡有光衛教文章</a>
+      <div class="font-controls" role="group" aria-label="調整文章字體大小">
+        <button type="button" class="font-btn" id="btn-dec" aria-label="縮小字體">A-</button>
+        <button type="button" class="font-btn" id="btn-inc" aria-label="放大字體">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <span class="brand-kicker">山裡有光 × 水里社區基督聯合診所｜心血管預防衛教</span>
+    <h1>膽固醇正常，心血管就安全了嗎？</h1>
+    <p class="subtitle">認識脂蛋白(a)：成人一生建議至少檢驗一次</p>
+    <div class="meta-row">
+      <span>撰文：陳則叡醫師（家庭醫學科）</span>
+      <span>閱讀時間：約 3 分鐘</span>
+      <span>醫學查核：2027-01-02</span>
+    </div>
+
+    <div class="action-bar">
+      <button type="button" class="btn-action btn-primary" id="btn-print">列印本頁（展開全部內容）</button>
+      <a class="btn-action btn-outline" href="lpa-a4-print.pdf" target="_blank" rel="noopener">下載 A4 黑白門診列印版 PDF</a>
+    </div>
+
+    <!-- Section 1: Scenario & 30-second Summary -->
+    <div class="scenario-box">
+      <span class="scenario-tag">常見門診情境（虛構範例）</span>
+      <p>40 多歲的林先生剛拿到公司健檢報告，壞膽固醇（<span class="nowrap">LDL-C</span>）是安心的綠字。但他心裡始終掛念一件事：爸爸 50 多歲時曾突然心肌梗塞。</p>
+      <p style="margin-bottom:0;">「醫師，我膽固醇沒超標，這樣就代表血管很安全嗎？」這正是許多有家族病史的民眾最容易忽略的盲點——<strong>脂蛋白(a)（Lipoprotein(a)，簡稱 <span class="nowrap">Lp(a)</span>）</strong>。</p>
+    </div>
+
+    <figure>
+      <svg class="v2-art" viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="晨光下看著健檢報告的林先生：LDL-C正常，但Lp(a)需另驗。">
+<defs><linearGradient id="hg" x2="0" y2="1"><stop stop-color="#fff9de"/><stop offset="1" stop-color="#dbe6ce"/></linearGradient></defs>
+<rect width="720" height="300" rx="20" fill="#faf7f0"/><rect x="34" y="26" width="275" height="192" rx="15" fill="url(#hg)" stroke="#c0cdb9" stroke-width="3"/><circle cx="229" cy="64" r="26" fill="#efd296"/><path d="M35 168Q103 69 173 163Q243 102 308 165V216H35Z" fill="#9bb597"/><path d="M35 194Q146 121 223 183T308 173V218H35Z" fill="#6d917d"/><path d="M169 27V218M35 121H308" stroke="#f9f4e9" stroke-width="5"/>
+<path d="M0 247Q350 210 720 240V300H0Z" fill="#c5a77e"/><path d="M356 238Q354 190 385 170L455 167Q490 183 511 237Z" fill="#54775f"/><ellipse cx="426" cy="119" rx="53" ry="57" fill="#e8c5a6"/><path d="M374 122Q356 75 397 63Q437 38 467 66Q489 78 480 116L461 92Q428 109 378 99Z" fill="#384b42"/><path d="M410 126H419M444 126H451M423 149Q435 153 444 147" stroke="#775f4e" stroke-width="3" stroke-linecap="round" fill="none"/>
+<g transform="translate(463 156) rotate(8)"><rect width="205" height="115" rx="8" fill="#fffdf8" stroke="#b3bda5" stroke-width="2"/><text x="16" y="30" font-size="18" font-weight="700" fill="#294a3c">健康檢查</text><text x="16" y="62" font-size="16" fill="#456c54">LDL-C　正常 ✓</text><text x="16" y="91" font-size="18" font-weight="700" fill="#7d5f29">Lp(a)　要另驗？</text></g><path d="M489 217Q514 202 531 212" stroke="#e6c5a7" stroke-width="16" stroke-linecap="round"/><rect x="56" y="230" width="69" height="40" rx="10" fill="#f2e5cb"/><path d="M125 240Q151 228 150 249Q150 260 125 260" fill="none" stroke="#f2e5cb" stroke-width="8"/>
+</svg>
+      <figcaption>健檢壞膽固醇正常固然是好消息，但若家族曾有早發性心血管疾病，建議進一步留意一般血脂報告未單獨列出的 Lp(a)。</figcaption>
+    </figure>
+
+    <section class="tldr-card" aria-labelledby="tldr-title">
+      <h2 id="tldr-title">30 秒先看重點</h2>
+      <ul class="tldr-list">
+        <li>
+          <span class="tldr-q">1. 誰應該留意？</span>
+          2026 ACC/AHA 指引建議，<strong>成人一生至少檢驗一次 <span class="nowrap">Lp(a)</span></strong>；若有早發性心血管病家族史、本人曾發生心血管事件或主動脈瓣鈣化／狹窄，更應主動與醫師討論。
+        </li>
+        <li>
+          <span class="tldr-q">2. 現在可以做什麼？</span>
+          一般健檢血脂項目通常不含 <span class="nowrap">Lp(a)</span>。若測出偏高，重點不是焦慮，而是與醫師合作，把<strong>整體心血管風險</strong>（<span class="nowrap">LDL-C</span>、血壓、血糖、戒菸與生活型態）管理得更紮實。
+        </li>
+        <li>
+          <span class="tldr-q">3. 什麼時候要立刻就醫？</span>
+          突然胸痛、嚴重呼吸困難或運動中昏厥，請<strong>立即撥打 119</strong>；原因不明的新發昏厥即使已清醒也應當日就醫；若近期活動耐力下降，也請儘速就醫評估。
+        </li>
+      </ul>
+    </section>
+
+    <!-- Section 2: Truck & Armored Vehicle Metaphor -->
+    <section aria-labelledby="sec-metaphor">
+      <h2 id="sec-metaphor">把血管想成道路：卡車與「加裝配件的戰車」</h2>
+      <p>如果把我們的動脈血管想像成一條雙向道路，大家熟悉的<strong>低密度脂蛋白（<span class="nowrap">LDL</span>，俗稱壞膽固醇）</strong>，就像在路上運送膽固醇的「卡車」。卡車過多時，本身就容易堆積並造成動脈粥狀硬化。</p>
+      <p>而 <strong><span class="nowrap">Lp(a)</span></strong> 是一顆以類 <span class="nowrap">LDL</span> 粒子為核心，外面多接了一段 <strong>載脂蛋白(a)（<span class="nowrap">apo(a)</span>）</strong>，並常攜帶<strong>氧化磷脂（<span class="nowrap">OxPL</span>）</strong>的特殊粒子——就像在卡車外加裝了刺狀配件的「戰車」。</p>
+      <p>需要特別釐清的是：這些配件<strong>並不是把血管物理「刺破」</strong>，也不是測到高就「保證一定發病」；而是讓它在血管壁<strong>可能滯留並促進發炎與斑塊堆積</strong>，長期下來增加心血管與主動脈瓣膜的負擔。</p>
+
+      <figure>
+        <svg class="v2-art" viewBox="0 0 720 258" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="道路上黃色 LDL 貨車與綠色 Lp(a) 加裝 apo(a) 及氧化磷脂配件戰車。不是刺穿血管。">
+<rect width="720" height="258" rx="20" fill="#faf7f0"/><path d="M0 100Q180 64 360 100T720 100V230H0Z" fill="#ecdbbc"/><rect x="0" y="112" width="720" height="103" fill="#858983"/><path d="M0 165H720" stroke="#f7edc8" stroke-width="4" stroke-dasharray="26 18"/>
+<g transform="translate(55 104)"><rect x="0" y="0" width="163" height="70" rx="6" fill="#dcb854"/><path d="M163 19H207L230 45V70H163Z" fill="#e9c771"/><path d="M176 25H202L214 45H176Z" fill="#e9eee6"/><circle cx="39" cy="75" r="15" fill="#303a36" stroke="#ddd2bd" stroke-width="4"/><circle cx="190" cy="75" r="15" fill="#303a36" stroke="#ddd2bd" stroke-width="4"/><text x="80" y="44" font-size="22" font-weight="700" text-anchor="middle" fill="#594a25">LDL</text></g>
+<g transform="translate(388 104)"><rect x="0" y="0" width="170" height="70" rx="6" fill="#547a60"/><path d="M170 19H211L235 45V70H170Z" fill="#6c9275"/><path d="M179 25H208L218 45H179Z" fill="#dce8da"/><path d="M3 0L19 -17 35 0 51 -17 67 0 83 -17 99 0 115 -17 131 0 147 -17 165 0" fill="#e8b949" stroke="#c79d3e" stroke-width="2"/><circle cx="37" cy="75" r="15" fill="#303a36" stroke="#ddd2bd" stroke-width="4"/><circle cx="196" cy="75" r="15" fill="#303a36" stroke="#ddd2bd" stroke-width="4"/><text x="87" y="42" font-size="22" font-weight="700" text-anchor="middle" fill="#fffdf8">Lp(a)</text></g>
+<text x="166" y="42" font-size="23" font-weight="700" text-anchor="middle" fill="#294a3c">載貨卡車</text><text x="510" y="42" font-size="23" font-weight="700" text-anchor="middle" fill="#294a3c">加裝配件的戰車</text><text x="510" y="71" font-size="16" text-anchor="middle" fill="#76592d">apo(a) ＋ 氧化磷脂（示意）</text><text x="360" y="245" font-size="17" text-anchor="middle" font-weight="700" fill="#294a3c">配件不是物理尖刺，不會刺破血管</text></svg>
+        <div class="svg-wrap" aria-hidden="true">
+          <svg viewBox="0 0 720 175" xmlns="http://www.w3.org/2000/svg" role="img">
+            <rect width="720" height="175" rx="12" fill="#FFFDF8"/>
+            <rect x="16" y="16" width="330" height="143" rx="12" fill="#F7F2E8" stroke="#D9D0BE"/>
+            <text x="34" y="48" font-size="18" font-weight="700" fill="#294A3C">LDL 粒子（一般卡車）</text>
+            <text x="34" y="78" font-size="15" fill="#1F2623">• 主要負責運送膽固醇</text>
+            <text x="34" y="106" font-size="15" fill="#1F2623">• 數量過高時，本身即有致動脈</text>
+            <text x="46" y="128" font-size="15" fill="#1F2623">硬化風險</text>
+
+            <rect x="374" y="16" width="330" height="143" rx="12" fill="#F9ECCD" stroke="#EEC475"/>
+            <text x="392" y="48" font-size="18" font-weight="700" fill="#294A3C">Lp(a) 粒子（加裝配件戰車）</text>
+            <text x="392" y="78" font-size="15" fill="#1F2623">• 類 LDL 核心 + apo(a) + 氧化磷脂</text>
+            <text x="392" y="106" font-size="15" fill="#1F2623">• 非刺破血管，而是可能滯留於血管</text>
+            <text x="404" y="128" font-size="15" fill="#1F2623">壁並促進發炎與斑塊累積</text>
+          </svg>
+        </div>
+        <figcaption>示意圖，非按比例。LDL 本身即具動脈硬化風險；Lp(a) 則因額外的 apo(a) 與氧化磷脂，可能滯留於血管壁並促進發炎反應。</figcaption>
+      </figure>
+    </section>
+
+    <!-- Section 3: Genetics & Stability -->
+    <section aria-labelledby="sec-genetics">
+      <h2 id="sec-genetics">為什麼飲食清淡、常運動，數值還是可能偏高？</h2>
+      <p>與容易受飲食和生活作息波動的 <span class="nowrap">LDL-C</span> 不同，血液中 <span class="nowrap">Lp(a)</span> 的濃度<strong>主要由基因遺傳決定</strong>，大多數人在成年後的數值相當穩定。</p>
+      <p>這意味著兩件事：第一，即使平常吃得很清淡、體重標準、有運動習慣，仍可能天生帶著較高的 <span class="nowrap">Lp(a)</span>；第二，單靠飲食控制或運動，對<strong>直接降低 <span class="nowrap">Lp(a)</span> 數值</strong>的作用有限，但健康生活仍能有效壓低整體心血管風險。</p>
+    </section>
+
+    <!-- Section 4: ASCVD & Aortic Stenosis -->
+    <section aria-labelledby="sec-risks">
+      <h2 id="sec-risks">Lp(a) 偏高與哪些健康風險有關？</h2>
+      <p>長期 <span class="nowrap">Lp(a)</span> 濃度偏高，是獨立於 <span class="nowrap">LDL-C</span> 之外的心血管風險增強因子，主要與兩大類疾病風險上升有關：</p>
+      <ul>
+        <li><strong>動脈粥狀硬化心血管疾病（<span class="nowrap">ASCVD</span>）</strong>：包含冠狀動脈心臟病、心肌梗塞、缺血性中風與周邊動脈疾病。</li>
+        <li><strong>鈣化性主動脈瓣狹窄</strong>：<span class="nowrap">Lp(a)</span> 攜帶的氧化磷脂與發炎反應，也可能促使心臟出口的「主動脈瓣膜」提早鈣化變硬、開口變窄，久了會讓心臟負荷加重。</li>
+      </ul>
+      <p>不過請放心，<strong>數值偏高代表「風險增加」，不等於一定會發病</strong>。及早知道，反而能幫我們提早把其他可控的風險壓下來。</p>
+    </section>
+
+    <!-- Section 5: Testing Once, Cascade Screening & Thresholds -->
+    <section aria-labelledby="sec-testing">
+      <h2 id="sec-testing">一生檢驗一次、數字怎麼看？家人也要注意嗎？</h2>
+      <p>因為成年後濃度相對穩定，2026 <span class="nowrap">ACC/AHA</span> 指引建議<strong>成人一生至少檢驗一次 <span class="nowrap">Lp(a)</span></strong>，通常不需要每年重複抽血（除非有特殊臨床狀況，如腎臟疾病變化或醫師評估需要追蹤）。2026 台灣共識尤其重視高風險族群。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>參考數值（依檢驗單位）</th>
+              <th>臨床判讀與意義</th>
+              <th>風險提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="nowrap">&lt; 30 mg/dL</span> 或 <span class="nowrap">&lt; 75 nmol/L</span></td>
+              <td>Lp(a) 相關風險較低，整體心血管風險仍須綜合評估。</td>
+              <td><span class="badge badge-green">Lp(a) 相關風險較低</span></td>
+            </tr>
+            <tr>
+              <td><span class="nowrap">30–未滿 50 mg/dL</span> 或 <span class="nowrap">75–未滿 125 nmol/L</span></td>
+              <td>灰色緩衝區，建議搭配家族史與其他風險因子綜合評估。</td>
+              <td><span class="badge badge-amber">留意追蹤</span></td>
+            </tr>
+            <tr>
+              <td><span class="nowrap">≥ 50 mg/dL</span> 或 <span class="nowrap">≥ 125 nmol/L</span></td>
+              <td>台灣共識與 <span class="nowrap">ACC/AHA</span> 定義之高風險門檻，應積極強化整體心血管風險管理。</td>
+              <td><span class="badge badge-red">風險增強</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="info-card">
+        <p style="margin-bottom:8px;"><strong>看報告必知 3 件事：</strong></p>
+        <ul style="margin-bottom:0;">
+          <li><strong>風險是連續性的</strong>：數值越高風險越傾向增加，並非跨過某個數字才突然有風險；且 <span class="nowrap">mg/dL</span> 與 <span class="nowrap">nmol/L</span> <strong>不可套用固定倍率直接換算</strong>。</li>
+          <li><strong>一般健檢通常不單列 <span class="nowrap">Lp(a)</span></strong>：例如台中榮總等醫療院所列有檢驗代碼 <span class="nowrap">12164B</span>，但這<strong>不等於常規健檢或健保一律給付</strong>；實際是否有提供檢驗、是否需自費或符合給付條件，請洽詢就診醫療院所。</li>
+          <li><strong>家族一等親討論（家族篩檢）</strong>：若您檢出 <span class="nowrap">Lp(a)</span> 顯著偏高，建議提醒父母、兄弟姊妹與成年子女，下次就醫或健檢時與醫師討論是否檢驗。未成年子女可由醫師依家族史個別評估。</li>
+        </ul>
+      </div>
+
+      <figure>
+        <svg class="v2-art" viewBox="0 0 720 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="跨世代家人一起散步，提醒家人與醫師討論篩檢。">
+<rect width="720" height="265" rx="20" fill="#faf7f0"/><circle cx="577" cy="54" r="35" fill="#efcd79"/><path d="M0 141Q109 52 239 148Q356 63 467 141Q583 56 720 151V236H0Z" fill="#cad9b8"/><path d="M0 177Q183 118 319 182Q500 130 720 173V265H0Z" fill="#91ab86"/><path d="M265 265Q305 190 435 164L505 165Q439 216 474 265Z" fill="#e5d4ad"/><g stroke-linecap="round" stroke-width="16" fill="none"><path d="M238 123L220 169L201 212M238 169L249 215" stroke="#5a7064"/><path d="M302 111L286 158L272 204M302 158L318 205" stroke="#576d58"/><path d="M386 96L368 156L353 207M386 156L401 210" stroke="#af8d57"/><path d="M463 137L451 182L440 219M463 182L479 221" stroke="#688a79"/></g><g fill="#e7c5a7"><circle cx="238" cy="103" r="23"/><circle cx="302" cy="91" r="25"/><circle cx="386" cy="75" r="24"/><circle cx="463" cy="119" r="20"/></g><g fill="#4d6154"><path d="M215 103Q211 76 242 78Q265 79 261 105Q240 83 215 103Z"/><path d="M277 93Q270 61 305 65Q329 64 329 96L311 82Z"/><path d="M362 77Q360 47 388 50Q414 52 409 80L396 68Z"/><path d="M443 119Q439 93 464 96Q487 100 482 120L469 108Z"/></g><g fill="none" stroke="#e7c5a7" stroke-width="11" stroke-linecap="round"><path d="M247 139L274 151L291 134"/><path d="M313 131L344 146L369 118"/><path d="M399 118L428 147L452 150"/></g><text x="40" y="43" font-size="22" fill="#294a3c" font-weight="700">一起守護心血管健康</text><text x="40" y="73" font-size="16" fill="#476551">提醒家人評估，也一起建立好習慣。</text></svg>
+        <figcaption>把家族病史轉化為守護全家人的行動：提醒一等親與醫師討論篩檢，並一起建立規律運動與均衡飲食的日常。</figcaption>
+      </figure>
+    </section>
+
+    <!-- Section 6: What You Can Do Now & Current Evidence -->
+    <section aria-labelledby="sec-treatment">
+      <h2 id="sec-treatment">如果測出來偏高，現在能做什麼？有特效藥嗎？</h2>
+      <p>目前<strong>尚未有專一針對降低 <span class="nowrap">Lp(a)</span>、且已獲核准證實能減少心血管事件的特效藥</strong>。但這不代表無計可施——臨床上最務實且證據最強的做法，是「<strong>擴大整體心血管風險管理</strong>」：</p>
+      <ul>
+        <li><strong>更積極管理 <span class="nowrap">LDL-C</span></strong>：依個人風險分層，由醫師評估使用 <strong>statin（史他汀類）</strong>或併用 <strong>ezetimibe</strong>，降低壞膽固醇並在適用族群中明確減少心肌梗塞與中風事件。</li>
+        <li><strong><span class="nowrap">PCSK9</span> 單株抗體</strong>：在符合現行適應症的族群中，除強效降低 <span class="nowrap">LDL-C</span> 外，也可適度降低 <span class="nowrap">Lp(a)</span>；但<strong>不可僅憑 <span class="nowrap">Lp(a)</span> 偏高就自行要求使用</strong>。</li>
+        <li><strong>全面控管其他危險因子</strong>：控制血壓與血糖、徹底戒菸、規律有氧與肌力運動、均衡飲食與維持理想體重。</li>
+        <li><strong>切勿自行用藥或停藥</strong>：不要因為 <span class="nowrap">Lp(a)</span> 高就自行購買或服用 <strong>aspirin（阿斯匹靈）</strong>或 <strong>niacin（菸鹼酸）</strong>，也切勿自行停用原本的降血脂藥物，任何調整都應與醫師討論。</li>
+      </ul>
+
+      <div class="info-card">
+        <p style="margin-bottom:8px;"><strong>關於最新降 <span class="nowrap">Lp(a)</span> 新藥研究，您需要知道的誠實真相：</strong></p>
+        <p style="margin-bottom:0;">許多人聽過正在研發中的專一性降 <span class="nowrap">Lp(a)</span> 新藥。然而 2026 年 11 月發表於《新英格蘭醫學雜誌》（<span class="nowrap">NEJM</span>）的 <strong>pelacarsen（<span class="nowrap">HORIZON</span> 試驗）</strong>正式結果顯示：雖然藥物讓 <span class="nowrap">Lp(a)</span> 數值大幅下降，但<strong>未證實能降低主要心血管事件風險</strong>。這再次提醒我們：<strong>「把檢驗數值降下來」不等於「已證明能減少心肌梗塞或中風」</strong>。其他試驗中藥物（如 <span class="nowrap">olpasiran</span>、<span class="nowrap">lepodisiran</span>、<span class="nowrap">muvalaplin</span>）目前仍依各自臨床試驗進度推進中，尚未核准為常規治療，也不能宣稱必定有效。</p>
+      </div>
+    </section>
+
+    <!-- Red Flags (ALWAYS VISIBLE IN MAIN BODY, NEVER HIDDEN) -->
+    <section class="alert-box" aria-labelledby="sec-redflags">
+      <h2 id="sec-redflags">出現這些警訊，請不要等待</h2>
+      <ul>
+        <li><strong>立即撥打 119</strong>：突然胸痛／胸口壓迫、嚴重呼吸困難、運動中昏厥，或昏厥伴胸痛、心悸、意識未完全恢復，立即求救，勿自行開車。</li>
+        <li><strong>當日儘速就醫</strong>：新發且原因不明的昏厥，即使已經清醒。</li>
+        <li><strong>儘速安排門診</strong>：近期活動耐力逐漸下降、走路或爬樓梯比以前容易喘。</li>
+      </ul>
+    </section>
+
+    <!-- Closing Quote -->
+    <div class="closing-quote">
+      <p>基因不能選擇，風險可以管理。<br />下次健檢問問醫師：我曾驗過 Lp(a) 嗎？</p>
+      <p class="sub-note">陳則叡醫師 撰文｜水里社區基督聯合診所｜山裡有光</p>
+    </div>
+
+    <!-- Deep Dive Collapsible (<details>) -->
+    <section aria-labelledby="sec-deepdive">
+      <h2 id="sec-deepdive">想深入了解：專業實證與常見問題</h2>
+
+      <details>
+        <summary>專業數據整理：HORIZON 試驗（NEJM 2026）與各指引門檻差異</summary>
+        <div class="details-body">
+          <h3>1. Pelacarsen HORIZON 試驗重點（NEJM, 2026-11-07）</h3>
+          <p>納入已存在心血管疾病且 <span class="nowrap">Lp(a) ≥ 70 mg/dL</span> 之族群，共 <strong>8,322 人</strong>納入分析，追蹤中位數 <strong>4.7 年</strong>。治療第 12 個月，Pelacarsen 組與安慰劑組的 <span class="nowrap">Lp(a)</span> 分別為 <strong>64.4 與 233.4 nmol/L</strong>；兩組主要心血管複合終點發生率分別為 <strong>12.3% 與 12.1%</strong>（<span class="nowrap">HR 1.02</span>，<span class="nowrap">95% CI 0.90–1.15</span>），未達統計學顯著差異。</p>
+
+          <figure>
+            <div class="svg-wrap">
+              <svg viewBox="0 0 700 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HORIZON 試驗 12 個月 Lp(a) 數值與 4.7 年主要心血管事件對照圖">
+                <rect width="700" height="265" rx="12" fill="#FFFDF8"/>
+                <text x="20" y="30" font-size="16" font-weight="700" fill="#294A3C">HORIZON 試驗（n = 8,322；追蹤 4.7 年）：數值大幅下降 ≠ 臨床事件減少</text>
+
+                <!-- Left panel: Lp(a) level -->
+                <rect x="20" y="48" width="315" height="196" rx="10" fill="#F7F2E8" stroke="#D9D0BE"/>
+                <text x="36" y="74" font-size="14" font-weight="700" fill="#294A3C">12 個月時 Lp(a) 濃度（nmol/L）</text>
+                <text x="36" y="106" font-size="13" fill="#525E58">對照組</text>
+                <rect x="36" y="114" width="240" height="26" rx="5" fill="#9AA8A1"/>
+                <text x="282" y="132" font-size="13" font-weight="700" fill="#1F2623">233.4</text>
+
+                <text x="36" y="168" font-size="13" fill="#525E58">Pelacarsen 組</text>
+                <rect x="36" y="176" width="66" height="26" rx="5" fill="#294A3C"/>
+                <text x="110" y="194" font-size="13" font-weight="700" fill="#294A3C">64.4</text>
+                <text x="36" y="228" font-size="12" fill="#525E58">生物標記數值顯著下降</text>
+
+                <!-- Right panel: Primary endpoint -->
+                <rect x="355" y="48" width="325" height="196" rx="10" fill="#F7F2E8" stroke="#D9D0BE"/>
+                <text x="371" y="74" font-size="14" font-weight="700" fill="#294A3C">主要心血管事件發生率（%）</text>
+                <text x="371" y="106" font-size="13" fill="#525E58">對照組</text>
+                <rect x="371" y="114" width="175" height="26" rx="5" fill="#9AA8A1"/>
+                <text x="554" y="132" font-size="13" font-weight="700" fill="#1F2623">12.1%</text>
+
+                <text x="371" y="168" font-size="13" fill="#525E58">Pelacarsen 組</text>
+                <rect x="371" y="176" width="178" height="26" rx="5" fill="#B84A39"/>
+                <text x="557" y="194" font-size="13" font-weight="700" fill="#7A2317">12.3%</text>
+                <text x="371" y="228" font-size="12" font-weight="700" fill="#7A2317">HR 1.02（95% CI 0.90–1.15），無顯著差異</text>
+              </svg>
+            </div>
+            <figcaption>依 NEJM 2026-11-07 發表之 HORIZON 試驗結果繪製（分母 n = 8,322，已存在 CVD 且 Lp(a) ≥ 70 mg/dL 族群）。</figcaption>
+          </figure>
+
+          <h3>2. 台灣、美國與歐洲指引切點註解</h3>
+          <p>2026 台灣共識與 2026 <span class="nowrap">ACC/AHA</span> 主要以 <strong><span class="nowrap">≥ 50 mg/dL</span> 或 <span class="nowrap">≥ 125 nmol/L</span></strong> 作為風險增強參考門檻；2025 <span class="nowrap">ESC/EAS</span> 亦提出 <strong>高於 50 mg/dL 或 105 nmol/L</strong>（不可固定換算）作為臨床風險評估參考點。因不同檢驗試劑與 <span class="nowrap">apo(a)</span> 分子量異質性影響，判讀時應以原報告單位為準，並理解風險為連續性上升。</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>常見問題：健檢抽血前需要為了 Lp(a) 空腹嗎？</summary>
+        <div class="details-body">
+          <p style="margin-bottom:0;">單獨檢驗 <span class="nowrap">Lp(a)</span> 通常不受進食影響；不過多數情況會與完整血脂（含三酸甘油酯）或血糖一起抽血，因此仍建議依醫療院所指示決定是否空腹。</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>常見問題：已經在吃 statin 降膽固醇，需要因為 Lp(a) 偏高停藥嗎？</summary>
+        <div class="details-body">
+          <p style="margin-bottom:0;"><strong>千萬不要自行停藥。</strong>雖然部分研究觀察到 statin 可能讓 <span class="nowrap">Lp(a)</span> 數值輕微變動，但 statin 降低 <span class="nowrap">LDL-C</span> 與減少心肌梗塞、中風的整體保護效益遠大於此。任何用藥調整都請先與主治醫師討論。</p>
+        </div>
+      </details>
+    </section>
+
+    <div class="action-bar" style="margin-top:26px;">
+      <button type="button" class="btn-action btn-primary" id="btn-print-bottom">列印本頁（展開全部內容）</button>
+      <a class="btn-action btn-outline" href="lpa-a4-print.pdf" target="_blank" rel="noopener">下載 A4 黑白門診列印版 PDF</a>
+    </div>
+
+    <footer>
+      <p><strong>撰文與醫療把關</strong>：陳則叡醫師（家庭醫學科）｜水里社區基督聯合診所（049 287-1999）｜山裡有光</p>
+      <p><strong>資料查核日期</strong>：2027-01-02</p>
+      <p><strong>主要參考資料</strong>：</p>
+      <ul>
+        <li>2026 台灣 Lp(a) 專家共識：<a href="https://pubmed.ncbi.nlm.nih.gov/41881723/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/41881723/</a></li>
+        <li>2026 ACC/AHA 血脂指引：<a href="https://doi.org/10.1016/j.jacc.2025.11.016" target="_blank" rel="noopener">https://doi.org/10.1016/j.jacc.2025.11.016</a></li>
+        <li>2025 ESC/EAS 血脂管理更新：<a href="https://doi.org/10.1093/eurheartj/ehaf190" target="_blank" rel="noopener">https://doi.org/10.1093/eurheartj/ehaf190</a></li>
+        <li>Pelacarsen HORIZON 試驗正式全文（NEJM, 2026-11-07）：<a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2610159" target="_blank" rel="noopener">https://www.nejm.org/doi/full/10.1056/NEJMoa2610159</a></li>
+        <li>台中榮總檢驗項目說明（代碼 12164B）：<a href="https://www.vghtc.gov.tw/News_ServiceItemContent/3065/2761" target="_blank" rel="noopener">https://www.vghtc.gov.tw/News_ServiceItemContent/3065/2761</a></li>
+      </ul>
+      <p style="margin-bottom:0;">一般衛教聲明：本文章僅供健康知識參考，無法取代個別醫療診斷與處方；實際檢驗項目、給付條件與治療計畫，請與您的家庭醫師或專科醫師討論。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "shanli_font_scale";
+      const MIN_SCALE = 0.9;
+      const MAX_SCALE = 1.3;
+      const STEP = 0.1;
+      let scale = 1;
+
+      function applyScale(val) {
+        scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Math.round(val * 10) / 10));
+        document.documentElement.style.setProperty("--font-scale", String(scale));
+        try { localStorage.setItem(STORAGE_KEY, String(scale)); } catch (e) {}
+      }
+
+      try {
+        const saved = parseFloat(localStorage.getItem(STORAGE_KEY));
+        if (!isNaN(saved)) applyScale(saved);
+      } catch (e) {}
+
+      document.getElementById("btn-dec").addEventListener("click", function () { applyScale(scale - STEP); });
+      document.getElementById("btn-inc").addEventListener("click", function () { applyScale(scale + STEP); });
+
+      function printExpanded() {
+        const detailsList = document.querySelectorAll("details");
+        const prevStates = Array.from(detailsList).map(d => d.open);
+        detailsList.forEach(d => { d.open = true; });
+        window.print();
+        setTimeout(() => {
+          detailsList.forEach((d, idx) => { d.open = prevStates[idx]; });
+        }, 300);
+      }
+      document.getElementById("btn-print").addEventListener("click", printExpanded);
+      document.getElementById("btn-print-bottom").addEventListener("click", printExpanded);
+    })();
+  </script>
+</body>
+</html>
