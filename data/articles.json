@@ -48,6 +48,38 @@
   ],
   "articles": [
     {
+      "slug": "lpa",
+      "url": "lpa.html",
+      "title": "膽固醇正常，心血管就安全了嗎？認識脂蛋白(a) Lp(a)",
+      "subtitle": "心血管預防衛教・成人一生建議至少檢驗一次",
+      "summary": "健檢壞膽固醇 LDL-C 正常，為什麼家族仍有人年輕心肌梗塞？認識脂蛋白(a) Lp(a) 的遺傳特性、檢驗門檻、家族篩檢與實證治療。",
+      "readingMinutes": 3,
+      "reviewedDate": "2027-01-02",
+      "updatedDate": "2027-01-02",
+      "cover": null,
+      "coverAlt": "",
+      "primaryCategory": "heart-kidney",
+      "tags": [
+        "Lp(a)",
+        "脂蛋白(a)",
+        "血脂",
+        "心血管預防",
+        "家族篩檢"
+      ],
+      "keywords": [
+        "Lp(a)",
+        "脂蛋白(a)",
+        "lipoprotein(a)",
+        "LDL-C",
+        "膽固醇",
+        "血脂",
+        "心肌梗塞",
+        "家族史",
+        "主動脈瓣狹窄"
+      ],
+      "printPdf": "lpa-a4-print.pdf"
+    },
+    {
       "slug": "dora-insomnia",
       "url": "dora-insomnia.html",
       "title": "明明很累，為什麼大腦還睡不著？認識雙重食慾素受體拮抗劑（DORA）",
