@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>膽固醇報告看懂了嗎？認識 ApoB 與載脂蛋白｜山裡有光</title>
+  <meta name="description" content="同樣的壞膽固醇（LDL-C）貨重，為什麼血管裡的卡車數量可能不同？家庭醫學科陳則叡醫師以道路運輸比喻，帶您看懂 TC、LDL-C、HDL-C、TG、non-HDL-C、ApoB、ApoA-I、ApoB-100/-48 與 apo(a) 的區別。" />
+  <meta property="og:title" content="膽固醇報告看懂了嗎？認識 ApoB 與載脂蛋白｜山裡有光" />
+  <meta property="og:description" content="一次看懂健檢血脂縮寫與載脂蛋白分工，了解什麼時候值得與醫師討論加驗 ApoB，並避免不必要的過度檢驗。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:image" content="assets/apo-cover.jpg" />
+  <style>
+    :root {
+      --bg: #F7F2E8;
+      --surface: #FFFDF8;
+      --surface-alt: #EFE8D8;
+      --surface-soft: #FBF7EE;
+      --primary: #294A3C;
+      --primary-dark: #1D352B;
+      --primary-soft: #E5EFE9;
+      --accent: #EEC475;
+      --accent-deep: #8A6218;
+      --accent-soft: #F9ECCD;
+      --terracotta: #C26B43;
+      --sage: #4D8266;
+      --text: #1F2623;
+      --muted: #525E58;
+      --border: #DDD3C0;
+      --shadow-sm: 0 2px 10px rgba(41, 74, 60, 0.05);
+      --shadow-md: 0 8px 26px rgba(41, 74, 60, 0.08);
+      --font-scale: 1;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: calc(18px * var(--font-scale));
+      line-height: 1.82;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    /* Sticky minimal top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(247, 242, 232, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+    }
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 4px 8px 4px 0;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .back-link:hover, .back-link:focus-visible { text-decoration: underline; }
+    .font-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .font-btn {
+      min-width: 44px;
+      min-height: 44px;
+      border: 1.5px solid var(--primary);
+      background: var(--surface);
+      color: var(--primary);
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      padding: 0 10px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .font-btn:hover, .font-btn:focus-visible {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 18px 56px;
+    }
+
+    /* Editorial Header */
+    .brand-kicker {
+      display: inline-block;
+      color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 700;
+      font-size: 0.84rem;
+      letter-spacing: 0.04em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: "Noto Serif TC", "Songti TC", Georgia, serif;
+      color: var(--primary);
+      font-size: calc(1.82rem * var(--font-scale));
+      line-height: 1.32;
+      margin: 0 0 10px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      font-size: calc(1.1rem * var(--font-scale));
+      color: var(--primary-dark);
+      font-weight: 700;
+      margin: 0 0 14px;
+      line-height: 1.55;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    /* Action buttons */
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 24px;
+    }
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid var(--primary);
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn-action:hover { opacity: 0.92; }
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--primary);
+    }
+
+    /* Scenario box */
+    .scenario-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--accent);
+      border-radius: 0 16px 16px 0;
+      padding: 18px 20px;
+      margin: 18px 0 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .scenario-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--accent-soft);
+      padding: 2px 11px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    /* 30-second summary */
+    .tldr-card {
+      background: var(--primary);
+      color: #F7F2E8;
+      border-radius: 18px;
+      padding: 22px 22px 20px;
+      margin: 26px 0 36px;
+      box-shadow: var(--shadow-md);
+    }
+    .tldr-card h2 {
+      color: var(--accent);
+      margin: 0 0 14px;
+      font-size: calc(1.24rem * var(--font-scale));
+      border: none;
+      padding: 0;
+    }
+    .tldr-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .tldr-list li {
+      background: rgba(255, 253, 248, 0.09);
+      border: 1px solid rgba(238, 196, 117, 0.22);
+      border-radius: 12px;
+      padding: 13px 15px;
+    }
+    .tldr-q {
+      display: block;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    /* Headings & Paragraphs */
+    section { margin-top: 40px; }
+    h2 {
+      font-family: "Noto Serif TC", "Songti TC", Georgia, serif;
+      color: var(--primary);
+      font-size: calc(1.38rem * var(--font-scale));
+      line-height: 1.38;
+      margin: 0 0 16px;
+      padding-left: 13px;
+      border-left: 5px solid var(--primary);
+    }
+    h3 {
+      color: var(--primary-dark);
+      font-size: calc(1.12rem * var(--font-scale));
+      margin: 24px 0 10px;
+      line-height: 1.45;
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 1.3em; }
+    li { margin-bottom: 8px; }
+    .nowrap { white-space: nowrap; }
+
+    /* High-craft Editorial Figures & Captions */
+    figure.editorial-fig {
+      margin: 24px 0 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    figure.editorial-fig picture,
+    figure.editorial-fig img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .fig-legend {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      padding: 14px 16px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+    }
+    .legend-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: calc(0.88rem * var(--font-scale));
+      line-height: 1.5;
+    }
+    .legend-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+    .dot-ldl { background: #E3B64C; }
+    .dot-hdl { background: #4D8266; }
+    .dot-vldl { background: #C26B43; }
+    .dot-lpa { background: #294A3C; box-shadow: 0 0 0 2px #EEC475 inset; }
+    .legend-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: calc(0.92rem * var(--font-scale));
+      margin-bottom: 2px;
+    }
+
+    /* Split comparison callout bar beneath discordance figure */
+    .split-caption {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+    }
+    .split-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: calc(0.9rem * var(--font-scale));
+      line-height: 1.55;
+    }
+    .split-pill.highlight {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+    .split-pill-title {
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 4px;
+      display: block;
+    }
+    figcaption {
+      padding: 13px 16px;
+      font-size: calc(0.86rem * var(--font-scale));
+      color: var(--muted);
+      background: var(--surface-alt);
+      line-height: 1.62;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 22px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: calc(0.93rem * var(--font-scale));
+    }
+    th, td {
+      text-align: left;
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.6;
+    }
+    th {
+      background: var(--surface-alt);
+      color: var(--primary);
+      font-weight: 800;
+    }
+    tr:last-child td { border-bottom: none; }
+    .lipid-name {
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+    }
+    .lipid-sub {
+      font-size: 0.84em;
+      color: var(--muted);
+      display: block;
+    }
+
+    /* Callouts */
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 18px 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-card.accent-tint {
+      background: var(--surface-soft);
+      border-color: var(--accent);
+    }
+
+    /* Related Article Cross-Link Card */
+    .crosslink-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--primary);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 26px 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .crosslink-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .crosslink-title {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: calc(1.12rem * var(--font-scale));
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0;
+      line-height: 1.4;
+    }
+    .crosslink-desc {
+      font-size: calc(0.92rem * var(--font-scale));
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.6;
+    }
+    .crosslink-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      margin-top: 4px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border-radius: 10px;
+    }
+    .crosslink-btn:hover, .crosslink-btn:focus-visible { opacity: 0.92; text-decoration: underline; }
+
+    /* Closing Banner */
+    .closing-quote {
+      background: var(--primary);
+      color: #F7F2E8;
+      border-radius: 18px;
+      padding: 26px 22px;
+      margin: 36px 0 28px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+    .closing-quote p {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: calc(1.24rem * var(--font-scale));
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 8px;
+      line-height: 1.55;
+    }
+    .closing-quote .sub-note {
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: #F7F2E8;
+      margin: 0;
+    }
+
+    /* Details / Accordion */
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--primary);
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "＋";
+      display: inline-block;
+      margin-right: 10px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    details[open] summary::before { content: "－"; }
+    .details-body {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      margin-top: 8px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 42px;
+      padding-top: 22px;
+      border-top: 2px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--primary); word-break: break-all; }
+
+    /* Mobile optimization */
+    @media (max-width: 640px) {
+      .container { padding: 18px 14px 48px; }
+      figure.editorial-fig {
+        margin: 20px -6px 24px;
+        border-radius: 14px;
+      }
+      .fig-legend,
+      .split-caption {
+        grid-template-columns: 1fr;
+      }
+      th, td { padding: 11px 10px; }
+    }
+
+    /* Print rules */
+    @media print {
+      .topbar, .action-bar, .crosslink-btn { display: none !important; }
+      body { background: #FFFFFF; color: #000000; font-size: 12.5pt; line-height: 1.5; }
+      .tldr-card, .closing-quote { background: #FFFFFF; color: #000000; border: 1.5pt solid #000000; box-shadow: none; }
+      .tldr-card h2, .tldr-q, .closing-quote p { color: #000000; }
+      figure.editorial-fig, .info-card, .table-wrap, .crosslink-card, details { break-inside: avoid; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar" aria-label="頁首導覽與字體控制">
+    <div class="topbar-inner">
+      <a class="back-link" href="https://wyverner2005.github.io/clinic-notes/">← 返回山裡有光衛教文章</a>
+      <div class="font-controls" role="group" aria-label="調整文章字體大小">
+        <button type="button" class="font-btn" id="btn-dec" aria-label="縮小字體">A-</button>
+        <button type="button" class="font-btn" id="btn-inc" aria-label="放大字體">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <span class="brand-kicker">山裡有光 × 水里社區基督聯合診所｜心血管預防衛教</span>
+    <h1>膽固醇報告看懂了嗎？認識 ApoB 與載脂蛋白</h1>
+    <p class="subtitle">同樣的貨重，為什麼卡車數不同？一次看懂健檢血脂縮寫與載脂蛋白分工</p>
+    <div class="meta-row">
+      <span>撰文：陳則叡醫師（家庭醫學科）</span>
+      <span>閱讀時間：約 4 分鐘</span>
+      <span>醫學查核：2027-01-02</span>
+    </div>
+
+    <div class="action-bar">
+      <button type="button" class="btn-action btn-primary" id="btn-print">列印本頁（展開全部內容）</button>
+      <a class="btn-action btn-outline" href="apolipoprotein-a4-print.pdf" target="_blank" rel="noopener">下載 A4 黑白門診列印版 PDF</a>
+    </div>
+
+    <!-- Opening Hook: Same cargo weight, different truck count -->
+    <div class="scenario-box">
+      <span class="scenario-tag">常見門診疑問（虛構範例）</span>
+      <p>50 歲出頭的陳先生拿著健檢報告問：「醫師，我的壞膽固醇（<span class="nowrap">LDL-C</span>）沒紅字，可是三酸甘油酯和血糖都有點高，這樣真的算安全嗎？網路上有人說要驗 <span class="nowrap">ApoB</span>，每個人都需要驗嗎？」</p>
+      <p style="margin-bottom:0;">想解開這個疑惑，最直覺的方法就是先看懂<strong>「載貨量」和「卡車數量」</strong>的差別。</p>
+    </div>
+
+    <figure class="editorial-fig">
+      <picture>
+        <source srcset="assets/lpa-v3-discordance.webp" type="image/webp" />
+        <img src="assets/lpa-v3-discordance.jpg" width="1600" height="900" decoding="async" alt="原創水彩對照圖：左右兩條道路上的總膽固醇貨量完全相同。左路只有兩輛滿載金球的大卡車、路況寬敞；右路則有五輛較小卡車分載相同總貨量，道路顯得更擁擠。" />
+      </picture>
+      <div class="split-caption" aria-label="載貨量與車輛數對照說明">
+        <div class="split-pill">
+          <span class="split-pill-title">左路：同樣的貨重，大車較少</span>
+          每台車載得滿，總貨量（<span class="nowrap">LDL-C</span>）一樣，但路上車輛較少；此示意情況下 <span class="nowrap">ApoB</span> 濃度可能較低。
+        </div>
+        <div class="split-pill highlight">
+          <span class="split-pill-title">右路：同樣的貨重，小車較多</span>
+          總貨量（<span class="nowrap">LDL-C</span>）一樣，但分成更多台小車；此示意情況下 <span class="nowrap">ApoB</span> 濃度可能較高，粒子接觸血管壁的機會也較多。
+        </div>
+      </div>
+      <figcaption>示意圖，非按比例。臨床抽血測得的 ApoB 是<strong>蛋白質質量濃度</strong>，用來<strong>間接估計</strong>可能致動脈粥狀硬化的脂蛋白粒子數，並非直接數粒子，也不限於 LDL。當三酸甘油酯偏高或有糖尿病時，LDL-C 與 ApoB 可能出現不一致。</figcaption>
+    </figure>
+
+    <!-- 30-second Summary -->
+    <section class="tldr-card" aria-labelledby="tldr-title">
+      <h2 id="tldr-title">30 秒先看重點</h2>
+      <ul class="tldr-list">
+        <li>
+          <span class="tldr-q">1. LDL-C 和 ApoB 差在哪？</span>
+          <strong><span class="nowrap">LDL-C</span></strong> 量的是 <span class="nowrap">LDL</span> 粒子內的膽固醇質量（像秤貨重）；<strong><span class="nowrap">ApoB</span></strong> 則是透過測載脂蛋白 B 的質量濃度，<strong>間接估計</strong>所有可能致動脈粥狀硬化的脂蛋白粒子數（像估計車數，不是直接計數）。
+        </li>
+        <li>
+          <span class="tldr-q">2. 健檢報告沒紅字就代表達標嗎？</span>
+          <strong>不一定。</strong>健檢參考區間不等同個人治療目標；而且 <strong><span class="nowrap">HDL-C</span> 不是越高越好</strong>，單純拉高 <span class="nowrap">HDL-C</span> 並不代表心血管事件會變少。
+        </li>
+        <li>
+          <span class="tldr-q">3. 每個人都要加驗全部載脂蛋白嗎？</span>
+          <strong>不需要。</strong><span class="nowrap">ApoB</span> 屬選擇性評估工具，在糖尿病、三酸甘油酯偏高或 <span class="nowrap">LDL-C</span> 與 <span class="nowrap">ApoB</span> 可能不一致時特別值得與醫師討論；<span class="nowrap">ApoA-I</span> 則不需例行檢驗或作為治療目標。
+        </li>
+      </ul>
+    </section>
+
+    <!-- Section 1: Complete Lipid Panel Road Metaphor -->
+    <section aria-labelledby="sec-lipid-panel">
+      <h2 id="sec-lipid-panel">血管運輸道路圖：一次看懂健檢常見血脂指標</h2>
+      <p>膽固醇與三酸甘油酯都屬油脂，無法直接溶於血液，必須包裝成「脂蛋白」才能在血管裡運輸。把動脈想像成一條<strong>運輸道路</strong>，每個健檢縮寫立刻就能對號入座：</p>
+
+      <figure class="editorial-fig">
+        <picture>
+          <source srcset="assets/lpa-v3-road-system.webp" type="image/webp" />
+          <img src="assets/lpa-v3-road-system.jpg" width="1600" height="900" decoding="async" alt="原創水彩比喻插畫：平滑完整的血管道路上行駛著四種脂蛋白車輛——載著金色膽固醇球的黃色 LDL 卡車、回收路邊膽固醇的綠色 HDL 回收車、載著能量包裹的橘色 VLDL 貨車，以及加裝金色刺狀配件的深森林綠 Lp(a) 裝甲車。" />
+        </picture>
+        <div class="fig-legend" aria-label="血管道路角色圖例">
+          <div class="legend-item">
+            <span class="legend-dot dot-ldl" aria-hidden="true"></span>
+            <div><strong>黃色貨車｜LDL</strong>運送膽固醇的主要貨車；過多時本身就會造成動脈硬化。</div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot dot-hdl" aria-hidden="true"></span>
+            <div><strong>綠色回收車｜HDL</strong>參與回收多餘膽固醇；但數值不是越高越好。</div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot dot-vldl" aria-hidden="true"></span>
+            <div><strong>橘色貨車｜VLDL 等</strong>主要運送能量貨物（三酸甘油酯 TG），也攜帶膽固醇。</div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot dot-lpa" aria-hidden="true"></span>
+            <div><strong>深綠裝甲車｜Lp(a)</strong>類 LDL 加裝 apo(a) 蛋白與氧化磷脂；主要由遺傳決定。</div>
+          </div>
+        </div>
+        <figcaption>示意圖，非按比例。道路上的不同脂蛋白車輛各有分工，看血脂報告時需要拆開判讀，不能只看單一總數。</figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:26%;">血脂項目</th>
+              <th style="width:24%;">道路運輸比喻</th>
+              <th>看懂報告的核心重點</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="lipid-name">TC / T-CHO</span><span class="lipid-sub">總膽固醇</span></td>
+              <td>路上所有車輛載的膽固醇總和</td>
+              <td>同時混了多種脂蛋白，<strong>不等於全體心血管風險</strong>，需拆開看各項數值。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">LDL-C</span><span class="lipid-sub">低密度脂蛋白膽固醇</span></td>
+              <td>LDL 卡車上「載了多少貨」</td>
+              <td>量的是 <span class="nowrap">LDL</span> 粒子內膽固醇的<strong>質量（不等於粒子數）</strong>；過高時是動脈硬化的主要推手。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">HDL-C</span><span class="lipid-sub">高密度脂蛋白膽固醇</span></td>
+              <td>回收車載運的膽固醇量</td>
+              <td><span class="nowrap">HDL</span> 參與膽固醇逆向運送與回收，但<strong>不是越高越好</strong>；臨床研究已顯示，單純拉高 <span class="nowrap">HDL-C</span> <strong>不等於降低心血管事件</strong>。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">TG</span><span class="lipid-sub">三酸甘油酯</span></td>
+              <td>儲備能量貨物</td>
+              <td>身體主要的能量儲存形式，與富含 <span class="nowrap">TG</span> 的脂蛋白（如 <span class="nowrap">VLDL</span> 貨車）有關，<strong>本身不是膽固醇</strong>；受飲食、酒精與血糖影響大。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">non-HDL-C</span><span class="lipid-sub">非高密度脂蛋白膽固醇</span></td>
+              <td>所有致硬化車輛載的總貨量</td>
+              <td>算式為 <strong>TC − HDL-C</strong>（不必多抽血），一次涵蓋 <span class="nowrap">LDL</span> 與 <span class="nowrap">VLDL</span> 殘粒等致粥樣脂蛋白攜帶的膽固醇。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">ApoB</span><span class="lipid-sub">載脂蛋白 B</span></td>
+              <td>估計可能傷血管的車輛數</td>
+              <td>測載脂蛋白 B 的<strong>質量濃度</strong>以<strong>間接估計</strong>致動脈粥狀硬化粒子數，<strong>非直接計數、不限 LDL</strong>；屬選擇性評估項目。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">ApoA-I</span><span class="lipid-sub">載脂蛋白 A-I</span></td>
+              <td>HDL 回收車的主要骨架</td>
+              <td>是 <span class="nowrap">HDL</span> 的主要結構蛋白，<strong>與 Lp(a) 上的 apo(a) 完全不同</strong>；目前<strong>不需例行檢驗，也不是治療目標</strong>。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">Lp(a)</span><span class="lipid-sub">脂蛋白(a)</span></td>
+              <td>加裝特殊配件的裝甲車</td>
+              <td>類 <span class="nowrap">LDL</span> 外接 <strong><span class="nowrap">apo(a)</span></strong> 並攜帶氧化磷脂，主要由基因決定；詳見文末專篇連結。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="info-card accent-tint">
+        <p style="margin-bottom:0;"><strong>重要觀念：正常報告不等同「個人治療目標」</strong><br />
+        檢驗單上的參考區間多半來自一般健康族群分布，並不代表適合您的控制目標。舉例來說，同樣是 <span class="nowrap">LDL-C 100 mg/dL</span>，對沒有慢性病史的年輕人，與對曾心肌梗塞或合併糖尿病的患者，臨床意義截然不同。血脂目標應由醫師依您的年齡、病史、血糖、血壓與整體風險個別設定，而不應套用單一死板數字。</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Apolipoproteins Explained (ApoB-100, ApoB-48, ApoA-I, apo(a)) -->
+    <section aria-labelledby="sec-apo-family">
+      <h2 id="sec-apo-family">載脂蛋白家族怎麼分？ApoB-100、ApoB-48、ApoA-I 與 apo(a)</h2>
+      <p>如果脂蛋白是行駛在血液中的運輸車，<strong>載脂蛋白（Apolipoprotein）</strong>就是嵌在車身上的「骨架與身分車牌」——負責穩定顆粒結構、引導去向，並決定肝臟受體能不能辨識回收。門診最常被混淆的四個名稱，差別其實很清楚：</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:24%;">載脂蛋白</th>
+              <th style="width:26%;">來源與所在車輛</th>
+              <th>生理角色與判讀重點</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="lipid-name">ApoB-100</span></td>
+              <td>肝臟製造；位於 <strong>VLDL、IDL、LDL、Lp(a)</strong></td>
+              <td>每顆上述脂蛋白<strong>各含 1 個 ApoB-100 分子</strong>。ApoB-100 協助 LDL 與肝臟 LDL 受體結合而被清除；富含三酸甘油酯的脂蛋白殘粒清除也仰賴 ApoE 等機制。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">ApoB-48</span></td>
+              <td>腸道製造；位於<strong>乳糜微粒及其殘粒</strong></td>
+              <td>長度約為 ApoB-100 的一半（不含 LDL 受體結合區），每顆乳糜微粒及其殘粒各含 1 個，協助運送飲食脂肪。<strong>完整乳糜微粒通常太大，不易進入動脈壁；較小的殘粒才具有致動脈粥樣硬化的潛力。</strong></td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">ApoA-I</span></td>
+              <td>肝臟與腸道製造；位於 <strong>HDL</strong></td>
+              <td>約佔 HDL 蛋白質七成，每顆 HDL 可攜帶多個 ApoA-I 分子，協助細胞排出多餘膽固醇並參與逆向運送。<strong>名稱與 apo(a) 很像，但兩者毫無關係</strong>；一般不需例行檢驗。</td>
+            </tr>
+            <tr>
+              <td><span class="lipid-name">apo(a)</span></td>
+              <td>肝臟製造；與 ApoB-100 鍵結形成 <strong>Lp(a)</strong></td>
+              <td>透過雙硫鍵接在類 LDL 的 ApoB-100 上，結構與纖溶酶原相似、分子大小因基因而異，並攜帶氧化磷脂（OxPL）。<strong>請勿將小寫括號的 apo(a) 誤認為 ApoA-I</strong>。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details>
+        <summary>進階閱讀：其他載脂蛋白（ApoC-II、ApoC-III、ApoE）在做什麼？</summary>
+        <div class="details-body">
+          <p style="margin-bottom:0;">除了上述四位主角，血液中還有協助調節脂質代謝的配角：<strong>ApoC-II</strong> 幫助啟動分解三酸甘油酯的酵素；<strong>ApoC-III</strong> 則會抑制三酸甘油酯分解與殘粒清除；<strong>ApoE</strong> 協助肝臟辨識並回收乳糜微粒殘粒與 VLDL 殘粒。這些項目主要用於特定遺傳性或罕見脂蛋白異常研究，<strong>並非一般健檢需要加驗的項目</strong>。</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- Section 3: When to Discuss ApoB & Avoiding Overtesting -->
+    <section aria-labelledby="sec-when-apob">
+      <h2 id="sec-when-apob">什麼時候需要跟醫師討論 ApoB？哪些情況不必急著驗？</h2>
+      <p>依 2026 <span class="nowrap">ACC/AHA</span> 血脂指引精神，常規血脂（加上免多抽血即可算出的 <span class="nowrap">non-HDL-C</span>）仍是第一步基礎評估；<strong><span class="nowrap">ApoB</span> 並非人人必驗，也沒有對所有民眾一體適用的單一死板切點</strong>，但在以下幾種情境中，與醫師討論加驗 <span class="nowrap">ApoB</span> 特別有參考價值：</p>
+      <ul>
+        <li><strong>三酸甘油酯偏高（例如 <span class="nowrap">&gt; 200 mg/dL</span>）</strong>：此時 <span class="nowrap">LDL</span> 顆粒常偏小且含膽固醇較少，單看 <span class="nowrap">LDL-C</span> 可能低估實際致粥樣粒子負擔。</li>
+        <li><strong>糖尿病或代謝症候群</strong>：這類族群較常出現「<span class="nowrap">LDL-C</span> 看似正常，但 <span class="nowrap">ApoB</span> 偏高」的不一致現象。</li>
+        <li><strong>已達 <span class="nowrap">LDL-C</span>／<span class="nowrap">non-HDL-C</span> 目標仍須評估殘餘風險</strong>：例如接受降血脂治療後 <span class="nowrap">LDL-C</span> 已低於 <span class="nowrap">70 mg/dL</span>，或醫師懷疑特定脂蛋白異常時，可輔助判斷是否仍有殘餘脂蛋白風險。</li>
+      </ul>
+
+      <div class="info-card">
+        <h3 style="margin-top:0;">不同血脂異常，日常與醫療管理重點不同</h3>
+        <ul style="margin-bottom:0;">
+          <li><strong><span class="nowrap">LDL-C</span>／<span class="nowrap">non-HDL-C</span> 偏高</strong>：依個人整體心血管風險設定目標，結合飲食調整與必要時的降血脂藥物。</li>
+          <li><strong><span class="nowrap">TG</span>（三酸甘油酯）偏高</strong>：優先檢視精製糖、含糖飲料、酒精、血糖控制與體重；若數值極高，須由醫師評估急性胰臟炎風險。</li>
+          <li><strong><span class="nowrap">HDL-C</span> 偏低</strong>：以規律運動、戒菸與改善代謝為主，不建議為了拉高 <span class="nowrap">HDL-C</span> 自行吃補品或藥物；也無需例行檢驗 <span class="nowrap">ApoA-I</span>。</li>
+          <li><strong><span class="nowrap">Lp(a)</span> 偏高</strong>：主要由遺傳決定，重點在積極管理其他可改善的心血管危險因子。</li>
+        </ul>
+      </div>
+
+      <!-- Cross-link card to Article 1 (lpa.html) -->
+      <div class="crosslink-card" aria-label="延伸閱讀：認識脂蛋白(a) Lp(a)">
+        <span class="crosslink-tag">延伸閱讀｜遺傳性隱藏風險</span>
+        <p class="crosslink-title">一般血脂與 ApoB 都看懂了，別忘了「一生建議至少驗一次」的 Lp(a)</p>
+        <p class="crosslink-desc">常規血脂即使沒有紅字，若天生帶著偏高的 Lp(a)，仍會額外推升心血管與主動脈瓣風險。一起了解何時該驗、門檻怎麼看與最新藥物實證。</p>
+        <a class="crosslink-btn" href="lpa.html">閱讀：膽固醇正常，心血管就安全了嗎？認識脂蛋白(a) Lp(a) →</a>
+      </div>
+    </section>
+
+    <!-- Questions for Doctor -->
+    <section aria-labelledby="sec-questions">
+      <h2 id="sec-questions">下次看健檢報告，帶這三個問題問醫師</h2>
+      <div class="info-card">
+        <ol style="margin:0; padding-left:1.3em;">
+          <li>依我的年齡與病史，我個人的 <span class="nowrap">LDL-C</span> 與 <span class="nowrap">non-HDL-C</span> 建議控制目標是多少？</li>
+          <li>我有糖尿病、代謝異常或三酸甘油酯偏高，需要進一步加驗 <span class="nowrap">ApoB</span> 嗎？</li>
+          <li>我這輩子曾經驗過 <span class="nowrap">Lp(a)</span> 嗎？</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Closing Quote -->
+    <div class="closing-quote">
+      <p>看懂貨重，也看懂車數。<br />不追單一紅字，與醫師一起算清自己的整體風險。</p>
+      <p class="sub-note">陳則叡醫師 撰文｜水里社區基督聯合診所｜山裡有光</p>
+    </div>
+
+    <!-- Deep Dive Collapsible (<details>) -->
+    <section aria-labelledby="sec-deepdive">
+      <h2 id="sec-deepdive">想深入了解：專業實證與常見問題</h2>
+
+      <details>
+        <summary>專業補充：為什麼說 ApoB 是「間接估計」粒子數，而非直接計數？</summary>
+        <div class="details-body">
+          <p>臨床實驗室常規測量的 <span class="nowrap">ApoB</span>（多採免疫比濁法或免疫散射法），測得的是血清中載脂蛋白 B 的<strong>質量濃度</strong>（常見單位為 <span class="nowrap">mg/dL</span> 或 <span class="nowrap">g/L</span>）。每顆 VLDL、IDL、LDL 與 Lp(a) 各含一個 ApoB-100 分子，乳糜微粒及其殘粒則含 ApoB-48。一般循環中的 ApoB 以 ApoB-100 為主，因此可作為致動脈粥樣硬化脂蛋白粒子負擔的<strong>間接估計指標，並非直接計數</strong>。</p>
+          <p style="margin-bottom:0;">2026 <span class="nowrap">ACC/AHA</span> 血脂指引指出，在達成 <span class="nowrap">LDL-C</span> 與 <span class="nowrap">non-HDL-C</span> 目標後，或於高三酸甘油酯（<span class="nowrap">&gt; 200 mg/dL</span>）、糖尿病、低達成 <span class="nowrap">LDL-C</span>（<span class="nowrap">&lt; 70 mg/dL</span>）時，檢驗 <span class="nowrap">ApoB</span> 可協助改善風險評估並辨識被常規血脂低估的殘餘風險。</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>常見問題：抽血看 non-HDL-C 或 ApoB，一定要空腹嗎？</summary>
+        <div class="details-body">
+          <p style="margin-bottom:0;">相較於三酸甘油酯（<span class="nowrap">TG</span>）容易受進食影響，<strong><span class="nowrap">non-HDL-C</span> 與 <span class="nowrap">ApoB</span> 受短期進食波動的幅度較小</strong>。不過健檢通常會同時檢驗空腹血糖與三酸甘油酯，因此仍請依抽血院所的預約指示決定是否空腹。</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>常見問題：我的 HDL-C 偏高或偏低，需要吃藥調整嗎？</summary>
+        <div class="details-body">
+          <p style="margin-bottom:0;">過去常把 <span class="nowrap">HDL-C</span> 簡稱為「好膽固醇」，但近年多項大型臨床試驗與 2025 <span class="nowrap">ESC/EAS</span>、2026 <span class="nowrap">ACC/AHA</span> 指引均明確指出：<strong>藥物刻意拉高 <span class="nowrap">HDL-C</span> 數值並未證實能降低心血管事件</strong>，且極高 <span class="nowrap">HDL-C</span> 也不等於絕對保護。若 <span class="nowrap">HDL-C</span> 偏低，改善運動、體重、血糖與戒菸，並同步把 <span class="nowrap">LDL-C</span> 與整體風險管好，才是最有實證效益的做法。</p>
+        </div>
+      </details>
+    </section>
+
+    <div class="action-bar" style="margin-top:26px;">
+      <button type="button" class="btn-action btn-primary" id="btn-print-bottom">列印本頁（展開全部內容）</button>
+      <a class="btn-action btn-outline" href="apolipoprotein-a4-print.pdf" target="_blank" rel="noopener">下載 A4 黑白門診列印版 PDF</a>
+      <a class="btn-action btn-outline" href="lpa.html">延伸閱讀：認識脂蛋白(a) Lp(a)</a>
+    </div>
+
+    <footer>
+      <p><strong>撰文與醫療把關</strong>：陳則叡醫師（家庭醫學科）｜水里社區基督聯合診所（049 287-1999）｜山裡有光</p>
+      <p><strong>資料查核日期</strong>：2027-01-02</p>
+      <p><strong>主要參考資料</strong>：</p>
+      <ul>
+        <li>2026 ACC/AHA 血脂指引重點摘要（Top Things to Know）：<a href="https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know" target="_blank" rel="noopener">https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know</a></li>
+        <li>2026 ACC/AHA 血脂指引全文（JACC）：<a href="https://doi.org/10.1016/j.jacc.2025.11.016" target="_blank" rel="noopener">https://doi.org/10.1016/j.jacc.2025.11.016</a></li>
+        <li>Endotext（Feingold KR）：<a href="https://www.ncbi.nlm.nih.gov/books/NBK305896/" target="_blank" rel="noopener">Introduction to Lipids and Lipoproteins（NBK305896）</a></li>
+        <li>2026 台灣 Lp(a) 專家共識：<a href="https://pubmed.ncbi.nlm.nih.gov/41881723/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/41881723/</a></li>
+        <li>2025 ESC/EAS 血脂管理更新：<a href="https://doi.org/10.1093/eurheartj/ehaf190" target="_blank" rel="noopener">https://doi.org/10.1093/eurheartj/ehaf190</a></li>
+        <li>EAS/EFLM 致動脈粥狀硬化脂蛋白檢測共識：<a href="https://eas-society.org/wp-content/uploads/2022/05/2018_Consensus-Quantifying-Atherogeneic-Lipoproteins.pdf" target="_blank" rel="noopener">https://eas-society.org/wp-content/uploads/2022/05/2018_Consensus-Quantifying-Atherogeneic-Lipoproteins.pdf</a></li>
+      </ul>
+      <p style="margin-bottom:0;">一般衛教聲明：本文章僅供健康知識參考，無法取代個別醫療診斷與處方；實際檢驗項目、給付條件與個人血脂目標，請與您的家庭醫師或專科醫師討論。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "shanli_font_scale";
+      const MIN_SCALE = 0.9;
+      const MAX_SCALE = 1.3;
+      const STEP = 0.1;
+      let scale = 1;
+
+      function applyScale(val) {
+        scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, Math.round(val * 10) / 10));
+        document.documentElement.style.setProperty("--font-scale", String(scale));
+        try { localStorage.setItem(STORAGE_KEY, String(scale)); } catch (e) {}
+      }
+
+      try {
+        const saved = parseFloat(localStorage.getItem(STORAGE_KEY));
+        if (!isNaN(saved)) applyScale(saved);
+      } catch (e) {}
+
+      document.getElementById("btn-dec").addEventListener("click", function () { applyScale(scale - STEP); });
+      document.getElementById("btn-inc").addEventListener("click", function () { applyScale(scale + STEP); });
+
+      function printExpanded() {
+        const detailsList = document.querySelectorAll("details");
+        const prevStates = Array.from(detailsList).map(d => d.open);
+        detailsList.forEach(d => { d.open = true; });
+        window.print();
+        setTimeout(() => {
+          detailsList.forEach((d, idx) => { d.open = prevStates[idx]; });
+        }, 300);
+      }
+      document.getElementById("btn-print").addEventListener("click", printExpanded);
+      document.getElementById("btn-print-bottom").addEventListener("click", printExpanded);
+    })();
+  </script>
+</body>
+</html>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>膽固醇正常，心血管就安全了嗎？從血脂報告認識脂蛋白(a) Lp(a)｜山裡有光</title>
-  <meta name="description" content="健檢膽固醇正常，心血管就安全了嗎？家庭醫學科陳則叡醫師以血管道路運輸比喻，一次看懂 TC、LDL-C、HDL-C、TG、non-HDL-C、ApoB、ApoA-I，並深入認識成人一生建議至少檢驗一次的脂蛋白(a)（Lp(a)）。" />
-  <meta property="og:title" content="膽固醇正常，心血管就安全了嗎？｜認識血脂報告與脂蛋白(a) Lp(a)" />
-  <meta property="og:description" content="看懂健檢血脂每個縮寫，了解「載貨量」與「車輛數」的差別，以及為什麼一般血脂正常仍建議一生至少驗一次 Lp(a)。" />
+  <title>膽固醇正常，心血管就安全了嗎？認識脂蛋白(a) Lp(a)｜山裡有光</title>
+  <meta name="description" content="健檢膽固醇正常，心血管就安全了嗎？家庭醫學科陳則叡醫師帶您認識由遺傳決定、成人一生建議至少檢驗一次的脂蛋白(a)（Lp(a)），並看懂風險門檻、用藥實證與安全警訊。" />
+  <meta property="og:title" content="膽固醇正常，心血管就安全了嗎？｜認識脂蛋白(a) Lp(a)" />
+  <meta property="og:description" content="一般健檢正常，為什麼仍建議一生至少驗一次 Lp(a)？一次了解遺傳風險、報告判讀、目前治療重點與急症分流。" />
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="zh_TW" />
   <meta property="og:image" content="assets/lpa-v3-cover.jpg" />
@@ -23,7 +23,6 @@
       --accent-deep: #8A6218;
       --accent-soft: #F9ECCD;
       --terracotta: #C26B43;
-      --terracotta-soft: #F8EAE2;
       --sage: #4D8266;
       --alert-bg: #FDF1EE;
       --alert-border: #B84A39;
@@ -145,7 +144,7 @@
       margin-bottom: 18px;
     }
 
-    /* Action buttons (non-sticky) */
+    /* Action buttons */
     .action-bar {
       display: flex;
       flex-wrap: wrap;
@@ -306,35 +305,6 @@
       font-size: calc(0.92rem * var(--font-scale));
       margin-bottom: 2px;
     }
-
-    /* Split comparison callout bar beneath discordance figure */
-    .split-caption {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      padding: 14px 16px;
-      background: var(--surface-soft);
-      border-top: 1px solid var(--border);
-    }
-    .split-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: calc(0.9rem * var(--font-scale));
-      line-height: 1.55;
-    }
-    .split-pill.highlight {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-    }
-    .split-pill-title {
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 4px;
-      display: block;
-    }
-
     figcaption {
       padding: 13px 16px;
       font-size: calc(0.86rem * var(--font-scale));
@@ -344,7 +314,59 @@
       border-top: 1px solid var(--border);
     }
 
-    /* Lipid Panel Guide Table */
+    /* Related Article Cross-Link Card */
+    .crosslink-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--primary);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 24px 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .crosslink-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .crosslink-title {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: calc(1.12rem * var(--font-scale));
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0;
+      line-height: 1.4;
+    }
+    .crosslink-desc {
+      font-size: calc(0.92rem * var(--font-scale));
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.6;
+    }
+    .crosslink-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      margin-top: 4px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border-radius: 10px;
+    }
+    .crosslink-btn:hover, .crosslink-btn:focus-visible { opacity: 0.92; text-decoration: underline; }
+
+    /* Threshold Table */
     .table-wrap {
       width: 100%;
       overflow-x: auto;
@@ -372,16 +394,6 @@
       font-weight: 800;
     }
     tr:last-child td { border-bottom: none; }
-    .lipid-name {
-      font-weight: 800;
-      color: var(--primary);
-      display: block;
-    }
-    .lipid-sub {
-      font-size: 0.84em;
-      color: var(--muted);
-      display: block;
-    }
 
     .badge {
       display: inline-block;
@@ -533,7 +545,7 @@
     }
     footer a { color: var(--primary); word-break: break-all; }
 
-    /* Mobile optimization: full-bleed generous visual clarity, zero horizontal overflow */
+    /* Mobile optimization */
     @media (max-width: 640px) {
       .container { padding: 18px 14px 48px; }
       figure.editorial-fig {
@@ -541,7 +553,6 @@
         border-radius: 14px;
       }
       .fig-legend,
-      .split-caption,
       .horizon-grid {
         grid-template-columns: 1fr;
       }
@@ -550,12 +561,12 @@
 
     /* Print rules */
     @media print {
-      .topbar, .action-bar { display: none !important; }
+      .topbar, .action-bar, .crosslink-btn { display: none !important; }
       body { background: #FFFFFF; color: #000000; font-size: 12.5pt; line-height: 1.5; }
       .tldr-card, .closing-quote { background: #FFFFFF; color: #000000; border: 1.5pt solid #000000; box-shadow: none; }
       .tldr-card h2, .tldr-q, .closing-quote p { color: #000000; }
       .alert-box { background: #FFFFFF; color: #000000; border: 2.2pt solid #000000; }
-      figure.editorial-fig, .info-card, .table-wrap, details { break-inside: avoid; box-shadow: none; }
+      figure.editorial-fig, .info-card, .table-wrap, .crosslink-card, details { break-inside: avoid; box-shadow: none; }
     }
   </style>
 </head>
@@ -573,10 +584,10 @@
   <main class="container">
     <span class="brand-kicker">山裡有光 × 水里社區基督聯合診所｜心血管預防衛教</span>
     <h1>膽固醇正常，心血管就安全了嗎？</h1>
-    <p class="subtitle">先看懂健檢血脂報告，再認識一生建議至少檢驗一次的脂蛋白(a)（<span class="nowrap">Lp(a)</span>）</p>
+    <p class="subtitle">認識由遺傳決定、一生建議至少檢驗一次的脂蛋白(a)（<span class="nowrap">Lp(a)</span>）</p>
     <div class="meta-row">
       <span>撰文：陳則叡醫師（家庭醫學科）</span>
-      <span>閱讀時間：約 4 分鐘</span>
+      <span>閱讀時間：約 3 分鐘</span>
       <span>醫學查核：2027-01-02</span>
     </div>
 
@@ -589,15 +600,15 @@
     <div class="scenario-box">
       <span class="scenario-tag">常見門診情境（虛構範例）</span>
       <p>40 多歲的林小姐剛拿到公司健檢報告，總膽固醇與壞膽固醇（<span class="nowrap">LDL-C</span>）都是安心的正常值。但她心裡始終掛念一件事：爸爸 50 多歲時曾突然心肌梗塞。</p>
-      <p style="margin-bottom:0;">「醫師，我的膽固醇沒紅字，這樣就代表血管很安全嗎？」想回答這個問題，得先看懂血脂報告上每個縮寫代表什麼，更要認識一位一般健檢通常不會單獨列出的隱藏角色——<strong>脂蛋白(a)（Lipoprotein(a)，簡稱 <span class="nowrap">Lp(a)</span>）</strong>。</p>
+      <p style="margin-bottom:0;">「醫師，我的膽固醇沒紅字，這樣就代表血管很安全嗎？」門診中非常多人問過這句話。其實除了常規血脂外，還有一位一般健檢通常不會單獨列出的隱藏角色——<strong>脂蛋白(a)（Lipoprotein(a)，簡稱 <span class="nowrap">Lp(a)</span>）</strong>。</p>
     </div>
 
     <figure class="editorial-fig">
       <picture>
         <source srcset="assets/lpa-v3-hero.webp" type="image/webp" />
-        <img src="assets/lpa-v3-hero.jpg" width="1600" height="900" alt="原創水彩插畫：清晨自然暖光灑進窗邊木桌，40 多歲台灣上班族平靜檢視手邊的紙本健檢報告，旁有陶瓷茶杯與綠葉盆栽。" />
+        <img src="assets/lpa-v3-hero.jpg" width="1600" height="900" decoding="async" alt="原創水彩插畫：清晨自然暖光灑進窗邊木桌，40 多歲台灣上班族平靜檢視手邊的紙本健檢報告，旁有陶瓷茶杯與綠葉盆栽。" />
       </picture>
-      <figcaption>健檢報告沒有紅字固然令人安心，但若家族曾有早發性心血管疾病，看懂完整血脂架構並了解一般健檢未單獨列出的 Lp(a)，能讓預防更到位。</figcaption>
+      <figcaption>健檢沒有紅字固然令人安心，但若家族曾有早發性心血管疾病，認識一般健檢未單獨列出的 Lp(a)，能讓心血管預防更完整。</figcaption>
     </figure>
 
     <!-- 30-second Summary -->
@@ -605,8 +616,8 @@
       <h2 id="tldr-title">30 秒先看重點</h2>
       <ul class="tldr-list">
         <li>
-          <span class="tldr-q">1. 血脂報告怎麼看才不漏接？</span>
-          血脂數字可幫忙了解<strong>載貨量</strong>（總膽固醇、<span class="nowrap">LDL-C</span>、<span class="nowrap">non-HDL-C</span>），以及用載脂蛋白 B 質量濃度估計<strong>有致動脈粥狀硬化潛力的車輛數</strong>（<span class="nowrap">ApoB</span>）。即使一般血脂正常，2026 <span class="nowrap">ACC/AHA</span> 指引仍建議<strong>成人一生至少檢驗一次 <span class="nowrap">Lp(a)</span></strong>；2026 台灣共識尤其重視高風險族群。
+          <span class="tldr-q">1. 什麼是 Lp(a)？誰需要驗？</span>
+          <span class="nowrap">Lp(a)</span> 是一種主要由<strong>基因遺傳</strong>決定的血脂顆粒，一般健檢常規血脂通常不會單獨列出。2026 <span class="nowrap">ACC/AHA</span> 指引建議<strong>成人一生至少檢驗一次</strong>；2026 台灣共識尤其重視高風險族群的辨識與篩檢。
         </li>
         <li>
           <span class="tldr-q">2. 如果測出 Lp(a) 偏高怎麼辦？</span>
@@ -619,10 +630,10 @@
       </ul>
     </section>
 
-    <!-- Section 2: Complete Lipid Panel Road Metaphor -->
-    <section aria-labelledby="sec-lipid-guide">
-      <h2 id="sec-lipid-guide">把血管想成運輸道路：3 分鐘看懂健檢血脂報告</h2>
-      <p>健檢報告上一排英文縮寫常讓人眼花撩亂。其實只要把動脈想像成一條<strong>運輸道路</strong>，膽固醇與三酸甘油酯是「貨物」，脂蛋白則是負責運送的「各種車輛」，每個項目立刻就能對號入座。</p>
+    <!-- Section 2: Concise Road Metaphor for Lp(a) -->
+    <section aria-labelledby="sec-what-is-lpa">
+      <h2 id="sec-what-is-lpa">什麼是 Lp(a)？用「血管道路」一眼看懂</h2>
+      <p>把動脈想像成一條運輸道路：常見的 <strong><span class="nowrap">LDL</span></strong> 像運送膽固醇的黃色貨車，過多時本身就會造成動脈硬化；<strong><span class="nowrap">HDL</span></strong> 參與回收多餘膽固醇，但不是數值越高越好；<strong><span class="nowrap">VLDL</span></strong> 則主要運送三酸甘油酯能量貨物。而 <strong><span class="nowrap">Lp(a)</span></strong> 就像一台類 <span class="nowrap">LDL</span> 卡車，車身外額外加裝了名為 <strong><span class="nowrap">apo(a)</span></strong> 的特殊蛋白配件並攜帶<strong>氧化磷脂（<span class="nowrap">OxPL</span>）</strong>——它<strong>並不是物理上刺破血管，也不是測高就保證發病</strong>，而是較容易滯留在血管壁，額外促進發炎與斑塊堆積。</p>
 
       <figure class="editorial-fig">
         <picture>
@@ -640,118 +651,25 @@
           </div>
           <div class="legend-item">
             <span class="legend-dot dot-vldl" aria-hidden="true"></span>
-            <div><strong>橘色貨車｜VLDL 等</strong>主要運送能量貨物（三酸甘油酯 TG），也攜帶膽固醇；TG 本身不是膽固醇。</div>
+            <div><strong>橘色貨車｜VLDL</strong>主要運送三酸甘油酯能量貨物，也攜帶膽固醇。</div>
           </div>
           <div class="legend-item">
             <span class="legend-dot dot-lpa" aria-hidden="true"></span>
             <div><strong>深綠裝甲車｜Lp(a)</strong>類 LDL 加裝 apo(a) 與氧化磷脂；不會刺破血管，但可能滯留促發炎。</div>
           </div>
         </div>
-        <figcaption>示意圖，非按比例。各種脂蛋白車輛在血管道路上各有分工；Lp(a) 的刺狀配件不是物理刺破血管，也不是測高就保證發病，而是可能滯留於血管壁並促進發炎與斑塊堆積。</figcaption>
+        <figcaption>示意圖，非按比例。一般健檢血脂即使正常，若天生帶著高濃度 Lp(a)，仍會在看不見的地方額外增加心血管與瓣膜風險。</figcaption>
       </figure>
 
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th style="width:27%;">血脂項目</th>
-              <th style="width:25%;">道路運輸比喻</th>
-              <th>看懂報告的核心重點</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="lipid-name">TC / T-CHO</span><span class="lipid-sub">總膽固醇</span></td>
-              <td>路上所有車輛載的膽固醇總和</td>
-              <td>代表血中總膽固醇含量，同時混了不同種類的脂蛋白，<strong>不等於全體心血管風險</strong>，需拆開細看。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">LDL-C</span><span class="lipid-sub">低密度脂蛋白膽固醇</span></td>
-              <td>LDL 卡車上「載了多少貨」</td>
-              <td>量的是 LDL 粒子內膽固醇的<strong>質量（不等於粒子數）</strong>；過多時本身就是動脈粥狀硬化的主要推手。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">HDL-C</span><span class="lipid-sub">高密度脂蛋白膽固醇</span></td>
-              <td>回收車載運的膽固醇量</td>
-              <td>HDL 參與將多餘膽固醇帶回肝臟回收，但<strong>不是 HDL-C 越高越好</strong>；臨床研究已證實，單純拉高 HDL-C 數值<strong>不等於降低心血管事件</strong>。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">TG</span><span class="lipid-sub">三酸甘油酯</span></td>
-              <td>儲備能量貨物</td>
-              <td>身體主要的能量儲存形式，與富含 TG 的脂蛋白（如 VLDL 貨車）有關，<strong>本身不是膽固醇</strong>；飲食與血糖影響大。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">non-HDL-C</span><span class="lipid-sub">非高密度脂蛋白膽固醇</span></td>
-              <td>所有致硬化車輛載的總貨量</td>
-              <td>算式為 <strong>TC − HDL-C</strong>（不必多抽血），一次涵蓋 LDL 與 VLDL 殘餘粒子等所有致粥樣脂蛋白攜帶的膽固醇。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">ApoB</span><span class="lipid-sub">載脂蛋白 B</span></td>
-              <td>估計可能傷血管的車輛數</td>
-              <td>測量載脂蛋白 B 的<strong>質量濃度</strong>，用來估計可能促進動脈粥狀硬化的脂蛋白粒子數；不是直接計數，也不限於 LDL。糖尿病、高 TG、代謝症候群或已達標仍需評估風險時，可由醫師選擇性加驗。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">ApoA-I</span><span class="lipid-sub">載脂蛋白 A-I</span></td>
-              <td>HDL 回收車的主要車身骨架</td>
-              <td>是 HDL 的主要結構蛋白，<strong>與 Lp(a) 上的 apo(a) 完全不同</strong>（名稱相近常被混淆）；目前<strong>不要把 ApoA-I 當成需例行檢驗項目或治療目標</strong>。</td>
-            </tr>
-            <tr>
-              <td><span class="lipid-name">Lp(a)</span><span class="lipid-sub">脂蛋白(a)</span></td>
-              <td>加裝刺狀配件的裝甲戰車</td>
-              <td>類 LDL 核心外接上 <strong>apo(a)</strong> 並攜帶<strong>氧化磷脂（OxPL）</strong>；<strong>非物理刺破、非保證發病</strong>，而是可能滯留血管壁並促發炎。</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="font-size:0.9rem; color:var(--muted);">※ 健檢報告沒有紅字，不代表已達到適合自己的治療目標。例如同樣 LDL-C 100 mg/dL，未曾有心血管疾病的人與曾心肌梗塞者，適合的控制目標可能不同。請由醫師依年齡、病史、血糖、腎功能與整體風險個別評估。</p>
-    </section>
-
-    <section aria-labelledby="sec-apolipoprotein">
-      <h2 id="sec-apolipoprotein">認識載脂蛋白（Apolipoprotein）：車輛的身分標誌與功能配件</h2>
-      <p>膽固醇與三酸甘油酯不易溶於水，需組成脂蛋白才能在血液中運輸。載脂蛋白就像車輛的骨架及辨識標誌，也參與貨物運送、代謝與回收。</p>
-      <div class="info-card">
-        <ul style="margin-bottom:0;">
-          <li><strong>ApoA-I｜回收車的主要蛋白：</strong>HDL 的主要結構蛋白，協助細胞排出多餘膽固醇並參與回收。</li>
-          <li><strong>ApoB｜估計車輛數量：</strong>VLDL、IDL、LDL、Lp(a) 每顆各含一個 ApoB-100；腸道來源的乳糜微粒與其殘粒則含 ApoB-48。臨床抽血測的是 ApoB 質量濃度，藉此估計致動脈粥狀硬化的粒子數，不等於直接數粒子或只數 LDL。</li>
-          <li><strong>apo(a)｜Lp(a) 的特殊配件：</strong>與 ApoB-100 相連，構成 Lp(a) 的特有結構，名稱相似但和 ApoA-I 完全不同。</li>
-        </ul>
-      </div>
-      <details><summary>進階閱讀：其他載脂蛋白也有分工</summary><div class="details-body">
-        <p style="margin-bottom:0;"><strong>ApoC-II</strong> 協助三酸甘油酯分解；<strong>ApoC-III</strong> 抑制其分解與清除；<strong>ApoE</strong> 協助肝臟辨識並回收脂蛋白殘粒。它們不是一般健檢都要加驗的項目。</p>
-      </div></details>
-    </section>
-
-    <!-- Section 3: Discordance (Same LDL-C, Different ApoB) -> Why still test Lp(a) -->
-    <section aria-labelledby="sec-discordance">
-      <h2 id="sec-discordance">同樣的 LDL-C，為什麼「卡車數量」會不同？</h2>
-      <p>許多人困惑：「既然已經測了 <span class="nowrap">LDL-C</span>，為什麼有時醫師還會提到 <span class="nowrap">ApoB</span>？」關鍵在於 <strong><span class="nowrap">LDL-C</span> 像「秤貨重」，<span class="nowrap">ApoB</span> 則是透過蛋白質質量濃度「估計車數」</strong>，不限於 LDL 粒子。</p>
-      <p>在三酸甘油酯偏高、糖尿病或代謝症候群族群中，LDL 粒子常變得較小顆、每台車載的膽固醇較少。此時即使總載貨量（<span class="nowrap">LDL-C</span>）看起來正常，ApoB 濃度卻可能偏高，反映路上可能致動脈粥狀硬化的車輛偏多，讓粒子有更多機會進出並停留在血管壁。</p>
-
-      <figure class="editorial-fig">
-        <picture>
-          <source srcset="assets/lpa-v3-discordance.webp" type="image/webp" />
-          <img src="assets/lpa-v3-discordance.jpg" width="1600" height="900" decoding="async" alt="原創水彩對照圖：左右兩條道路總膽固醇貨量相同。左路只有兩輛滿載金球的大卡車、路況寬敞；右路則有五輛較小卡車分載相同總貨量，道路顯得更擁擠。" />
-        </picture>
-        <div class="split-caption" aria-label="載貨量與車輛數對照說明">
-          <div class="split-pill">
-            <span class="split-pill-title">左圖：載貨量相同，大車較少</span>
-            每台車載得滿，總貨量（LDL-C）一樣，但路上車輛較少；此示意情況下 ApoB 可能較低。
-          </div>
-          <div class="split-pill highlight">
-            <span class="split-pill-title">右圖：載貨量相同，小車較多</span>
-            總貨量（LDL-C）一樣，但分成更多台小車；此示意情況下 ApoB 可能較高，粒子與血管壁接觸的機會增加。
-          </div>
-        </div>
-        <figcaption>示意圖，非按比例；ApoB 質量濃度用來估計致粥樣硬化脂蛋白粒子數，並非直接計數。當三酸甘油酯偏高、糖尿病或心腎代謝異常時，LDL-C 與 ApoB 可能出現不一致，醫師可依個人狀況評估是否加看 non-HDL-C 或 ApoB。</figcaption>
-      </figure>
-
-      <div class="info-card accent-tint">
-        <p style="margin-bottom:0;"><strong>那如果一般血脂（連同 LDL-C、TG）都正常，為什麼仍要另驗 <span class="nowrap">Lp(a)</span>？</strong><br />
-        因為常規健檢的血脂套餐通常不會單獨把 <span class="nowrap">Lp(a)</span> 列出來。就算路上一般貨車數量正常，若天生帶著高濃度的「加裝配件戰車」<span class="nowrap">Lp(a)</span>，仍會在看不見的地方額外推升心血管與主動脈瓣膜風險。</p>
+      <div class="crosslink-card" aria-label="延伸閱讀：認識 ApoB 與載脂蛋白">
+        <span class="crosslink-tag">延伸閱讀｜血脂報告全導覽</span>
+        <p class="crosslink-title">想一次看懂健檢上的 TC、TG、non-HDL-C、ApoB 與載脂蛋白？</p>
+        <p class="crosslink-desc">想知道「同樣的 LDL-C 貨重，為什麼卡車數量（ApoB）卻不同」，以及 ApoA-I 和 apo(a) 怎麼分？請看另一篇專文介紹。</p>
+        <a class="crosslink-btn" href="apolipoprotein.html">閱讀：膽固醇報告看懂了嗎？認識 ApoB 與載脂蛋白 →</a>
       </div>
     </section>
 
-    <!-- Section 4: Genetics & Risks of Lp(a) -->
+    <!-- Section 3: Genetics & Risks of Lp(a) -->
     <section aria-labelledby="sec-genetics">
       <h2 id="sec-genetics">為什麼飲食清淡、常運動，Lp(a) 還是可能偏高？</h2>
       <p>與容易受飲食、體重與作息波動的 <span class="nowrap">LDL-C</span> 或三酸甘油酯不同，血液中 <span class="nowrap">Lp(a)</span> 的濃度<strong>主要由基因遺傳決定</strong>，大多數人成年後數值相當穩定。</p>
@@ -765,10 +683,10 @@
       <p>請記住：<strong>數值偏高代表「風險增加」，不等於保證發病</strong>；反過來說，<strong><span class="nowrap">Lp(a)</span> 偏低也不代表整體心血管就低風險</strong>，血壓、血糖、吸菸與其他血脂仍須一併評估。</p>
     </section>
 
-    <!-- Section 5: Testing Once, Thresholds & Family Action -->
+    <!-- Section 4: Testing Once, Thresholds & Family Action -->
     <section aria-labelledby="sec-testing">
       <h2 id="sec-testing">一生建議至少驗一次：報告數字怎麼看？家人也要注意嗎？</h2>
-      <p>因為成年後濃度相對穩定，2026 <span class="nowrap">ACC/AHA</span> 血脂指引建議<strong>成人一生至少檢驗一次 <span class="nowrap">Lp(a)</span></strong>，一般不需每年重驗（特殊臨床狀況如腎臟病變化除外）；2026 台灣 Lp(a) 共識尤其重視高風險族群的辨識與篩檢。</p>
+      <p>因為成年後濃度相對穩定，2026 <span class="nowrap">ACC/AHA</span> 血脂指引建議<strong>成人一生至少檢驗一次 <span class="nowrap">Lp(a)</span></strong>，一般不需每年重驗（特殊臨床狀況如腎臟病變化除外）；2026 台灣 <span class="nowrap">Lp(a)</span> 共識尤其重視高風險族群的辨識與篩檢（如有早發性心血管病個人史或家族史、不明原因早發中風、主動脈瓣鈣化等）。</p>
 
       <div class="table-wrap">
         <table>
@@ -817,7 +735,7 @@
       </figure>
     </section>
 
-    <!-- Section 6: What You Can Do Now & Evidence Boundaries -->
+    <!-- Section 5: What You Can Do Now & Evidence Boundaries -->
     <section aria-labelledby="sec-treatment">
       <h2 id="sec-treatment">測出來偏高怎麼辦？現在有特效藥嗎？</h2>
       <p>目前<strong>尚未有專一針對降低 <span class="nowrap">Lp(a)</span>、且已獲核准證實能減少心血管事件的特效藥</strong>。臨床上最務實且證據最紮實的做法，是「<strong>擴大整體心血管風險管理</strong>」：</p>
@@ -828,14 +746,6 @@
         <li><strong>切勿自行用藥或停藥</strong>：不要因為 <span class="nowrap">Lp(a)</span> 高就自行購買服用 <strong>aspirin（阿斯匹靈）</strong>或 <strong>niacin（菸鹼酸）</strong>，也<strong>切勿自行停用</strong>原本的降血脂藥物，任何調整都應與醫師討論。</li>
       </ul>
 
-      <div class="info-card accent-tint">
-        <h3 style="margin-top:0;">不同血脂偏高，管理重點不同</h3>
-        <ul style="margin-bottom:0;">
-          <li><strong>LDL-C 偏高：</strong>依個人心血管風險設定控制目標。</li>
-          <li><strong>TG 偏高：</strong>重視精製糖、酒精、血糖及體重管理；極高時須評估胰臟炎風險。</li>
-          <li><strong>Lp(a) 偏高：</strong>主要與遺傳有關，積極控制其他可改善的心血管危險因子。</li>
-        </ul>
-      </div>
       <div class="info-card">
         <p style="margin-bottom:8px;"><strong>關於降 <span class="nowrap">Lp(a)</span> 新藥研究，您需要知道的誠實真相：</strong></p>
         <p style="margin-bottom:0;">2026 年 11 月發表於《新英格蘭醫學雜誌》（<span class="nowrap">NEJM</span>）的 <strong>pelacarsen（<span class="nowrap">HORIZON</span> 試驗）</strong>正式結果顯示：雖然治療組第 12 個月 <span class="nowrap">Lp(a)</span> 濃度明顯低於安慰劑組，但長期追蹤下<strong>未證實能降低主要心血管事件風險</strong>。這提醒我們：<strong>「把檢驗數值降下來」不等於「已證明能減少心肌梗塞或中風」</strong>。其他試驗中藥物（如 <span class="nowrap">olpasiran</span>、<span class="nowrap">lepodisiran</span>、<span class="nowrap">muvalaplin</span>）目前仍處臨床試驗階段，尚未核准為常規治療。</p>
@@ -852,14 +762,14 @@
       </ul>
     </section>
 
+    <!-- Questions for Doctor -->
     <section aria-labelledby="sec-questions">
-      <h2 id="sec-questions">下次健檢，問醫師四個問題</h2>
+      <h2 id="sec-questions">下次健檢，帶這三個問題問醫師</h2>
       <div class="info-card">
         <ol style="margin:0; padding-left:1.3em;">
-          <li>我曾經驗過 Lp(a) 嗎？</li>
-          <li>我的個人 LDL-C 控制目標是多少？</li>
-          <li>如果有糖尿病或三酸甘油酯偏高，是否需要加驗 ApoB？（並非人人必驗）</li>
-          <li>我的家人是否也需要接受 Lp(a) 篩檢？</li>
+          <li>我曾經驗過 <span class="nowrap">Lp(a)</span> 嗎？依我的病史與家族史，適合安排檢驗嗎？</li>
+          <li>依我的整體心血管風險，個人的 <span class="nowrap">LDL-C</span> 控制目標是多少？</li>
+          <li>如果檢出 <span class="nowrap">Lp(a)</span> 偏高，我的家人是否也需要討論篩檢？</li>
         </ol>
       </div>
     </section>
@@ -908,8 +818,8 @@
           </div>
           <p style="font-size:0.84rem; color:var(--muted); margin-bottom:16px;">依 NEJM 2026-11-07 發表之 HORIZON 試驗結果繪製（n = 8,322，已存在 CVD 且 Lp(a) ≥ 70 mg/dL 族群）。</p>
 
-          <h3>2. 台灣、美國與歐洲指引切點與血脂指標註解</h3>
-          <p>2026 台灣 Lp(a) 共識與 2026 <span class="nowrap">ACC/AHA</span> 血脂指引主要以 <strong><span class="nowrap">≥ 50 mg/dL</span> 或 <span class="nowrap">≥ 125 nmol/L</span></strong> 作為高風險／風險增強參考門檻；2025 <span class="nowrap">ESC/EAS</span> 亦提出 <strong>高於 <span class="nowrap">50 mg/dL</span> 或 <span class="nowrap">105 nmol/L</span></strong>（不可固定換算）作為臨床風險增強參考點。至於 <span class="nowrap">non-HDL-C</span> 與 <span class="nowrap">ApoB</span>，2026 <span class="nowrap">ACC/AHA</span> 指引建議例行報告 <span class="nowrap">non-HDL-C</span>，並在三酸甘油酯偏高、糖尿病、心腎代謝症候群或已達標仍須評估殘餘風險時，運用 <span class="nowrap">ApoB</span> 輔助判斷；<span class="nowrap">HDL-C</span> 與 <span class="nowrap">ApoA-I</span> 則不作為藥物治療目標。</p>
+          <h3>2. 台灣、美國與歐洲指引切點對照</h3>
+          <p style="margin-bottom:0;">2026 台灣 Lp(a) 共識與 2026 <span class="nowrap">ACC/AHA</span> 血脂指引主要以 <strong><span class="nowrap">≥ 50 mg/dL</span> 或 <span class="nowrap">≥ 125 nmol/L</span></strong> 作為高風險／風險增強參考門檻（<span class="nowrap">ACC/AHA</span> 亦指出 <span class="nowrap">≥ 250 nmol/L</span> 約伴隨兩倍 <span class="nowrap">ASCVD</span> 風險）；2025 <span class="nowrap">ESC/EAS</span> 則提出 <strong>高於 <span class="nowrap">50 mg/dL</span> 或 <span class="nowrap">105 nmol/L</span></strong>（不可固定換算）作為臨床風險增強參考點。</p>
         </div>
       </details>
 
@@ -931,6 +841,7 @@
     <div class="action-bar" style="margin-top:26px;">
       <button type="button" class="btn-action btn-primary" id="btn-print-bottom">列印本頁（展開全部內容）</button>
       <a class="btn-action btn-outline" href="lpa-a4-print.pdf" target="_blank" rel="noopener">下載 A4 黑白門診列印版 PDF</a>
+      <a class="btn-action btn-outline" href="apolipoprotein.html">延伸閱讀：認識 ApoB 與載脂蛋白</a>
     </div>
 
     <footer>
@@ -939,13 +850,11 @@
       <p><strong>主要參考資料</strong>：</p>
       <ul>
         <li>2026 台灣 Lp(a) 專家共識：<a href="https://pubmed.ncbi.nlm.nih.gov/41881723/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/41881723/</a></li>
-        <li>2026 ACC/AHA 血脂指引：<a href="https://doi.org/10.1016/j.jacc.2025.11.016" target="_blank" rel="noopener">https://doi.org/10.1016/j.jacc.2025.11.016</a></li>
+        <li>2026 ACC/AHA 血脂指引（JACC）：<a href="https://doi.org/10.1016/j.jacc.2025.11.016" target="_blank" rel="noopener">https://doi.org/10.1016/j.jacc.2025.11.016</a></li>
+        <li>2026 ACC/AHA 血脂指引重點摘要：<a href="https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know" target="_blank" rel="noopener">https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know</a></li>
         <li>2025 ESC/EAS 血脂管理更新：<a href="https://doi.org/10.1093/eurheartj/ehaf190" target="_blank" rel="noopener">https://doi.org/10.1093/eurheartj/ehaf190</a></li>
         <li>Pelacarsen HORIZON 試驗正式全文（NEJM, 2026-11-07）：<a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2610159" target="_blank" rel="noopener">https://www.nejm.org/doi/full/10.1056/NEJMoa2610159</a></li>
         <li>台中榮總檢驗項目說明（代碼 12164B）：<a href="https://www.vghtc.gov.tw/News_ServiceItemContent/3065/2761" target="_blank" rel="noopener">https://www.vghtc.gov.tw/News_ServiceItemContent/3065/2761</a></li>
-        <li>Endotext：<a href="https://www.ncbi.nlm.nih.gov/books/NBK305896/" target="_blank" rel="noopener">Introduction to Lipids and Lipoproteins</a></li>
-        <li>ACC/AHA 2026：<a href="https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know" target="_blank" rel="noopener">血脂指引重點</a></li>
-        <li>EAS/EFLM：<a href="https://eas-society.org/wp-content/uploads/2022/05/2018_Consensus-Quantifying-Atherogeneic-Lipoproteins.pdf" target="_blank" rel="noopener">致動脈粥狀硬化脂蛋白檢測共識</a></li>
       </ul>
       <p style="margin-bottom:0;">一般衛教聲明：本文章僅供健康知識參考，無法取代個別醫療診斷與處方；實際檢驗項目、給付條件與治療計畫，請與您的家庭醫師或專科醫師討論。</p>
     </footer>
