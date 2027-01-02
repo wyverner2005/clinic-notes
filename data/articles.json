@@ -80,6 +80,39 @@
       "printPdf": "lpa-a4-print.pdf"
     },
     {
+      "slug": "apolipoprotein",
+      "url": "apolipoprotein.html",
+      "title": "膽固醇報告看懂了嗎？認識 ApoB 與載脂蛋白",
+      "subtitle": "心血管預防衛教・同樣的貨重，為什麼卡車數不同？",
+      "summary": "同樣的壞膽固醇（LDL-C）貨重，為什麼血管裡的卡車數量可能不同？以道路運輸比喻看懂 TC、LDL-C、HDL-C、TG、non-HDL-C、ApoB、ApoA-I 與 apo(a) 的區別。",
+      "readingMinutes": 4,
+      "reviewedDate": "2027-01-02",
+      "updatedDate": "2027-01-02",
+      "cover": "assets/apo-cover.jpg",
+      "coverAlt": "原創水彩插畫：暖米白紙面上有一座平衡的復古黃銅天秤，兩端托盤承載等量金色圓球；左側道路行駛著兩輛大型載貨卡車，右側道路行駛著五輛小型卡車，象徵同樣的膽固醇貨重可能對應不同的脂蛋白粒子數。",
+      "primaryCategory": "heart-kidney",
+      "tags": [
+        "ApoB",
+        "載脂蛋白",
+        "血脂",
+        "LDL-C",
+        "心血管預防"
+      ],
+      "keywords": [
+        "ApoB",
+        "ApoA-I",
+        "ApoB-100",
+        "ApoB-48",
+        "apo(a)",
+        "載脂蛋白",
+        "膽固醇",
+        "LDL-C",
+        "non-HDL-C",
+        "血脂報告"
+      ],
+      "printPdf": "apolipoprotein-a4-print.pdf"
+    },
+    {
       "slug": "dora-insomnia",
       "url": "dora-insomnia.html",
       "title": "明明很累，為什麼大腦還睡不著？認識雙重食慾素受體拮抗劑（DORA）",
